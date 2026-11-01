@@ -13,7 +13,5 @@
   - [Hide recent tabs button](Hide-recent-tabs-button)
 - **Window**
   - [Keep windows active](Keep-windows-active)
-- **Passwords**
-  - [Apple Passwords passkeys](Apple-Passwords-passkeys)
 - **Commands**
   - [Group Tabs by Domain](Group-Tabs-by-Domain)
