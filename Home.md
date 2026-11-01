@@ -28,7 +28,7 @@ Every tweak DiaTweaks adds to Dia. Turn them on and off in **Dia â†’ Settings â†
 
 | Tweak | What it does |
 |---|---|
-| [Keep windows active](Keep-windows-active) | Keeps a window's shadow and sidebar colour after you click away |
+| [Keep windows active](Keep-windows-active) | Keeps a window's shadow, sidebar colour and window buttons after you click away |
 
 ## Commands
 
