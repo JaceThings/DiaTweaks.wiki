@@ -9,6 +9,7 @@
   - [Show toolbar with the sidebar](Show-toolbar-with-the-sidebar)
   - [Show toolbar on new tab pages](Show-toolbar-on-new-tab-pages)
   - [Hide sidebar button](Hide-sidebar-button)
+  - [Always show address field](Always-show-address-field)
   - [Hide Chat button](Hide-Chat-button)
 - **Sidebar and tab bar**
   - [Hide Chats button](Hide-Chats-button)

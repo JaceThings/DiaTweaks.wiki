@@ -17,6 +17,7 @@ Every tweak DiaTweaks adds to Dia. Turn them on and off in **Dia â†’ Settings â†
 | [Show toolbar with the sidebar](Show-toolbar-with-the-sidebar) | Shows the hidden toolbar while the sidebar is open |
 | [Show toolbar on new tab pages](Show-toolbar-on-new-tab-pages) | Keeps the hidden toolbar on new tab pages |
 | [Hide sidebar button](Hide-sidebar-button) | Hides the sidebar button |
+| [Always show address field](Always-show-address-field) | Keeps the address field's background and buttons showing |
 | [Hide Chat button](Hide-Chat-button) | Hides the Chat button in the toolbar |
 
 ## Sidebar and tab bar

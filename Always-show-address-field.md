@@ -1,0 +1,26 @@
+The address field keeps its background and its bookmark, split view and site buttons, as if you were pointing at it. You can see where the field is and reach the buttons without hovering first.
+
+| On | Off |
+|:---:|:---:|
+| ![Always show address field on](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/images/always-show-address-field-on.png) | ![Always show address field off](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/images/always-show-address-field-off.png) |
+
+## Turn it on
+
+Open **Dia → Settings → Patches** and switch on **Always show address field**. Or run:
+
+```sh
+diatweaks enable showAddressField
+```
+
+## Works with
+
+[Hide toolbar](Hide-toolbar). The field only shows while the toolbar does.
+
+## FAQ
+
+<details>
+<summary><strong>Does it show the full address?</strong></summary>
+
+That's Dia's own setting, and this tweak leaves it as it is.
+
+</details>
