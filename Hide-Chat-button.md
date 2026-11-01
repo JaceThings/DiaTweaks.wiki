@@ -1,13 +1,7 @@
 
 Hides the Chat button at the top right of the toolbar.
 
-<!-- Screenshots: before and after.
-     Crop to the right end of the toolbar, with Hide toolbar off and this tweak off, then on.
-     Drag them into the wiki editor in place of each placeholder below. -->
-
-| Before | After |
-|:---:|:---:|
-| _Screenshot coming soon._ | _Screenshot coming soon._ |
+![Hide Chat button, off then on](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/hideChatButton.webp)
 
 ## Turn it on
 

@@ -1,13 +1,7 @@
 
 Hides the bar above the page with the address, navigation buttons and extensions, and moves the page up into its place. It's experimental.
 
-<!-- Screenshots: before and after.
-     Crop to the top of the page, right of the sidebar, with this tweak off, then on.
-     Drag them into the wiki editor in place of each placeholder below. -->
-
-| Before | After |
-|:---:|:---:|
-| _Screenshot coming soon._ | _Screenshot coming soon._ |
+![Hide toolbar, off then on](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/hideToolbar.webp)
 
 ## Turn it on
 

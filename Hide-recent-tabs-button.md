@@ -1,13 +1,9 @@
 
 Hides the recent tabs button: the small arrow next to **Chats** at the bottom of the sidebar, or its button in the tab bar when tabs are at the top.
 
-<!-- Screenshots: before and after.
-     Crop to the bottom of the sidebar, with this tweak off, then on.
-     Drag them into the wiki editor in place of each placeholder below. -->
-
-| Before | After |
+| Tabs in the sidebar | Tabs at the top |
 |:---:|:---:|
-| _Screenshot coming soon._ | _Screenshot coming soon._ |
+| ![Hide recent tabs button with tabs in the sidebar](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/hideRecentTabsButton-sidebar.webp) | ![Hide recent tabs button with tabs at the top](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/hideRecentTabsButton-top.webp) |
 
 ## Turn it on
 

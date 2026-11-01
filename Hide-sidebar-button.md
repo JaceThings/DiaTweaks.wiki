@@ -1,13 +1,7 @@
 
 Hides the sidebar button at the top left of the toolbar.
 
-<!-- Screenshots: before and after.
-     Crop to the left end of the toolbar, with Hide toolbar off and this tweak off, then on.
-     Drag them into the wiki editor in place of each placeholder below. -->
-
-| Before | After |
-|:---:|:---:|
-| _Screenshot coming soon._ | _Screenshot coming soon._ |
+![Hide sidebar button, off then on](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/hideSidebarButton.webp)
 
 ## Turn it on
 

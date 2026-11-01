@@ -1,13 +1,7 @@
 
 Dia leaves a thin gap between the page and the edges of the window. This tweak removes it, so the page reaches the edges.
 
-<!-- Screenshots: before and after.
-     Crop to the bottom-right corner of a window, with this tweak off, then on.
-     Drag them into the wiki editor in place of each placeholder below. -->
-
-| Before | After |
-|:---:|:---:|
-| _Screenshot coming soon._ | _Screenshot coming soon._ |
+![Edge to edge web content, off then on](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/edgeToEdge.webp)
 
 ## Turn it on
 
