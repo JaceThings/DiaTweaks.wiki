@@ -1,7 +1,7 @@
 
 Lets sites sign you in with passkeys saved in Apple Passwords (iCloud Keychain). It's on by default and experimental.
 
-<!-- Screenshot coming soon. -->
+![The Touch ID prompt for a passkey, over the small window the original Dia opens](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/images/allow-icloud-passkeys.png)
 
 ## Why this is needed
 
