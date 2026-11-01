@@ -1,9 +1,9 @@
 
 Hides the **Chats** button at the bottom of the sidebar, or in the tab bar when tabs are at the top.
 
-| Tabs in the sidebar | Tabs at the top |
+| Vertical tabs | Horizontal tabs |
 |:---:|:---:|
-| ![Hide Chats button with tabs in the sidebar](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/hideChatsButton-sidebar.webp) | ![Hide Chats button with tabs at the top](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/hideChatsButton-top.webp) |
+| ![Hide Chats button with vertical tabs](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-hideChatsButton.webp) | ![Hide Chats button with horizontal tabs](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/horizontal-hideChatsButton.webp) |
 
 ## Turn it on
 

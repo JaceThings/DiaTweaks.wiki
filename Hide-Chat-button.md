@@ -1,7 +1,7 @@
 
 Hides the Chat button at the top right of the toolbar.
 
-![Hide Chat button, off then on](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/hideChatButton.webp)
+![Hide Chat button](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-hideChatButton.webp)
 
 ## Turn it on
 

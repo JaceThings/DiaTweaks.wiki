@@ -1,7 +1,9 @@
 
 Dia leaves a thin gap between the page and the edges of the window. This tweak removes it, so the page reaches the edges.
 
-![Edge to edge web content, off then on](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/edgeToEdge.webp)
+| Vertical tabs | Horizontal tabs |
+|:---:|:---:|
+| ![Edge-to-edge web content with vertical tabs](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-edgeToEdge.webp) | ![Edge-to-edge web content with horizontal tabs](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/horizontal-edgeToEdge.webp) |
 
 ## Turn it on
 

@@ -1,7 +1,7 @@
 
 Hides the sidebar button at the top left of the toolbar.
 
-![Hide sidebar button, off then on](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/hideSidebarButton.webp)
+![Hide sidebar button](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-hideSidebarButton.webp)
 
 ## Turn it on
 

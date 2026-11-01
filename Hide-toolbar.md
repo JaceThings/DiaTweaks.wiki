@@ -1,7 +1,7 @@
 
 Hides the bar above the page with the address, navigation buttons and extensions, and moves the page up into its place. It's experimental.
 
-![Hide toolbar, off then on](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/hideToolbar.webp)
+![Hide toolbar](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-hideToolbar.webp)
 
 ## Turn it on
 
