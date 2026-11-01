@@ -38,6 +38,7 @@ Every tweak DiaTweaks adds to Dia. Turn them on and off in **Dia â†’ Settings â†
 | Tweak | What it does |
 |---|---|
 | [Allow iCloud passkeys](Allow-iCloud-passkeys) | Signs in with passkeys saved in Apple Passwords |
+| [Allow iCloud Passwords](Allow-iCloud-Passwords) | Lets the iCloud Passwords extension fill your Apple Passwords |
 
 ## Commands
 
