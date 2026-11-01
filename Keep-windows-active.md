@@ -1,13 +1,7 @@
 
-Keeps a Dia window's deep shadow and sidebar colour after you click into another app, so screenshots and recordings look the same whatever has focus.
+Keeps a Dia window's deep shadow and sidebar colour after you click into another app, so screenshots and recordings look the same whatever has focus. It's experimental.
 
-<!-- Screenshots: before and after.
-     Whole window, with another app focused: this tweak off, then on.
-     Drag them into the wiki editor in place of each placeholder below. -->
-
-| Before | After |
-|:---:|:---:|
-| _Screenshot coming soon._ | _Screenshot coming soon._ |
+![Keep windows active off, then on, with another app focused](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/images/keep-windows-active.png)
 
 ## Turn it on
 
