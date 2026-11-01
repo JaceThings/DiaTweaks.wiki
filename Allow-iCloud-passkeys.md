@@ -1,7 +1,26 @@
 
-Lets sites sign you in with passkeys saved in Apple Passwords, which a patched Dia can't reach on its own. It's on by default and experimental.
+Lets sites sign you in with passkeys saved in Apple Passwords (iCloud Keychain). It's on by default and experimental.
 
 <!-- Screenshot coming soon. -->
+
+## Why this is needed
+
+Apple only lets a browser use your iCloud passkeys if that browser has Apple's permission. Dia has it. But that permission is tied to Dia exactly as The Browser Company shipped it, and the moment DiaTweaks changes Dia, macOS no longer counts it as the browser Apple approved. Without this tweak, sites that ask for a passkey in a patched Dia can't see the ones in Apple Passwords.
+
+Only Apple can give that permission, and it can't be added back afterwards. So there's no way to make the patched Dia reach your passkeys by itself.
+
+## How it works
+
+DiaTweaks already keeps a copy of the original, unchanged Dia on your Mac, because it builds the patched Dia from it. That original still has Apple's permission.
+
+So when a site asks for a passkey:
+
+1. The original Dia opens in a small window, just the size of the Touch ID prompt, and goes to the same site.
+2. The Touch ID prompt appears on top of it, so the prompt is mostly all you see.
+3. You approve with Touch ID, like in any browser.
+4. The site in your Dia gets the passkey, and the small window closes by itself.
+
+We've tried to make it feel as normal as we can. The window is tiny and sits behind the prompt, it's muted, it skips Dia's intro, and it signs in with your Dia account on its own. It's still a second Dia opening for a few seconds, and you might notice it in the Dock. There isn't a smoother way to do this without Apple's permission.
 
 ## Turn it off
 
@@ -11,43 +30,46 @@ Open **Dia → Settings → Patches**, switch off **Allow iCloud passkeys**, and
 diatweaks disable passkeys
 ```
 
-## How it works
-
-Apple only lets browsers it has approved use iCloud passkeys, and patching Dia removes that approval. DiaTweaks already keeps the original, unpatched Dia on your Mac, because it builds the patched one from it. When a site asks for a passkey, DiaTweaks opens that original Dia at the same site in a small window behind the Touch ID prompt. You approve the passkey, the site gets it, and that window closes.
-
 ## FAQ
 
 <details>
 <summary><strong>Is it safe?</strong></summary>
 
-Your passkeys never leave Apple Passwords, and you approve each one with Touch ID or your password, the same as in any browser. The original Dia is signed by The Browser Company and isn't changed. It only opens the site that asked, and it quits as soon as you're done.
+Yes. Your passkeys never leave Apple Passwords, and each one still needs your Touch ID or password, the same as in Safari or Chrome. The original Dia is the one The Browser Company signed, untouched. It only opens the site that asked, and it quits as soon as you're done.
 
 </details>
 
 <details>
-<summary><strong>Why does a second Dia open?</strong></summary>
+<summary><strong>Why is it slow the first time?</strong></summary>
 
-It's the original Dia doing the one thing the patched Dia can't. It opens behind the Touch ID prompt, so you'll mostly see the prompt, and it closes by itself.
+The original Dia has to start up, which takes a few seconds. After that the prompt shows up quickly.
 
 </details>
 
 <details>
 <summary><strong>Why doesn't a site suggest my passkey in its sign-in field?</strong></summary>
 
-Passkey suggestions in sign-in fields are off, or every page with one would open the original Dia. Use the site's "Sign in with a passkey" button instead.
+Some sites offer your passkey as soon as you click their sign-in field. That's off here, or the original Dia would open every time you visited one of those pages. Use the site's "Sign in with a passkey" button instead.
 
 </details>
 
 <details>
 <summary><strong>It asked me to sign in to Dia.</strong></summary>
 
-The original Dia signs in with your Dia account by itself. If it ever can't, sign in with your Dia email in the window that opens, and your passkey carries on after.
+The original Dia normally signs in with your Dia account by itself. If it ever can't, sign in with your Dia email in the window that opens, and your passkey carries on after. It won't ask again.
 
 </details>
 
 <details>
-<summary><strong>There's an extension called DiaTweaks Passkeys.</strong></summary>
+<summary><strong>Why is there an extension called DiaTweaks Passkeys?</strong></summary>
 
-That's how the patched Dia hands passkey requests over. It's there while this tweak is on and goes away when you turn it off and relaunch.
+That's how the patched Dia hands passkey requests to the original one. It's there while this tweak is on and goes away when you turn it off and relaunch.
+
+</details>
+
+<details>
+<summary><strong>Do passkeys from 1Password or Bitwarden work?</strong></summary>
+
+They come from their own browser extensions, not Apple Passwords, so this tweak doesn't change how they work.
 
 </details>
