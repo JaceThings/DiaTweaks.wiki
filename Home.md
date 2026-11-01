@@ -30,6 +30,12 @@ Every tweak DiaTweaks adds to Dia. Turn them on and off in **Dia â†’ Settings â†
 |---|---|
 | [Keep windows active](Keep-windows-active) | Keeps a window's shadow, sidebar colour and window buttons after you click away |
 
+## Passwords
+
+| Tweak | What it does |
+|---|---|
+| [Allow iCloud passkeys](Allow-iCloud-passkeys) | Signs in with passkeys saved in Apple Passwords |
+
 ## Commands
 
 A command runs once each time you choose it. There's nothing to turn on.

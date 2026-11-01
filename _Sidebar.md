@@ -13,5 +13,7 @@
   - [Hide recent tabs button](Hide-recent-tabs-button)
 - **Window**
   - [Keep windows active](Keep-windows-active)
+- **Passwords**
+  - [Allow iCloud passkeys](Allow-iCloud-passkeys)
 - **Commands**
   - [Group Tabs by Domain](Group-Tabs-by-Domain)
