@@ -7,6 +7,7 @@
   - [Hide toolbar](Hide-toolbar)
   - [Reveal toolbar on hover](Reveal-toolbar-on-hover)
   - [Show toolbar with the sidebar](Show-toolbar-with-the-sidebar)
+  - [Show toolbar on new tab pages](Show-toolbar-on-new-tab-pages)
   - [Hide sidebar button](Hide-sidebar-button)
   - [Hide Chat button](Hide-Chat-button)
 - **Sidebar and tab bar**
