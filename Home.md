@@ -14,6 +14,7 @@ Every tweak DiaTweaks adds to Dia. Turn them on and off in **Dia â†’ Settings â†
 |---|---|
 | [Hide toolbar](Hide-toolbar) | Hides the address bar, navigation buttons and extensions |
 | [Reveal toolbar on hover](Reveal-toolbar-on-hover) | Shows the hidden toolbar when the pointer is at the top of the page |
+| [Show toolbar with the sidebar](Show-toolbar-with-the-sidebar) | Shows the hidden toolbar while the sidebar is open |
 | [Hide sidebar button](Hide-sidebar-button) | Hides the sidebar button |
 | [Hide Chat button](Hide-Chat-button) | Hides the Chat button in the toolbar |
 
