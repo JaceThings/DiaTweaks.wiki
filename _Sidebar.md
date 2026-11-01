@@ -11,5 +11,7 @@
 - **Sidebar and tab bar**
   - [Hide Chats button](Hide-Chats-button)
   - [Hide recent tabs button](Hide-recent-tabs-button)
+- **Window**
+  - [Keep windows active](Keep-windows-active)
 - **Commands**
   - [Group Tabs by Domain](Group-Tabs-by-Domain)

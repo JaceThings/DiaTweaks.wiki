@@ -24,6 +24,12 @@ Every tweak DiaTweaks adds to Dia. Turn them on and off in **Dia â†’ Settings â†
 | [Hide Chats button](Hide-Chats-button) | Hides the Chats button in the tab bar or sidebar |
 | [Hide recent tabs button](Hide-recent-tabs-button) | Hides the recent tabs button in the tab bar or sidebar |
 
+## Window
+
+| Tweak | What it does |
+|---|---|
+| [Keep windows active](Keep-windows-active) | Keeps a window's shadow and sidebar colour after you click away |
+
 ## Commands
 
 A command runs once each time you choose it. There's nothing to turn on.
