@@ -1,5 +1,5 @@
 
-Puts tabs from the same site into a group named after it, like `example.com`. It's a command, not a switch: it groups once, each time you choose it.
+Puts tabs from the same site into a group named after it, like `example.com`. It groups once, each time you choose it.
 
 <!-- Screenshots: before and after.
      In a new window, open two example.com tabs and two iana.org tabs. Crop to just those tabs in the sidebar, before and after the command.
@@ -11,7 +11,15 @@ Puts tabs from the same site into a group named after it, like `example.com`. It
 
 ## Use it
 
-Right-click a tab and choose **Group Tabs by Domain**, or choose **Tabs → Group Tabs by Domain**. It groups the tabs in the front window. There's nothing to turn on.
+Right-click a tab and choose **Group Tabs by Domain**, or choose **Tabs → Group Tabs by Domain**. It groups the tabs in the front window.
+
+## Turn it off
+
+It's on by default. To take it out of both menus, open **Dia → Settings → Patches** and switch off **Group Tabs by Domain**. Or run:
+
+```sh
+diatweaks disable groupTabsByDomain
+```
 
 ## FAQ
 
