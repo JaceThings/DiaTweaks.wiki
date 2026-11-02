@@ -32,3 +32,5 @@
   - [Allow 1Password](Allow-1Password)
 - **Commands**
   - [Group Tabs by Domain](Group-Tabs-by-Domain)
+- **Making tweaks**
+  - [Discoveries](Discoveries)
