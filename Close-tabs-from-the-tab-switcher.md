@@ -1,11 +1,11 @@
 
-Press **⌘W** while the tab switcher is open to close the highlighted tab. The switcher stays open on the next tab, so you can keep closing or switching.
+Press **W** or **⌘W** while the tab switcher is open to close the highlighted tab. The switcher stays open on the next tab, so you can keep closing or switching.
 
 ![Close tabs from the tab switcher](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-closeFromTabSwitcher.webp)
 
 ## Use it
 
-Hold **⌃** and press **⇥** to open the tab switcher, move to a tab, then press **⌘W** while you still hold **⌃**. Let go of **⌃** to switch to the highlighted tab, as usual.
+Hold **⌃** and press **⇥** to open the tab switcher, move to a tab, then press **W** or **⌘W** while you still hold **⌃**. Let go of **⌃** to switch to the highlighted tab, as usual.
 
 ## Turn it off
 
