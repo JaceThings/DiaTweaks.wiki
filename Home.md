@@ -45,6 +45,9 @@ Every tweak DiaTweaks adds to Dia. Turn them on and off in **Dia → Settings �
 <table>
 <tr><th width="280" align="left">Tweak</th><th width="520" align="left">What it does</th></tr>
 <tr><td><a href="Close-tabs-from-the-tab-switcher">Close tabs from the tab switcher</a></td><td>W or ⌘W in the tab switcher closes the highlighted tab</td></tr>
+<tr><td><a href="Command-bar">Command bar</a></td><td>Opens a new tab as Dia's command bar over the page you're on</td></tr>
+<tr><td><a href="Blur-the-page-behind">Blur the page behind</a></td><td>Blurs the page behind the command bar</td></tr>
+<tr><td><a href="Darken-the-page-behind">Darken the page behind</a></td><td>Darkens the page behind the command bar</td></tr>
 </table>
 
 ## Window

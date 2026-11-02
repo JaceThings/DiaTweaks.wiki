@@ -21,6 +21,9 @@
   - [Don't pop up downloads](Don't-pop-up-downloads)
 - **Tabs**
   - [Close tabs from the tab switcher](Close-tabs-from-the-tab-switcher)
+  - [Command bar](Command-bar)
+  - [Blur the page behind](Blur-the-page-behind)
+  - [Darken the page behind](Darken-the-page-behind)
 - **Window**
   - [Keep windows active](Keep-windows-active)
   - [macOS 26 window corners](macOS-26-window-corners)
