@@ -1,13 +1,9 @@
 
 With [Hide toolbar](Hide-toolbar) on, new tab pages keep the toolbar and the bookmarks bar, so you can click a bookmark or type an address straight away. Once a site opens, they hide again.
 
-<!-- Screenshots: a new tab page, then a site.
-     Crop like Hide toolbar: the top of the page, right of the sidebar.
-     Drag them into the wiki editor in place of each placeholder below. -->
-
-| New tab page | A site |
+| Tabs in the sidebar | Tabs at the top |
 |:---:|:---:|
-| _Screenshot coming soon._ | _Screenshot coming soon._ |
+| ![Show toolbar on new tab pages off, then on, with tabs in the sidebar](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-showToolbarOnNewTab.webp) | ![Show toolbar on new tab pages off, then on, with tabs at the top](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/horizontal-showToolbarOnNewTab.webp) |
 
 ## Turn it on
 

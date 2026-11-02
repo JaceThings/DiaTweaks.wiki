@@ -1,6 +1,6 @@
 Lets the page show through the sidebar when it floats over it, with the sidebar hidden, instead of the theme color covering it.
 
-![The floating sidebar with Translucent sidebar off, then on](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/images/translucent-sidebar-floating-off-on.png)
+![Translucent sidebar off, then on](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-translucentSidebar.webp)
 
 ## Turn it on
 

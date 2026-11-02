@@ -1,7 +1,9 @@
 
 Keeps a Dia window's deep shadow, sidebar colour and window buttons after you click into another app, so screenshots and recordings look the same whatever has focus. It's experimental.
 
-![Keep windows active off, then on, with another app focused](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/images/keep-windows-active-buttons.png)
+| Tabs in the sidebar | Tabs at the top |
+|:---:|:---:|
+| ![Keep windows active off, then on, with tabs in the sidebar](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-keepWindowsActive.webp) | ![Keep windows active off, then on, with tabs at the top](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/horizontal-keepWindowsActive.webp) |
 
 ## Turn it on
 

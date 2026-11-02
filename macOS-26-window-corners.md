@@ -1,6 +1,8 @@
 Rounds browser windows to 26 points, like apps with a toolbar on macOS 26, instead of the smaller corners Dia's windows get. The page's corners that meet the window's grow with them so the gap around the page stays even, while the ones by the sidebar keep Dia's size. The sidebar that floats over the page when it's hidden, the pinned tabs and buttons in the window's corners, and the toolbar buttons in the page's top corners, like Chat, round to match. Toolbar buttons only round the corner they share.
 
-![macOS 26 window corners](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-windowCorners.webp)
+| Tabs in the sidebar | Tabs at the top |
+|:---:|:---:|
+| ![macOS 26 window corners off, then on, with tabs in the sidebar](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-windowCorners.webp) | ![macOS 26 window corners off, then on, with tabs at the top](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/horizontal-windowCorners.webp) |
 
 ## Turn it on
 

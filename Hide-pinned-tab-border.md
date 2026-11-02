@@ -1,6 +1,8 @@
 Removes the colored border around the selected pinned tab. The tab keeps its tint, so you can still tell which one is selected.
 
-![Pinned tab border shown, then hidden](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/images/pinned-tab-border-off-on.png)
+| Tabs in the sidebar | Tabs at the top |
+|:---:|:---:|
+| ![Hide pinned tab border off, then on, with tabs in the sidebar](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-hidePinnedTabBorder.webp) | ![Hide pinned tab border off, then on, with tabs at the top](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/horizontal-hidePinnedTabBorder.webp) |
 
 ## Turn it on
 

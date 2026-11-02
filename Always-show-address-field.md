@@ -1,8 +1,8 @@
 The address field keeps its background and its bookmark, split view and site buttons, as if you were pointing at it. You can see where the field is and reach the buttons without hovering first.
 
-| On | Off |
+| Tabs in the sidebar | Tabs at the top |
 |:---:|:---:|
-| ![Always show address field on](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/images/always-show-address-field-on.png) | ![Always show address field off](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/images/always-show-address-field-off.png) |
+| ![Always show address field off, then on, with tabs in the sidebar](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-showAddressField.webp) | ![Always show address field off, then on, with tabs at the top](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/horizontal-showAddressField.webp) |
 
 ## Turn it on
 

@@ -1,7 +1,9 @@
 
 Hides the sidebar button at the top left of the toolbar.
 
-![Hide sidebar button](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-hideSidebarButton.webp)
+| Tabs in the sidebar | Tabs at the top |
+|:---:|:---:|
+| ![Hide sidebar button off, then on, with tabs in the sidebar](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-hideSidebarButton.webp) | ![Hide sidebar button off, then on, with tabs at the top](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/horizontal-hideSidebarButton.webp) |
 
 ## Turn it on
 

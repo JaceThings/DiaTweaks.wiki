@@ -1,13 +1,7 @@
 
 Dia rounds all four corners of the page, even the two next to the sidebar. This tweak makes those two square, so the page meets the sidebar in a straight line.
 
-<!-- Screenshots: before and after.
-     Crop to the bottom-left corner of the page, where it meets the sidebar, with this tweak off, then on. Edge-to-edge stays on.
-     Drag them into the wiki editor in place of each placeholder below. -->
-
-| Before | After |
-|:---:|:---:|
-| _Screenshot coming soon._ | _Screenshot coming soon._ |
+![Square corners by the sidebar off, then on](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-squareSidebarCorners.webp)
 
 ## Turn it on
 

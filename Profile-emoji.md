@@ -1,6 +1,8 @@
 Gives each profile an emoji, which takes the place of its dot in the profile switcher.
 
-![Profile emoji in the sidebar](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/images/profile-emoji-sidebar.png)
+| Tabs in the sidebar | Tabs at the top |
+|:---:|:---:|
+| ![Profile emoji off, then on, with tabs in the sidebar](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-profileEmoji.webp) | ![Profile emoji off, then on, with tabs at the top](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/horizontal-profileEmoji.webp) |
 
 ## Turn it on
 
