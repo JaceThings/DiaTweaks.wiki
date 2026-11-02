@@ -16,11 +16,15 @@
   - [Hide Chats button](Hide-Chats-button)
   - [Hide recent tabs button](Hide-recent-tabs-button)
   - [Profile emoji](Profile-emoji)
+  - [Hide pinned tab border](Hide-pinned-tab-border)
   - [Don't pop up downloads](Don't-pop-up-downloads)
 - **Tabs**
   - [Close tabs from the tab switcher](Close-tabs-from-the-tab-switcher)
 - **Window**
   - [Keep windows active](Keep-windows-active)
+  - [macOS 26 window corners](macOS-26-window-corners)
+  - [Hide traffic lights](Hide-traffic-lights)
+  - [Window material](Window-material)
 - **Passwords**
   - [Allow iCloud passkeys](Allow-iCloud-passkeys)
   - [Allow iCloud Passwords](Allow-iCloud-Passwords)
