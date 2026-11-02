@@ -1,6 +1,6 @@
 Puts a macOS material or Liquid Glass behind the tabs and sidebar instead of your theme color, so they pick up the color of whatever is behind the window.
 
-![Several materials and glasses](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/images/window-materials.png)
+![Every material and Liquid Glass in light mode, one second each](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-windowMaterial.webp)
 
 ## Turn it on
 
