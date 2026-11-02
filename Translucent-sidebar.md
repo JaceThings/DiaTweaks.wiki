@@ -1,6 +1,6 @@
-Lets your desktop show through the sidebar and the window around the page, instead of the theme color covering it.
+Lets the page show through the sidebar when it floats over it, with the sidebar hidden, instead of the theme color covering it.
 
-![Translucent sidebar off, then on](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/images/translucent-sidebar-off-on.png)
+![The floating sidebar with Translucent sidebar off, then on](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/images/translucent-sidebar-floating-off-on.png)
 
 ## Turn it on
 
@@ -15,6 +15,6 @@ diatweaks enable translucentSidebar
 <details>
 <summary><strong>Can I change the material?</strong></summary>
 
-Yes. Turn on [Window material](Window-material) and pick one there. With Window material off, it uses Dia's own material.
+Yes. Turn on [Window material](Window-material) and pick one there. With Window material off, it uses the same material as the window's background.
 
 </details>
