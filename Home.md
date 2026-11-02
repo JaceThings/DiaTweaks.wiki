@@ -3,61 +3,77 @@ Every tweak DiaTweaks adds to Dia. Turn them on and off in **Dia → Settings �
 
 ## Page
 
-| Tweak | What it does |
-|---|---|
-| [Edge-to-edge web content](Edge-to-edge-web-content) | Removes the padding between pages and the window edge |
-| [Square corners by the sidebar](Square-corners-by-the-sidebar) | Pages meet the sidebar with straight edges |
+<table>
+<tr><th width="280" align="left">Tweak</th><th width="520" align="left">What it does</th></tr>
+<tr><td><a href="Edge-to-edge-web-content">Edge-to-edge web content</a></td><td>Removes the padding between pages and the window edge</td></tr>
+<tr><td><a href="Square-corners-by-the-sidebar">Square corners by the sidebar</a></td><td>Pages meet the sidebar with straight edges</td></tr>
+</table>
 
 ## Toolbar
 
-| Tweak | What it does |
-|---|---|
-| [Hide toolbar](Hide-toolbar) | Hides the address bar, navigation buttons and extensions |
-| [Reveal toolbar on hover](Reveal-toolbar-on-hover) | Shows the hidden toolbar when the pointer is at the top of the page |
-| [Show toolbar with the sidebar](Show-toolbar-with-the-sidebar) | Shows the hidden toolbar while the sidebar is open |
-| [Show toolbar on new tab pages](Show-toolbar-on-new-tab-pages) | Keeps the hidden toolbar on new tab pages |
+<table>
+<tr><th width="280" align="left">Tweak</th><th width="520" align="left">What it does</th></tr>
+<tr><td><a href="Hide-toolbar">Hide toolbar</a></td><td>Hides the address bar, navigation buttons and extensions</td></tr>
+<tr><td><a href="Reveal-toolbar-on-hover">Reveal toolbar on hover</a></td><td>Shows the hidden toolbar when the pointer is at the top of the page</td></tr>
+<tr><td><a href="Show-toolbar-with-the-sidebar">Show toolbar with the sidebar</a></td><td>Shows the hidden toolbar while the sidebar is open</td></tr>
+<tr><td><a href="Show-toolbar-on-new-tab-pages">Show toolbar on new tab pages</a></td><td>Keeps the hidden toolbar on new tab pages</td></tr>
+</table>
 
 ## Toolbar Items
 
-| Tweak | What it does |
-|---|---|
-| [Always show address field](Always-show-address-field) | Keeps the address field's background and buttons showing |
-| [Hide sidebar button](Hide-sidebar-button) | Hides the sidebar button |
-| [Hide Chat button](Hide-Chat-button) | Hides the Chat button in the toolbar |
+<table>
+<tr><th width="280" align="left">Tweak</th><th width="520" align="left">What it does</th></tr>
+<tr><td><a href="Always-show-address-field">Always show address field</a></td><td>Keeps the address field's background and buttons showing</td></tr>
+<tr><td><a href="Hide-sidebar-button">Hide sidebar button</a></td><td>Hides the sidebar button</td></tr>
+<tr><td><a href="Hide-Chat-button">Hide Chat button</a></td><td>Hides the Chat button in the toolbar</td></tr>
+</table>
 
 ## Sidebar & Tab Bar
 
-| Tweak | What it does |
-|---|---|
-| [Hide Chats button](Hide-Chats-button) | Hides the Chats button in the tab bar or sidebar |
-| [Hide recent tabs button](Hide-recent-tabs-button) | Hides the recent tabs button in the tab bar or sidebar |
+<table>
+<tr><th width="280" align="left">Tweak</th><th width="520" align="left">What it does</th></tr>
+<tr><td><a href="Hide-Chats-button">Hide Chats button</a></td><td>Hides the Chats button in the tab bar or sidebar</td></tr>
+<tr><td><a href="Hide-recent-tabs-button">Hide recent tabs button</a></td><td>Hides the recent tabs button in the tab bar or sidebar</td></tr>
+<tr><td><a href="Profile-emoji">Profile emoji</a></td><td>Shows an emoji in place of each profile's dot</td></tr>
+<tr><td><a href="Hide-pinned-tab-border">Hide pinned tab border</a></td><td>Removes the colored border around the selected pinned tab</td></tr>
+<tr><td><a href="Translucent-sidebar">Translucent sidebar</a></td><td>Lets the page show through the sidebar when it floats over it</td></tr>
+<tr><td><a href="Don't-pop-up-downloads">Don't pop up downloads</a></td><td>Stops the downloads list opening by itself for each download</td></tr>
+</table>
 
 ## Tabs
 
-| Tweak | What it does |
-|---|---|
-| [Close tabs from the tab switcher](Close-tabs-from-the-tab-switcher) | ⌘W in the tab switcher closes the highlighted tab |
+<table>
+<tr><th width="280" align="left">Tweak</th><th width="520" align="left">What it does</th></tr>
+<tr><td><a href="Close-tabs-from-the-tab-switcher">Close tabs from the tab switcher</a></td><td>W or ⌘W in the tab switcher closes the highlighted tab</td></tr>
+</table>
 
 ## Window
 
-| Tweak | What it does |
-|---|---|
-| [Keep windows active](Keep-windows-active) | Keeps a window's shadow, sidebar colour and window buttons after you click away |
+<table>
+<tr><th width="280" align="left">Tweak</th><th width="520" align="left">What it does</th></tr>
+<tr><td><a href="Keep-windows-active">Keep windows active</a></td><td>Keeps a window's shadow, sidebar colour and window buttons after you click away</td></tr>
+<tr><td><a href="macOS-26-window-corners">macOS 26 window corners</a></td><td>Rounds windows to 26 points like other apps on macOS 26</td></tr>
+<tr><td><a href="Hide-traffic-lights">Hide traffic lights</a></td><td>Hides the close, minimize and zoom buttons</td></tr>
+<tr><td><a href="Window-material">Window material</a></td><td>Shows a material or Liquid Glass behind the tabs and sidebar</td></tr>
+</table>
 
 ## Passwords
 
-| Tweak | What it does |
-|---|---|
-| [Allow iCloud passkeys](Allow-iCloud-passkeys) | Signs in with passkeys saved in Apple Passwords |
-| [Allow iCloud Passwords](Allow-iCloud-Passwords) | Lets the iCloud Passwords extension fill your Apple Passwords |
+<table>
+<tr><th width="280" align="left">Tweak</th><th width="520" align="left">What it does</th></tr>
+<tr><td><a href="Allow-iCloud-passkeys">Allow iCloud passkeys</a></td><td>Signs in with passkeys saved in Apple Passwords</td></tr>
+<tr><td><a href="Allow-iCloud-Passwords">Allow iCloud Passwords</a></td><td>Lets the iCloud Passwords extension fill your Apple Passwords</td></tr>
+<tr><td><a href="Allow-1Password">Allow 1Password</a></td><td>Lets the 1Password extension connect to the 1Password app</td></tr>
+</table>
 
 ## Commands
 
 A command runs once each time you choose it. There's nothing to turn on.
 
-| Command | What it does |
-|---|---|
-| [Group Tabs by Domain](Group-Tabs-by-Domain) | Groups a window's tabs by site |
+<table>
+<tr><th width="280" align="left">Command</th><th width="520" align="left">What it does</th></tr>
+<tr><td><a href="Group-Tabs-by-Domain">Group Tabs by Domain</a></td><td>Groups a window's tabs by site</td></tr>
+</table>
 
 ## Adding a tweak
 
