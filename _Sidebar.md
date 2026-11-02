@@ -22,5 +22,6 @@
 - **Passwords**
   - [Allow iCloud passkeys](Allow-iCloud-passkeys)
   - [Allow iCloud Passwords](Allow-iCloud-Passwords)
+  - [Allow 1Password](Allow-1Password)
 - **Commands**
   - [Group Tabs by Domain](Group-Tabs-by-Domain)

@@ -1,0 +1,27 @@
+The 1Password extension connects to the 1Password app in Dia again. Without it, a patched Dia gets stuck on "waiting for potential partner browser authorization".
+
+## Turn it on
+
+It's on by default. To check, open **Dia → Settings → Patches** and look for **Allow 1Password**. Or run:
+
+```sh
+diatweaks enable onePassword
+```
+
+Then unlock the 1Password app. The extension picks it up within a minute.
+
+## FAQ
+
+<details>
+<summary><strong>Why is there a second Dia running?</strong></summary>
+
+1Password only talks to browsers whose signature it knows, and a patched Dia is signed on your Mac. So DiaTweaks keeps a copy of the original Dia in a hidden `/Applications/.DiaTweaks` folder, runs it without windows while the extension is connected, and passes the extension's messages through it. It's the same copy that [Allow iCloud Passwords](Allow-iCloud-Passwords) uses, and it quits 10 minutes after an extension last used it, or when Dia quits. Uninstalling DiaTweaks deletes the folder.
+
+</details>
+
+<details>
+<summary><strong>Does it work with tabs at the top?</strong></summary>
+
+Yes. It doesn't change anything you see in Dia.
+
+</details>
