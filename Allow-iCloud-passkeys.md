@@ -1,5 +1,5 @@
 
-Lets sites sign you in with passkeys saved in Apple Passwords (iCloud Keychain). It's on by default and experimental.
+Lets sites sign you in with passkeys saved in Apple Passwords (iCloud Keychain). It's experimental, and off by default since it opens the original Dia for a moment each time.
 
 ![The Touch ID prompt for a passkey, over the small window the original Dia opens](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/images/allow-icloud-passkeys.png)
 
@@ -22,12 +22,12 @@ So when a site asks for a passkey:
 
 We've tried to make it feel as normal as we can. The window is tiny and sits behind the prompt, it's muted, it skips Dia's intro, and it signs in with your Dia account on its own. It's still a second Dia opening for a few seconds, and you might notice it in the Dock. There isn't a smoother way to do this without Apple's permission.
 
-## Turn it off
+## Turn it on
 
-Open **Dia → Settings → Patches**, switch off **Allow iCloud passkeys**, and relaunch Dia when it asks. Or run:
+Open **Dia → Settings → Patches**, switch on **Allow iCloud passkeys**, and relaunch Dia when it asks. Or run:
 
 ```sh
-diatweaks disable passkeys
+diatweaks enable passkeys
 ```
 
 ## FAQ

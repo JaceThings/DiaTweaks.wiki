@@ -2,7 +2,7 @@ Apple's iCloud Passwords extension fills and saves your Apple Passwords in Dia a
 
 ## Turn it on
 
-It's on by default. To check, open **Dia → Settings → Patches** and look for **Allow iCloud Passwords**. Or run:
+It's off by default, since it keeps the original Dia running in the background. Open **Dia → Settings → Patches** and switch on **Allow iCloud Passwords**. Or run:
 
 ```sh
 diatweaks enable icloudPasswords

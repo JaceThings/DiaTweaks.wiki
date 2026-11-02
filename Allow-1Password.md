@@ -2,7 +2,7 @@ The 1Password extension connects to the 1Password app in Dia again. Without it, 
 
 ## Turn it on
 
-It's on by default. To check, open **Dia → Settings → Patches** and look for **Allow 1Password**. Or run:
+It's off by default, since it keeps the original Dia running in the background. Open **Dia → Settings → Patches** and switch on **Allow 1Password**. Or run:
 
 ```sh
 diatweaks enable onePassword
