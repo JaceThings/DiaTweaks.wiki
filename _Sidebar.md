@@ -8,10 +8,11 @@
   - [Reveal toolbar on hover](Reveal-toolbar-on-hover)
   - [Show toolbar with the sidebar](Show-toolbar-with-the-sidebar)
   - [Show toolbar on new tab pages](Show-toolbar-on-new-tab-pages)
-  - [Hide sidebar button](Hide-sidebar-button)
+- **Toolbar Items**
   - [Always show address field](Always-show-address-field)
+  - [Hide sidebar button](Hide-sidebar-button)
   - [Hide Chat button](Hide-Chat-button)
-- **Sidebar and tab bar**
+- **Sidebar & Tab Bar**
   - [Hide Chats button](Hide-Chats-button)
   - [Hide recent tabs button](Hide-recent-tabs-button)
 - **Window**

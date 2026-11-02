@@ -5,7 +5,7 @@ Puts tabs from the same site into a group named after it, like `example.com`. It
 
 ## Use it
 
-Right-click a tab and choose **Group Tabs by Domain**, or choose **Tabs → Group Tabs by Domain**. It groups the tabs in the front window.
+Right-click a tab and choose **Group Tabs by Domain**, or choose **Tabs → Group Tabs by Domain**. It groups the tabs in the front window. Press **⌘Z** right after to put them back where they were.
 
 ## Turn it off
 
