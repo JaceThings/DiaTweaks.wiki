@@ -14,6 +14,8 @@ diatweaks enable commandBar
 
 Press your New Tab shortcut or click **New Tab**, then type. Press **Return** or click a suggestion to open it in a new tab. Press **Escape** or **⌘W**, or click outside the bar, to go back to the page you were on.
 
+Close a window's last tab and the window goes blank, with no new tab page and no bar, until you press your New Tab shortcut. With no page behind it, the bar doesn't blur or darken anything.
+
 ## Options
 
 On the same page, under **Options**:
