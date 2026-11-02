@@ -12,14 +12,22 @@ diatweaks enable commandBar
 
 ## Use it
 
-Press **⌘T** or click **New Tab**, then type. Press **Return** or click a suggestion to open it in a new tab. Press **Escape** or **⌘W**, or click outside the bar, to go back to the page you were on.
+Press your New Tab shortcut or click **New Tab**, then type. Press **Return** or click a suggestion to open it in a new tab. Press **Escape** or **⌘W**, or click outside the bar, to go back to the page you were on.
 
 ## Options
 
 On the same page, under **Options**:
 
-- **Position**: **macOS center** puts the bar where macOS centres a window, a quarter of the way down the screen, kept inside the Dia window. **Center of the window** puts it in the middle of the window.
-- [Blur the page behind](Blur-the-page-behind) and [Darken the page behind](Darken-the-page-behind), both on to begin with.
+- **Position**: **macOS center** puts the bar centred across the screen, a little above the middle, kept inside the Dia window. **Center of the window** puts it in the middle of the window.
+- [Blur the page behind](Blur-the-page-behind) and [Darken the page behind](Darken-the-page-behind), both on to begin with. They cover the page, not the sidebar.
+- The sliders below them, which you can also type a number into, and **Blur the sidebar too**. To go back to the defaults, set them to these:
+
+| Option | Default |
+| --- | --- |
+| Room above the bar in macOS center | 30% |
+| Darkness | 24% |
+| Blur radius | 4 pt |
+| Blur the sidebar too | Off |
 
 ## FAQ
 
