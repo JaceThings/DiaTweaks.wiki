@@ -1,13 +1,7 @@
 
 Puts tabs from the same site into a group named after it, like `example.com`. It groups once, each time you choose it.
 
-<!-- Screenshots: before and after.
-     In a new window, open two example.com tabs and two iana.org tabs. Crop to just those tabs in the sidebar, before and after the command.
-     Drag them into the wiki editor in place of each placeholder below. -->
-
-| Before | After |
-|:---:|:---:|
-| _Screenshot coming soon._ | _Screenshot coming soon._ |
+![Group Tabs by Domain](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-groupTabsByDomain.webp)
 
 ## Use it
 
