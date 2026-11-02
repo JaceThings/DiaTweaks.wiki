@@ -1,6 +1,6 @@
 Hides the close, minimize and zoom buttons. ⌘W, ⌘M and the Window menu still work, and you can still drag the window by the sidebar or tab bar.
 
-![Traffic lights shown, then hidden](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/images/traffic-lights-on-off.png)
+![Hide traffic lights](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-hideTrafficLights.webp)
 
 ## Turn it on
 
