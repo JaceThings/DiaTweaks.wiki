@@ -32,6 +32,12 @@ Every tweak DiaTweaks adds to Dia. Turn them on and off in **Dia → Settings �
 | [Hide Chats button](Hide-Chats-button) | Hides the Chats button in the tab bar or sidebar |
 | [Hide recent tabs button](Hide-recent-tabs-button) | Hides the recent tabs button in the tab bar or sidebar |
 
+## Tabs
+
+| Tweak | What it does |
+|---|---|
+| [Close tabs from the tab switcher](Close-tabs-from-the-tab-switcher) | ⌘W in the tab switcher closes the highlighted tab |
+
 ## Window
 
 | Tweak | What it does |

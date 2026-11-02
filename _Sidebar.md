@@ -15,6 +15,8 @@
 - **Sidebar & Tab Bar**
   - [Hide Chats button](Hide-Chats-button)
   - [Hide recent tabs button](Hide-recent-tabs-button)
+- **Tabs**
+  - [Close tabs from the tab switcher](Close-tabs-from-the-tab-switcher)
 - **Window**
   - [Keep windows active](Keep-windows-active)
 - **Passwords**
