@@ -15,6 +15,7 @@
 - **Sidebar & Tab Bar**
   - [Hide Chats button](Hide-Chats-button)
   - [Hide recent tabs button](Hide-recent-tabs-button)
+  - [Profile emoji](Profile-emoji)
   - [Don't pop up downloads](Don't-pop-up-downloads)
 - **Tabs**
   - [Close tabs from the tab switcher](Close-tabs-from-the-tab-switcher)
