@@ -17,6 +17,7 @@
   - [Hide recent tabs button](Hide-recent-tabs-button)
   - [Profile emoji](Profile-emoji)
   - [Hide pinned tab border](Hide-pinned-tab-border)
+  - [Translucent sidebar](Translucent-sidebar)
   - [Don't pop up downloads](Don't-pop-up-downloads)
 - **Tabs**
   - [Close tabs from the tab switcher](Close-tabs-from-the-tab-switcher)
