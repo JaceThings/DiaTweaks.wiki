@@ -14,6 +14,8 @@ diatweaks enable commandBar
 
 Press your New Tab shortcut or click **New Tab**, then type. Press **Return** or click a suggestion to open it in a new tab. Press **Escape** or **⌘W**, or click outside the bar, to go back to the page you were on. Pressing the shortcut again while the bar is open just puts you back in it.
 
+With [Hide toolbar](Hide-toolbar) on, **⌘L** opens the same bar in the same place, filled in with the page's address, and what you pick opens in the tab you're on instead of a new one. When the toolbar is showing, ⌘L opens Dia's own bar under the address field as usual.
+
 Close a window's last tab and the window goes blank, with no new tab page and no bar. Your New Tab shortcut or the **New Tab** button opens the bar over the blank window without making another tab, and what you pick opens right there. With no page behind it, the bar doesn't blur or darken anything.
 
 ## Options
@@ -58,8 +60,8 @@ Dia always keeps a tab in a window, so the blank window is that tab with its new
 </details>
 
 <details>
-<summary><strong>Does ⌘L change?</strong></summary>
+<summary><strong>Why doesn't ⌘L show a New Tab in the sidebar?</strong></summary>
 
-No. ⌘L still opens Dia's own bar in the address field.
+It edits the tab you're on, so there's no new tab to wait in. The bar is Dia's own ⌘L bar, moved out of the address field and laid out like the new tab page's.
 
 </details>

@@ -34,6 +34,8 @@ What we've learned about how Dia is built while making tweaks, and what worked w
 - **Overlays should live in the page's card.** Dia animates the card's layer when the sidebar slides, so a view placed from outside jumps to the end straight away. A subview of the card moves and clips with it.
 - **Closing a window's last tab** opens the new tab that replaces it before the old one is gone, so for a moment both are in `appleScriptTabs`. The Close Tab shortcut in `NSApp.currentEvent` is the only sign of a close at that moment.
 - **Shortcuts before Dia.** A local `NSEvent` monitor sees a menu's shortcut before the menu does, and returning `nil` stops it. The sidebar's New Tab button is `TabList.NewTabCellView`, which acts on `-mouseDown:`.
+- **⌘L's bar is the same panel.** Open Command Bar puts an `AssistantPanelRootView` in a `DynamicPopover` root view on the window's frame view, set up to edit the current tab. It can be moved out like the new tab page's, and closes with the popover; `cancelOperation:` sent to its text view closes it as Escape does. A new one is made each time.
+- **⌘L's bar has its own style.** Its text is 13 points where the new tab page's is 16, kept in `BoostCommandBar.TextContainerView`'s `font` ivar, and the first `Double` of `BoostCommandBar.RootView`'s `layoutConfiguration` (the space above the text) is 19 where the new tab page's is 21. Dia writes the 19 back a few times while it opens, after sizing the bar by it. It builds the bar over about 90 ms, from a 30 point strip to full height, then fades the toolbar in over 0.16 s; the toolbar's `alphaValue` turning 1 marks it built.
 
 ## The sidebar
 
