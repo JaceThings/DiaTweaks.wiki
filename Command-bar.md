@@ -1,6 +1,6 @@
 A new tab opens as Dia's command bar over the page you're on, like Arc, instead of as a new tab page. It's the same bar the new tab page has, so its suggestions, chats, `@` and `/` all work as usual.
 
-![Command bar off, then on](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-commandBar.webp)
+![Command bar over a page](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-commandBar.png)
 
 ## Turn it on
 
