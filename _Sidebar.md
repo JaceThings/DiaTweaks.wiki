@@ -6,39 +6,39 @@
 - **Toolbar**
   - [Hide Toolbar](Hide-Toolbar)
   - [Show Toolbar on Hover](Show-Toolbar-on-Hover)
-  - [Show Toolbar with Sidebar](Show-Toolbar-with-Sidebar)
   - [Show Toolbar on New Tabs](Show-Toolbar-on-New-Tabs)
+  - [Show Toolbar with Sidebar](Show-Toolbar-with-Sidebar)
   - [Hide Site Color in Tab Bar](Hide-Site-Color-in-Tab-Bar)
 - **Toolbar Items**
   - [Always Show Address Field](Always-Show-Address-Field)
-  - [Hide Sidebar Button](Hide-Sidebar-Button)
   - [Hide Chat Button](Hide-Chat-Button)
+  - [Hide Sidebar Button](Hide-Sidebar-Button)
 - **Sidebar & Tab Bar**
-  - [Hide Chats Button](Hide-Chats-Button)
-  - [Compact Sidebar Header](Compact-Sidebar-Header)
   - [Profile Emoji](Profile-Emoji)
-  - [Hide Recent Tabs Button](Hide-Recent-Tabs-Button)
-  - [Hide Pinned Tab Border](Hide-Pinned-Tab-Border)
   - [Translucent Sidebar](Translucent-Sidebar)
+  - [Compact Sidebar Header](Compact-Sidebar-Header)
+  - [Hide Chats Button](Hide-Chats-Button)
+  - [Hide Pinned Tab Border](Hide-Pinned-Tab-Border)
+  - [Hide Recent Tabs Button](Hide-Recent-Tabs-Button)
 - **Tabs & Downloads**
-  - [Close Tabs from Tab Switcher](Close-Tabs-from-Tab-Switcher)
   - [Don’t Open Downloads List](Don’t-Open-Downloads-List)
+  - [Close Tabs from Tab Switcher](Close-Tabs-from-Tab-Switcher)
 - **Command Bar**
+  - [Compact Command Bar](Compact-Command-Bar)
+  - [Compact with Chat Usage Too](Compact-with-Chat-Usage-Too)
   - [Open New Tabs in Command Bar](Open-New-Tabs-in-Command-Bar)
   - [Blur Page Behind](Blur-Page-Behind)
   - [Darken Page Behind](Darken-Page-Behind)
-  - [Compact Command Bar](Compact-Command-Bar)
-  - [Compact with Chat Usage Too](Compact-with-Chat-Usage-Too)
   - [Hide Upgrade Banner](Hide-Upgrade-Banner)
 - **Window**
+  - [Window Material](Window-Material)
   - [Keep Windows Active](Keep-Windows-Active)
   - [macOS 26 Window Corners](macOS-26-Window-Corners)
   - [Hide Window Controls](Hide-Window-Controls)
-  - [Window Material](Window-Material)
 - **Passwords**
+  - [Allow 1Password](Allow-1Password)
   - [Allow iCloud Passkeys](Allow-iCloud-Passkeys)
   - [Allow iCloud Passwords](Allow-iCloud-Passwords)
-  - [Allow 1Password](Allow-1Password)
 - **Commands**
   - [Group Tabs by Domain](Group-Tabs-by-Domain)
 - **Making tweaks**
