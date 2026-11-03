@@ -6,7 +6,7 @@ Rounds browser windows to 26 points, like apps with a toolbar on macOS 26, inste
 
 ## Turn it on
 
-Open **Dia → Settings → Patches** and switch on **macOS 26 window corners**. Or run:
+Open **Dia → Settings → Patches** and switch on **macOS 26 Window Corners**. Or run:
 
 ```sh
 diatweaks enable windowCorners
@@ -17,7 +17,7 @@ diatweaks enable windowCorners
 <details>
 <summary><strong>Does it work with tabs at the top?</strong></summary>
 
-Yes. With [Hide traffic lights](Hide-traffic-lights) on, the pinned tabs sit in the corner and round to match it.
+Yes. With [Hide Window Controls](Hide-traffic-lights) on, the pinned tabs sit in the corner and round to match it.
 
 </details>
 

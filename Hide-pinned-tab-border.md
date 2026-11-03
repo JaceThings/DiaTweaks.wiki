@@ -6,7 +6,7 @@ Removes the colored border around the selected pinned tab. The tab keeps its tin
 
 ## Turn it on
 
-Open **Dia → Settings → Patches** and switch on **Hide pinned tab border**. Or run:
+Open **Dia → Settings → Patches** and switch on **Hide Pinned Tab Border**. Or run:
 
 ```sh
 diatweaks enable hidePinnedTabBorder

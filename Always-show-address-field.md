@@ -6,7 +6,7 @@ The address field keeps its background and its bookmark, split view and site but
 
 ## Turn it on
 
-Open **Dia → Settings → Patches** and switch on **Always show address field**. Or run:
+Open **Dia → Settings → Patches** and switch on **Always Show Address Field**. Or run:
 
 ```sh
 diatweaks enable showAddressField
@@ -14,7 +14,7 @@ diatweaks enable showAddressField
 
 ## Works with
 
-[Hide toolbar](Hide-toolbar). The field only shows while the toolbar does.
+[Hide Toolbar](Hide-toolbar). The field only shows while the toolbar does.
 
 ## FAQ
 

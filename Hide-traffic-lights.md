@@ -6,7 +6,7 @@ Hides the close, minimize and zoom buttons. ⌘W, ⌘M and the Window menu still
 
 ## Turn it on
 
-Open **Dia → Settings → Patches** and switch on **Hide traffic lights**. Or run:
+Open **Dia → Settings → Patches** and switch on **Hide Window Controls**. Or run:
 
 ```sh
 diatweaks enable hideTrafficLights

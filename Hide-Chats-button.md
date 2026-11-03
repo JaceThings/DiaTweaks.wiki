@@ -7,7 +7,7 @@ Hides the **Chats** button at the bottom of the sidebar, or in the tab bar when 
 
 ## Turn it on
 
-Open **Dia → Settings → Patches** and switch on **Hide Chats button**. Or run:
+Open **Dia → Settings → Patches** and switch on **Hide Chats Button**. Or run:
 
 ```sh
 diatweaks enable hideChatsButton

@@ -5,7 +5,7 @@ Moves the pinned tabs up into the empty space under the window buttons, and puts
 
 ## Turn it on
 
-Open **Dia → Settings → Patches** and switch on **Compact sidebar header**. Or run:
+Open **Dia → Settings → Patches** and switch on **Compact Sidebar Header**. Or run:
 
 ```sh
 diatweaks enable compactSidebarHeader

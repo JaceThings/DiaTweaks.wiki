@@ -5,7 +5,7 @@ Dia rounds all four corners of the page, even the two next to the sidebar. This 
 
 ## Turn it on
 
-It's on by default. Open **Dia → Settings → Patches** and switch on **Square corners by the sidebar**. Or run:
+It's on by default. Open **Dia → Settings → Patches** and switch on **Square Corners Next to Sidebar**. Or run:
 
 ```sh
 diatweaks enable squareSidebarCorners
@@ -13,7 +13,7 @@ diatweaks enable squareSidebarCorners
 
 ## Needs
 
-[Edge-to-edge web content](Edge-to-edge-web-content). Settings only shows this switch while that's on, and `diatweaks enable squareSidebarCorners` offers to turn it on too.
+[Edge-to-Edge Web Pages](Edge-to-edge-web-content). Settings only shows this switch while that's on, and `diatweaks enable squareSidebarCorners` offers to turn it on too.
 
 ## FAQ
 

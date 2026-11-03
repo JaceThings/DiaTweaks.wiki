@@ -1,5 +1,5 @@
 
-With [Hide toolbar](Hide-toolbar) on, open the sidebar and the toolbar comes back, so you can see and type in the address bar. Close the sidebar and it hides again.
+With [Hide Toolbar](Hide-toolbar) on, open the sidebar and the toolbar comes back, so you can see and type in the address bar. Close the sidebar and it hides again.
 
 <!-- Screenshots: sidebar closed, then sidebar open.
      Crop like Hide toolbar: the top of the page, with the sidebar's edge.
@@ -11,7 +11,7 @@ With [Hide toolbar](Hide-toolbar) on, open the sidebar and the toolbar comes bac
 
 ## Turn it on
 
-Open **Dia → Settings → Patches** and switch on **Show toolbar with the sidebar**. Or run:
+Open **Dia → Settings → Patches** and switch on **Show Toolbar with Sidebar**. Or run:
 
 ```sh
 diatweaks enable showToolbarWithSidebar
@@ -19,7 +19,7 @@ diatweaks enable showToolbarWithSidebar
 
 ## Needs
 
-[Hide toolbar](Hide-toolbar). Settings only shows this switch while that's on, and `diatweaks enable showToolbarWithSidebar` offers to turn it on too.
+[Hide Toolbar](Hide-toolbar). Settings only shows this switch while that's on, and `diatweaks enable showToolbarWithSidebar` offers to turn it on too.
 
 ## FAQ
 
@@ -40,6 +40,6 @@ That sidebar floats over the page and goes away on its own, so the toolbar stays
 <details>
 <summary><strong>Does it work with tabs at the top?</strong></summary>
 
-There's no sidebar with tabs at the top, so the toolbar stays hidden. Use [Reveal toolbar on hover](Reveal-toolbar-on-hover) instead.
+There's no sidebar with tabs at the top, so the toolbar stays hidden. Use [Show Toolbar on Hover](Reveal-toolbar-on-hover) instead.
 
 </details>

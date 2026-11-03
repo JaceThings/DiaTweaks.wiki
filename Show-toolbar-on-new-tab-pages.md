@@ -1,5 +1,5 @@
 
-With [Hide toolbar](Hide-toolbar) on, new tab pages keep the toolbar and the bookmarks bar, so you can click a bookmark or type an address straight away. Once a site opens, they hide again.
+With [Hide Toolbar](Hide-toolbar) on, new tab pages keep the toolbar and the bookmarks bar, so you can click a bookmark or type an address straight away. Once a site opens, they hide again.
 
 | Tabs in the sidebar | Tabs at the top |
 |:---:|:---:|
@@ -7,7 +7,7 @@ With [Hide toolbar](Hide-toolbar) on, new tab pages keep the toolbar and the boo
 
 ## Turn it on
 
-Open **Dia → Settings → Patches** and switch on **Show toolbar on new tab pages**. Or run:
+Open **Dia → Settings → Patches** and switch on **Show Toolbar on New Tabs**. Or run:
 
 ```sh
 diatweaks enable showToolbarOnNewTab
@@ -15,7 +15,7 @@ diatweaks enable showToolbarOnNewTab
 
 ## Needs
 
-[Hide toolbar](Hide-toolbar). Settings only shows this switch while that's on, and `diatweaks enable showToolbarOnNewTab` offers to turn it on too.
+[Hide Toolbar](Hide-toolbar). Settings only shows this switch while that's on, and `diatweaks enable showToolbarOnNewTab` offers to turn it on too.
 
 ## FAQ
 

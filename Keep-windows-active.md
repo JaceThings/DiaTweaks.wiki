@@ -7,7 +7,7 @@ Keeps a Dia window's deep shadow, sidebar colour and window buttons after you cl
 
 ## Turn it on
 
-Open **Dia → Settings → Patches** and switch on **Keep windows active**. Or run:
+Open **Dia → Settings → Patches** and switch on **Keep Windows Active**. Or run:
 
 ```sh
 diatweaks enable keepWindowsActive

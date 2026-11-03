@@ -4,7 +4,7 @@ Puts a macOS material or Liquid Glass behind the tabs and sidebar instead of you
 
 ## Turn it on
 
-Open **Dia → Settings → Patches** and switch on **Window material**. Or run:
+Open **Dia → Settings → Patches** and switch on **Window Material**. Or run:
 
 ```sh
 diatweaks enable windowMaterial

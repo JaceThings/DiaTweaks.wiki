@@ -6,7 +6,7 @@ Gives each profile an emoji, which takes the place of its dot in the profile swi
 
 ## Turn it on
 
-It's on by default. To check, open **Dia → Settings → Patches** and look for **Profile emoji**. Or run:
+It's on by default. To check, open **Dia → Settings → Patches** and look for **Profile Emoji**. Or run:
 
 ```sh
 diatweaks enable profileEmoji

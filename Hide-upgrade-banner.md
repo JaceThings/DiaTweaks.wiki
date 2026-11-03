@@ -5,7 +5,7 @@ Hides the "Looking for chat? Upgrade to Better Days." banner that Dia shows unde
 
 ## Turn it on
 
-Open **Dia → Settings → Patches** and switch on **Hide upgrade banner**. Or run:
+Open **Dia → Settings → Patches** and switch on **Hide Upgrade Banner**. Or run:
 
 ```sh
 diatweaks enable hideUpgradeBanner

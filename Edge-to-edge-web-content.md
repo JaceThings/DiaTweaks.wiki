@@ -7,7 +7,7 @@ Dia leaves a thin gap between the page and the edges of the window. This tweak r
 
 ## Turn it on
 
-It's on by default. Open **Dia → Settings → Patches** and switch on **Edge-to-edge web content**. Or run:
+It's on by default. Open **Dia → Settings → Patches** and switch on **Edge-to-Edge Web Pages**. Or run:
 
 ```sh
 diatweaks enable edgeToEdge
@@ -15,7 +15,7 @@ diatweaks enable edgeToEdge
 
 ## Works with
 
-[Square corners by the sidebar](Square-corners-by-the-sidebar) only works with this on.
+[Square Corners Next to Sidebar](Square-corners-by-the-sidebar) only works with this on.
 
 ## FAQ
 

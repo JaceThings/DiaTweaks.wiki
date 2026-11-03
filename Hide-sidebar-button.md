@@ -7,7 +7,7 @@ Hides the sidebar button at the top left of the toolbar.
 
 ## Turn it on
 
-Open **Dia → Settings → Patches** and switch on **Hide sidebar button**. Or run:
+Open **Dia → Settings → Patches** and switch on **Hide Sidebar Button**. Or run:
 
 ```sh
 diatweaks enable hideSidebarButton
@@ -15,4 +15,4 @@ diatweaks enable hideSidebarButton
 
 ## Works with
 
-While [Hide toolbar](Hide-toolbar) is on, the button is hidden with the rest of the toolbar and this switch is greyed out in Settings. With [Reveal toolbar on hover](Reveal-toolbar-on-hover) too, the button stays hidden when the toolbar shows, as long as this tweak is on.
+While [Hide Toolbar](Hide-toolbar) is on, the button is hidden with the rest of the toolbar and this switch is greyed out in Settings. With [Show Toolbar on Hover](Reveal-toolbar-on-hover) too, the button stays hidden when the toolbar shows, as long as this tweak is on.

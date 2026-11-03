@@ -1,10 +1,10 @@
 Stops the downloads list opening over the page each time a download starts. The downloads button still shows the download, and clicking it opens the list.
 
-![Don't pop up downloads](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-quietDownloads.webp)
+![Don’t Open Downloads List](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-quietDownloads.webp)
 
 ## Turn it on
 
-Open **Dia → Settings → Patches** and switch on **Don't pop up downloads**. Or run:
+Open **Dia → Settings → Patches** and switch on **Don’t Open Downloads List**. Or run:
 
 ```sh
 diatweaks enable quietDownloads

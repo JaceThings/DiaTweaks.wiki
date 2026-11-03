@@ -7,7 +7,7 @@ Hides the recent tabs button: the small arrow next to **Chats** at the bottom of
 
 ## Turn it on
 
-Open **Dia → Settings → Patches** and switch on **Hide recent tabs button**. Or run:
+Open **Dia → Settings → Patches** and switch on **Hide Recent Tabs Button**. Or run:
 
 ```sh
 diatweaks enable hideRecentTabsButton
