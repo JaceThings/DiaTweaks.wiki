@@ -26,6 +26,7 @@ On the same page, under **Options**:
 - [Blur Page Behind](Blur-Page-Behind) and [Darken Page Behind](Darken-Page-Behind), both on to begin with. They cover the page and move with it when the sidebar slides, but leave the sidebar alone.
 - Sliders for **Space Above Bar**, **Darkness** and **Blur Radius**. Type a number into the box beside one, or press **↑** and **↓** to step it by 1, or by 10 with **Shift**.
 - **Blur Sidebar Too**, to blur the whole window behind the bar.
+- [Remember What You Typed](Remember-What-You-Typed), off to begin with, so the bar comes back with what you typed before Escape.
 
 To go back to the defaults, set them to these:
 

@@ -31,6 +31,7 @@
   - [Open New Tabs in Command Bar](Open-New-Tabs-in-Command-Bar)
   - [Blur Page Behind](Blur-Page-Behind)
   - [Darken Page Behind](Darken-Page-Behind)
+  - [Remember What You Typed](Remember-What-You-Typed)
   - [Hide Upgrade Banner](Hide-Upgrade-Banner)
 - **Window**
   - [Window Material](Window-Material)

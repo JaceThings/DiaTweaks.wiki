@@ -60,6 +60,7 @@ Every tweak DiaTweaks adds to Dia. Turn them on and off in **Dia â†’ Settings â†
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/commandBar.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Open-New-Tabs-in-Command-Bar">Open New Tabs in Command Bar</a></td><td>Opens a new tab as Dia's command bar over the page you're on</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/commandBarBlur.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Blur-Page-Behind">Blur Page Behind</a></td><td>Blurs the page behind the command bar</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/commandBarDarken.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Darken-Page-Behind">Darken Page Behind</a></td><td>Darkens the page behind the command bar</td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/commandBarKeepText.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Remember-What-You-Typed">Remember What You Typed</a></td><td>Brings back what you typed when you open the command bar again</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideUpgradeBanner.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Upgrade-Banner">Hide Upgrade Banner</a></td><td>Hides the chat upgrade banner under the command bar</td></tr>
 </table>
 
