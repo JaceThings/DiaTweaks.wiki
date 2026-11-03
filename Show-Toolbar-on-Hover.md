@@ -1,5 +1,5 @@
 
-With [Hide Toolbar](Hide-toolbar) on, move the pointer to the very top of the page and the toolbar fades in over it. It hides again when the pointer moves away.
+With [Hide Toolbar](Hide-Toolbar) on, move the pointer to the very top of the page and the toolbar fades in over it. It hides again when the pointer moves away.
 
 <!-- Screenshots: before (pointer away) and after (pointer at the top).
      Crop like Hide toolbar: the top of the page, right of the sidebar.
@@ -19,7 +19,7 @@ diatweaks enable revealToolbarOnHover
 
 ## Needs
 
-[Hide Toolbar](Hide-toolbar). Settings only shows this switch while that's on, and `diatweaks enable revealToolbarOnHover` offers to turn it on too.
+[Hide Toolbar](Hide-Toolbar). Settings only shows this switch while that's on, and `diatweaks enable revealToolbarOnHover` offers to turn it on too.
 
 ## FAQ
 

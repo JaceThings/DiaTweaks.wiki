@@ -15,6 +15,6 @@ diatweaks enable translucentSidebar
 <details>
 <summary><strong>Can I change the material?</strong></summary>
 
-Yes. Turn on [Window Material](Window-material) and pick one there. With Window material off, it uses the same material as the window's background.
+Yes. Turn on [Window Material](Window-Material) and pick one there. With Window material off, it uses the same material as the window's background.
 
 </details>

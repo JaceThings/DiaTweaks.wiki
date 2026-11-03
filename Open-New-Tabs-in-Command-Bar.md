@@ -14,7 +14,7 @@ diatweaks enable commandBar
 
 Press your New Tab shortcut or click **New Tab**, then type. Press **Return** or click a suggestion to open it in a new tab. Press **Escape** or **⌘W**, or click outside the bar, to go back to the page you were on. Pressing the shortcut again while the bar is open just puts you back in it.
 
-With [Hide Toolbar](Hide-toolbar) on, **⌘L** opens the same bar in the same place, filled in with the page's address, and what you pick opens in the tab you're on instead of a new one. When the toolbar is showing, ⌘L opens Dia's own bar under the address field as usual.
+With [Hide Toolbar](Hide-Toolbar) on, **⌘L** opens the same bar in the same place, filled in with the page's address, and what you pick opens in the tab you're on instead of a new one. When the toolbar is showing, ⌘L opens Dia's own bar under the address field as usual.
 
 Close a window's last tab and the window goes blank, with no new tab page and no bar. Your New Tab shortcut or the **New Tab** button opens the bar over the blank window without making another tab, and what you pick opens right there. With no page behind it, the bar doesn't blur or darken anything.
 
@@ -23,7 +23,7 @@ Close a window's last tab and the window goes blank, with no new tab page and no
 On the same page, under **Options**:
 
 - **Position**: **Like Spotlight** puts the bar centred across the screen, a little above the middle, kept inside the Dia window. **Center of Window** puts it in the middle of the window.
-- [Blur Page Behind](Blur-the-page-behind) and [Darken Page Behind](Darken-the-page-behind), both on to begin with. They cover the page and move with it when the sidebar slides, but leave the sidebar alone.
+- [Blur Page Behind](Blur-Page-Behind) and [Darken Page Behind](Darken-Page-Behind), both on to begin with. They cover the page and move with it when the sidebar slides, but leave the sidebar alone.
 - Sliders for **Space Above Bar**, **Darkness** and **Blur Radius**. Type a number into the box beside one, or press **↑** and **↓** to step it by 1, or by 10 with **Shift**.
 - **Blur Sidebar Too**, to blur the whole window behind the bar.
 

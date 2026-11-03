@@ -15,7 +15,7 @@ diatweaks enable hideChatButton
 
 ## Works with
 
-While [Hide Toolbar](Hide-toolbar) is on, the button is hidden with the rest of the toolbar and this switch is greyed out in Settings. With [Show Toolbar on Hover](Reveal-toolbar-on-hover) too, the button stays hidden when the toolbar shows, as long as this tweak is on.
+While [Hide Toolbar](Hide-Toolbar) is on, the button is hidden with the rest of the toolbar and this switch is greyed out in Settings. With [Show Toolbar on Hover](Show-Toolbar-on-Hover) too, the button stays hidden when the toolbar shows, as long as this tweak is on.
 
 ## FAQ
 

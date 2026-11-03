@@ -13,7 +13,7 @@ diatweaks enable squareSidebarCorners
 
 ## Needs
 
-[Edge-to-Edge Web Pages](Edge-to-edge-web-content). Settings only shows this switch while that's on, and `diatweaks enable squareSidebarCorners` offers to turn it on too.
+[Edge-to-Edge Web Pages](Edge-to-Edge-Web-Pages). Settings only shows this switch while that's on, and `diatweaks enable squareSidebarCorners` offers to turn it on too.
 
 ## FAQ
 

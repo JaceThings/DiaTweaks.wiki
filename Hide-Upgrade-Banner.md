@@ -23,6 +23,6 @@ Dia only shows the banner to accounts without chat usage. With chat usage there'
 <details>
 <summary><strong>What about Command bar?</strong></summary>
 
-[Command bar](Command-bar) doesn't show the banner either way: it sits under the new tab page, which Command bar hides.
+[Command bar](Open-New-Tabs-in-Command-Bar) doesn't show the banner either way: it sits under the new tab page, which Command bar hides.
 
 </details>

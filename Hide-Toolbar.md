@@ -13,9 +13,9 @@ diatweaks enable hideToolbar
 
 ## Works with
 
-- [Show Toolbar on Hover](Reveal-toolbar-on-hover) shows the toolbar again while the pointer is at the top of the page.
-- [Command bar](Command-bar) opens ⌘L's bar over the page, where a new tab's opens, while the toolbar is hidden.
-- [Hide Sidebar Button](Hide-sidebar-button) and [Hide Chat Button](Hide-Chat-button) are greyed out in Settings while this is on, because their buttons are hidden with the toolbar.
+- [Show Toolbar on Hover](Show-Toolbar-on-Hover) shows the toolbar again while the pointer is at the top of the page.
+- [Command bar](Open-New-Tabs-in-Command-Bar) opens ⌘L's bar over the page, where a new tab's opens, while the toolbar is hidden.
+- [Hide Sidebar Button](Hide-Sidebar-Button) and [Hide Chat Button](Hide-Chat-Button) are greyed out in Settings while this is on, because their buttons are hidden with the toolbar.
 
 ## FAQ
 

@@ -15,7 +15,7 @@ diatweaks enable edgeToEdge
 
 ## Works with
 
-[Square Corners Next to Sidebar](Square-corners-by-the-sidebar) only works with this on.
+[Square Corners Next to Sidebar](Square-Corners-Next-to-Sidebar) only works with this on.
 
 ## FAQ
 

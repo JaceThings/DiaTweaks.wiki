@@ -14,7 +14,7 @@ diatweaks enable showAddressField
 
 ## Works with
 
-[Hide Toolbar](Hide-toolbar). The field only shows while the toolbar does.
+[Hide Toolbar](Hide-Toolbar). The field only shows while the toolbar does.
 
 ## FAQ
 
