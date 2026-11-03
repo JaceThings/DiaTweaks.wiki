@@ -2,7 +2,7 @@ Apple's iCloud Passwords extension fills and saves your Apple Passwords in Dia a
 
 ## Turn it on
 
-It's off by default, since it keeps the original Dia running in the background. Open **Dia → Settings → Patches** and switch on **Allow iCloud Passwords**. Or run:
+It's off by default. Open **Dia → Settings → Patches** and switch on **Allow iCloud Passwords**. Or run:
 
 ```sh
 diatweaks enable icloudPasswords
@@ -13,9 +13,16 @@ Then add **iCloud Passwords** from the Chrome Web Store and click its icon. If i
 ## FAQ
 
 <details>
-<summary><strong>Why is there a second Dia in the Dock?</strong></summary>
+<summary><strong>Why does a second Dia flash in the Dock?</strong></summary>
 
-macOS only lets Apple's password helper run under the Dia Apple approved, so DiaTweaks keeps a copy of the original Dia running while the extension is connected and passes the extension's messages through it. That copy has no windows, and it quits 10 minutes after the extension last used it, or when Dia quits.
+macOS only lets Apple's password helper start under the Dia Apple approved, and it only checks as the helper starts. So each time the extension connects, usually once per profile as Dia opens, DiaTweaks opens the original Dia it keeps, without windows, just long enough to start the helper, then quits it. Its icon shows in the Dock for about half a second. After that the extension talks to Apple's helper directly.
+
+</details>
+
+<details>
+<summary><strong>Why does the pairing window say "(null)"?</strong></summary>
+
+Apple's helper names the browser after the app that started it, and by then the original Dia has quit. Pairing still works.
 
 </details>
 
