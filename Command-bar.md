@@ -12,17 +12,20 @@ diatweaks enable commandBar
 
 ## Use it
 
-Press your New Tab shortcut or click **New Tab**, then type. Press **Return** or click a suggestion to open it in a new tab. Press **Escape** or **⌘W**, or click outside the bar, to go back to the page you were on.
+Press your New Tab shortcut or click **New Tab**, then type. Press **Return** or click a suggestion to open it in a new tab. Press **Escape** or **⌘W**, or click outside the bar, to go back to the page you were on. Pressing the shortcut again while the bar is open just puts you back in it.
 
-Close a window's last tab and the window goes blank, with no new tab page and no bar, until you press your New Tab shortcut. With no page behind it, the bar doesn't blur or darken anything.
+Close a window's last tab and the window goes blank, with no new tab page and no bar. Your New Tab shortcut or the **New Tab** button opens the bar over the blank window without making another tab, and what you pick opens right there. With no page behind it, the bar doesn't blur or darken anything.
 
 ## Options
 
 On the same page, under **Options**:
 
 - **Position**: **macOS center** puts the bar centred across the screen, a little above the middle, kept inside the Dia window. **Center of the window** puts it in the middle of the window.
-- [Blur the page behind](Blur-the-page-behind) and [Darken the page behind](Darken-the-page-behind), both on to begin with. They cover the page, not the sidebar.
-- The sliders below them, which you can also type a number into, and **Blur the sidebar too**. To go back to the defaults, set them to these:
+- [Blur the page behind](Blur-the-page-behind) and [Darken the page behind](Darken-the-page-behind), both on to begin with. They cover the page and move with it when the sidebar slides, but leave the sidebar alone.
+- Sliders for **Room above the bar in macOS center**, **Darkness** and **Blur radius**. Type a number into the box beside one, or press **↑** and **↓** to step it by 1, or by 10 with **Shift**.
+- **Blur the sidebar too**, to blur the whole window behind the bar.
+
+To go back to the defaults, set them to these:
 
 | Option | Default |
 | --- | --- |
@@ -43,7 +46,14 @@ The bar opens a real tab and waits there, so whatever you pick loads in it. Goin
 <details>
 <summary><strong>What about a new window?</strong></summary>
 
-It opens with the bar over it. Going back closes the window.
+It opens with the bar over it, without blur or darkening. Going back closes the window.
+
+</details>
+
+<details>
+<summary><strong>Why does a blank window still show a New Tab in the sidebar?</strong></summary>
+
+Dia always keeps a tab in a window, so the blank window is that tab with its new tab page hidden. It closes as soon as you move to another tab.
 
 </details>
 

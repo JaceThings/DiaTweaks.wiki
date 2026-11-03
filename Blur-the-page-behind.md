@@ -10,6 +10,10 @@ It's on by default. Open **Dia → Settings → Patches → Command bar** and sw
 diatweaks disable commandBarBlur
 ```
 
+## Options
+
+On the [Command bar](Command-bar) page, **Blur radius** sets how strong the blur is (4 pt to begin with), and **Blur the sidebar too** blurs the whole window behind the bar instead of only the page.
+
 ## Needs
 
 [Command bar](Command-bar). Settings only shows this switch while that's on, and `diatweaks enable commandBarBlur` offers to turn it on too.
