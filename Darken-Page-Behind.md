@@ -1,6 +1,6 @@
 Darkens the page behind the [command bar](Open-New-Tabs-in-Command-Bar) while it's open.
 
-![Darken the page behind off, then on](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-commandBarDarken.webp)
+![Darken Page Behind off, then on](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-commandBarDarken.webp)
 
 ## Turn it off
 

@@ -22,7 +22,7 @@ diatweaks enable hideToolbar
 <details>
 <summary><strong>Where did the bookmarks bar go?</strong></summary>
 
-Dia puts it right under the toolbar, so it hides too. With Reveal toolbar on hover, it comes back with the toolbar.
+Dia puts it right under the toolbar, so it hides too. With [Show Toolbar on Hover](Show-Toolbar-on-Hover), it comes back with the toolbar.
 
 </details>
 

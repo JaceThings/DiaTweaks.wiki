@@ -3,7 +3,7 @@ Dia leaves a thin gap between the page and the edges of the window. This tweak r
 
 | Vertical tabs | Horizontal tabs |
 |:---:|:---:|
-| ![Edge-to-edge web content with vertical tabs](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-edgeToEdge.webp) | ![Edge-to-edge web content with horizontal tabs](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/horizontal-edgeToEdge.webp) |
+| ![Edge-to-Edge Web Pages with vertical tabs](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-edgeToEdge.webp) | ![Edge-to-Edge Web Pages with horizontal tabs](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/horizontal-edgeToEdge.webp) |
 
 ## Turn it on
 

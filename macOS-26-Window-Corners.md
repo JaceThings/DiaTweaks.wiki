@@ -22,7 +22,7 @@ Yes. With [Hide Window Controls](Hide-Window-Controls) on, the pinned tabs sit i
 </details>
 
 <details>
-<summary><strong>Does it work with edge-to-edge web content?</strong></summary>
+<summary><strong>Does it work with Edge-to-Edge Web Pages?</strong></summary>
 
 Yes. The page reaches the window's edge with the same 26 point corners.
 

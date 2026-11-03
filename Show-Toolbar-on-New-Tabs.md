@@ -3,7 +3,7 @@ With [Hide Toolbar](Hide-Toolbar) on, new tab pages keep the toolbar and the boo
 
 | Tabs in the sidebar | Tabs at the top |
 |:---:|:---:|
-| ![Show toolbar on new tab pages off, then on, with tabs in the sidebar](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-showToolbarOnNewTab.webp) | ![Show toolbar on new tab pages off, then on, with tabs at the top](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/horizontal-showToolbarOnNewTab.webp) |
+| ![Show Toolbar on New Tabs off, then on, with tabs in the sidebar](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-showToolbarOnNewTab.webp) | ![Show Toolbar on New Tabs off, then on, with tabs at the top](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/horizontal-showToolbarOnNewTab.webp) |
 
 ## Turn it on
 

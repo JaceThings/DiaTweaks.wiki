@@ -1,6 +1,6 @@
 Blurs the page behind the [command bar](Open-New-Tabs-in-Command-Bar) while it's open.
 
-![Blur the page behind off, then on](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-commandBarBlur.webp)
+![Blur Page Behind off, then on](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-commandBarBlur.webp)
 
 ## Turn it off
 
