@@ -15,20 +15,20 @@
   - [Hide Chat button](Hide-Chat-button)
 - **Sidebar & Tab Bar**
   - [Hide Chats button](Hide-Chats-button)
-  - [Hide recent tabs button](Hide-recent-tabs-button)
   - [Compact sidebar header](Compact-sidebar-header)
   - [Profile emoji](Profile-emoji)
+  - [Hide recent tabs button](Hide-recent-tabs-button)
   - [Hide pinned tab border](Hide-pinned-tab-border)
   - [Translucent sidebar](Translucent-sidebar)
-  - [Don't pop up downloads](Don't-pop-up-downloads)
-- **Tabs**
+- **Tabs & Downloads**
   - [Close tabs from the tab switcher](Close-tabs-from-the-tab-switcher)
+  - [Don't pop up downloads](Don't-pop-up-downloads)
+- **Command Bar**
   - [Command bar](Command-bar)
   - [Blur the page behind](Blur-the-page-behind)
   - [Darken the page behind](Darken-the-page-behind)
-- **Command Bar**
-  - [Hide upgrade banner](Hide-upgrade-banner)
   - [Compact command bar](Compact-command-bar)
+  - [Hide upgrade banner](Hide-upgrade-banner)
 - **Window**
   - [Keep windows active](Keep-windows-active)
   - [macOS 26 window corners](macOS-26-window-corners)
