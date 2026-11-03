@@ -22,16 +22,16 @@ Close a window's last tab and the window goes blank, with no new tab page and no
 
 On the same page, under **Options**:
 
-- **Position**: **macOS center** puts the bar centred across the screen, a little above the middle, kept inside the Dia window. **Center of the window** puts it in the middle of the window.
+- **Position**: **Like Spotlight** puts the bar centred across the screen, a little above the middle, kept inside the Dia window. **Center of the window** puts it in the middle of the window.
 - [Blur the page behind](Blur-the-page-behind) and [Darken the page behind](Darken-the-page-behind), both on to begin with. They cover the page and move with it when the sidebar slides, but leave the sidebar alone.
-- Sliders for **Room above the bar in macOS center**, **Darkness** and **Blur radius**. Type a number into the box beside one, or press **↑** and **↓** to step it by 1, or by 10 with **Shift**.
+- Sliders for **Space above the bar**, **Darkness** and **Blur radius**. Type a number into the box beside one, or press **↑** and **↓** to step it by 1, or by 10 with **Shift**.
 - **Blur the sidebar too**, to blur the whole window behind the bar.
 
 To go back to the defaults, set them to these:
 
 | Option | Default |
 | --- | --- |
-| Room above the bar in macOS center | 30% |
+| Space above the bar | 30% |
 | Darkness | 24% |
 | Blur radius | 4 pt |
 | Blur the sidebar too | Off |

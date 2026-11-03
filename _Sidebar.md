@@ -8,7 +8,7 @@
   - [Reveal toolbar on hover](Reveal-toolbar-on-hover)
   - [Show toolbar with the sidebar](Show-toolbar-with-the-sidebar)
   - [Show toolbar on new tab pages](Show-toolbar-on-new-tab-pages)
-  - [Plain tab while the toolbar hides](Plain-tab-while-the-toolbar-hides)
+  - [Hide site color in the tab bar](Hide-site-color-in-the-tab-bar)
 - **Toolbar Items**
   - [Always show address field](Always-show-address-field)
   - [Hide sidebar button](Hide-sidebar-button)

@@ -17,7 +17,7 @@ Every tweak DiaTweaks adds to Dia. Turn them on and off in **Dia â†’ Settings â†
 <tr><td><a href="Reveal-toolbar-on-hover">Reveal toolbar on hover</a></td><td>Shows the hidden toolbar when the pointer is at the top of the page</td></tr>
 <tr><td><a href="Show-toolbar-with-the-sidebar">Show toolbar with the sidebar</a></td><td>Shows the hidden toolbar while the sidebar is open</td></tr>
 <tr><td><a href="Show-toolbar-on-new-tab-pages">Show toolbar on new tab pages</a></td><td>Keeps the hidden toolbar on new tab pages</td></tr>
-<tr><td><a href="Plain-tab-while-the-toolbar-hides">Plain tab while the toolbar hides</a></td><td>Keeps the selected tab at the top in the page colour while the toolbar is hidden</td></tr>
+<tr><td><a href="Hide-site-color-in-the-tab-bar">Hide site color in the tab bar</a></td><td>Keeps the selected tab at the top in the page colour while the toolbar is hidden</td></tr>
 </table>
 
 ## Toolbar Items

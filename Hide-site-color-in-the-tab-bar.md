@@ -1,11 +1,11 @@
 
 With tabs at the top and [Hide toolbar](Hide-toolbar) on, the selected tab keeps the page colour and its normal title instead of the site's colour. As the toolbar fades in on hover, the tab takes the site's colour again, so the two still run into each other.
 
-![Plain tab while the toolbar hides off, then on](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/horizontal-plainSelectedTab.webp)
+![Hide site color in the tab bar off, then on](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/horizontal-plainSelectedTab.webp)
 
 ## Turn it on
 
-Open **Dia → Settings → Patches** and switch on **Plain tab while the toolbar hides**. Or run:
+Open **Dia → Settings → Patches** and switch on **Hide site color in the tab bar**. Or run:
 
 ```sh
 diatweaks enable plainSelectedTab
