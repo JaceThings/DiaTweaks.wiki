@@ -1,9 +1,7 @@
 
 If your account has no chat usage, the command bar's **Add tabs or files** and dictation buttons only say they need it. This hides them and moves **Go** up beside what you type, so the bar fits on one line: in the bar from ⌘L, on the new tab page, and in [Command bar](Command-bar).
 
-| New tab page | ⌘L |
-|:---:|:---:|
-| ![Compact command bar off, then on, on the new tab page](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-compactCommandBar.webp) | ![Compact command bar off, then on, from ⌘L](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-compactCommandBar-popover.webp) |
+![Compact command bar off, then on, on the new tab page and from ⌘L](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-compactCommandBar.webp)
 
 ## Turn it on
 
