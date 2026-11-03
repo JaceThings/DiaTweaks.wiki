@@ -26,6 +26,15 @@ What we've learned about how Dia is built while making tweaks, and what worked w
 - **Sidebar show and hide.** Dia sets the page's frame inside an `NSAnimationContext` lasting 0.25 seconds. Read `duration` and `timingFunction` in the frame setter to match it.
 - **The white strip** at the page's edge while it resizes is Chromium redrawing the page a few frames late. It happens in stock Dia.
 
+## The new tab page
+
+- **Its bar works on its own.** The bar on the new tab page is `AssistantPanelUIBase.AssistantPanelRootView`. Moved into another view, even with its tab in the background, its suggestions, chats, `@` and `/` keep working, and what it opens loads in its own tab. Its "Add tabs or files" button only opens its menu while the new tab page shows, but typing `@` opens the same menu.
+- **Only a backdrop layer blurs the page.** Snapshots and `CIFilter` backgrounds can't see web content, which Chromium's GPU process draws. A private `CABackdropLayer` with a `gaussianBlur` `CAFilter` can.
+- **Going back before the first draw.** Focusing the previous tab from the new tab page's `-viewDidMoveToWindow` keeps the new tab page from ever showing. But Dia, still switching tabs, then takes the page's `WebContentsHostView` out of the window. The page keeps showing through Chromium's compositor layer but takes no clicks. Adding the view back before the window draws (a run loop observer on `kCFRunLoopBeforeWaiting`), pinned to its parent with constraints, fixes it.
+- **Overlays should live in the page's card.** Dia animates the card's layer when the sidebar slides, so a view placed from outside jumps to the end straight away. A subview of the card moves and clips with it.
+- **Closing a window's last tab** opens the new tab that replaces it before the old one is gone, so for a moment both are in `appleScriptTabs`. The Close Tab shortcut in `NSApp.currentEvent` is the only sign of a close at that moment.
+- **Shortcuts before Dia.** A local `NSEvent` monitor sees a menu's shortcut before the menu does, and returning `nil` stops it. The sidebar's New Tab button is `TabList.NewTabCellView`, which acts on `-mouseDown:`.
+
 ## The sidebar
 
 - **The sidebar that floats over the page** while tabs are hidden is `FloatingSidebarContainerView`, a separate popover with its own tint and effect views. Restyle it on its own, not through the window.
