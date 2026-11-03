@@ -1,0 +1,70 @@
+Part of [Discoveries](Discoveries).
+
+## The window
+
+### Corners
+
+Dia's windows have no toolbar, so macOS gives them 16 point corners rather than the 26 points of macOS 26 apps. The private `-_setCornerRadius:` followed by `-_updateWindowCornerMask` changes them.
+
+### The background is tiled
+
+`WindowFrameBackgroundView` holds several `WindowBackgroundBaseView` tiles of `NSVisualEffectView` around the page, not one view behind it. Each tile blurs on its own, so the seams flash while the sidebar slides. Giving every tile the whole window's frame removes the seams, and the color doesn't change.
+
+### The theme color is a separate layer
+
+`WindowBackgroundOverlayTintView` sits above the tiles. To see through the window:
+
+- hide it
+- set `window.opaque = NO` and `backgroundColor = clearColor`
+- set the tiles to `NSVisualEffectBlendingModeBehindWindow` and `NSVisualEffectStateActive`, or they go flat when Dia isn't in front
+
+### Two copies of the tint
+
+The selected tab draws its own small `WindowBackgroundOverlayTintView`. When looking for the window's tint, only take one whose grandparent is the theme frame.
+
+### Glass
+
+`NSGlassEffectView` has 24 private variants, set through `_variant`. Once drawn, a glass view keeps the variant it had, so make a new view to change variant.
+
+### Dia's own toasts
+
+Dia 1.56 shows its own toasts, such as "Copied Current URL" after ⇧⌘C, in a `_TtC11DiaToastsV210ToastPanel`. Older versions don't have the class, so checking for it tells whether a tweak's own toast would show twice.
+
+## The page
+
+### The rounded page
+
+It's an `ARCUI.FlippedView` inside `ContentContainerView`. Its layer's `cornerRadius` does the clipping.
+
+### Different corners need `cornerRadii`, not a mask
+
+Dia crossfades a page that has a mask whenever it resizes. CALayer's private `cornerRadii` takes four sizes, in on-screen order from the top left, and animates like any property. Setting `cornerRadius` afterwards doesn't reset them.
+
+### Shadow and border are paths
+
+An `ARCUI.ShadowView` draws a `shadowPath`, masked by a `CAShapeLayer` so the shadow only shows outside the page, plus a `CAShapeLayer` stroke for the border. All three have Dia's corner shape baked in, and need reshaping with the page.
+
+### Dia animates those paths itself
+
+It uses the keys `pathAnimation` and `shadowPathAnimation`. A separate animation of your own drifts out of step. Instead:
+
+- reshape the animation's `fromValue` and `toValue` as Dia adds it (`-addAnimation:forKey:`)
+- reshape paths as Dia sets them (`-setPath:`, `-setShadowPath:`)
+
+Changing them later in layout shows Dia's shape for one frame.
+
+### Mask layers have no superlayer
+
+Walking up from a layer won't find the page it belongs to. Keep a weak map from each layer you change to its page.
+
+### Animation starts from the screen
+
+Dia often starts an animation from a path you set earlier. Remember the paths you set, and map them back to Dia's own before reshaping again.
+
+### Sidebar show and hide
+
+Dia sets the page's frame inside an `NSAnimationContext` lasting 0.25 seconds. Read `duration` and `timingFunction` in the frame setter to match it.
+
+### The white strip
+
+The strip at the page's edge while it resizes is Chromium redrawing the page a few frames late. It happens in stock Dia.

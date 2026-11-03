@@ -45,3 +45,11 @@
   - [Group Tabs by Domain](Group-Tabs-by-Domain)
 - **Making tweaks**
   - [Discoveries](Discoveries)
+    - [Reading Dia's State](Discoveries-Reading-Dias-State)
+    - [Window and Page](Discoveries-Window-and-Page)
+    - [Command Bar](Discoveries-Command-Bar)
+    - [Sidebar](Discoveries-Sidebar)
+    - [Tabs and Windows](Discoveries-Tabs-and-Windows)
+    - [Password Managers](Discoveries-Password-Managers)
+    - [Settings](Discoveries-Settings)
+    - [Testing](Discoveries-Testing)
