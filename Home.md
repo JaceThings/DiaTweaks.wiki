@@ -17,6 +17,7 @@ Every tweak DiaTweaks adds to Dia. Turn them on and off in **Dia â†’ Settings â†
 <tr><td><a href="Reveal-toolbar-on-hover">Reveal toolbar on hover</a></td><td>Shows the hidden toolbar when the pointer is at the top of the page</td></tr>
 <tr><td><a href="Show-toolbar-with-the-sidebar">Show toolbar with the sidebar</a></td><td>Shows the hidden toolbar while the sidebar is open</td></tr>
 <tr><td><a href="Show-toolbar-on-new-tab-pages">Show toolbar on new tab pages</a></td><td>Keeps the hidden toolbar on new tab pages</td></tr>
+<tr><td><a href="Plain-tab-while-the-toolbar-hides">Plain tab while the toolbar hides</a></td><td>Keeps the selected tab at the top in the page colour while the toolbar is hidden</td></tr>
 </table>
 
 ## Toolbar Items
@@ -34,6 +35,7 @@ Every tweak DiaTweaks adds to Dia. Turn them on and off in **Dia â†’ Settings â†
 <tr><th width="280" align="left">Tweak</th><th width="520" align="left">What it does</th></tr>
 <tr><td><a href="Hide-Chats-button">Hide Chats button</a></td><td>Hides the Chats button in the tab bar or sidebar</td></tr>
 <tr><td><a href="Hide-recent-tabs-button">Hide recent tabs button</a></td><td>Hides the recent tabs button in the tab bar or sidebar</td></tr>
+<tr><td><a href="Compact-sidebar-header">Compact sidebar header</a></td><td>Moves the pinned tabs up into the space under the window buttons</td></tr>
 <tr><td><a href="Profile-emoji">Profile emoji</a></td><td>Shows an emoji in place of each profile's dot</td></tr>
 <tr><td><a href="Hide-pinned-tab-border">Hide pinned tab border</a></td><td>Removes the colored border around the selected pinned tab</td></tr>
 <tr><td><a href="Translucent-sidebar">Translucent sidebar</a></td><td>Lets the page show through the sidebar when it floats over it</td></tr>
@@ -48,6 +50,14 @@ Every tweak DiaTweaks adds to Dia. Turn them on and off in **Dia â†’ Settings â†
 <tr><td><a href="Command-bar">Command bar</a></td><td>Opens a new tab as Dia's command bar over the page you're on</td></tr>
 <tr><td><a href="Blur-the-page-behind">Blur the page behind</a></td><td>Blurs the page behind the command bar</td></tr>
 <tr><td><a href="Darken-the-page-behind">Darken the page behind</a></td><td>Darkens the page behind the command bar</td></tr>
+</table>
+
+## Command Bar
+
+<table>
+<tr><th width="280" align="left">Tweak</th><th width="520" align="left">What it does</th></tr>
+<tr><td><a href="Hide-upgrade-banner">Hide upgrade banner</a></td><td>Hides the chat upgrade banner under the command bar</td></tr>
+<tr><td><a href="Compact-command-bar">Compact command bar</a></td><td>Fits the command bar on one line when its buttons need chat usage</td></tr>
 </table>
 
 ## Window

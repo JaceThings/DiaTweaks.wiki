@@ -8,6 +8,7 @@
   - [Reveal toolbar on hover](Reveal-toolbar-on-hover)
   - [Show toolbar with the sidebar](Show-toolbar-with-the-sidebar)
   - [Show toolbar on new tab pages](Show-toolbar-on-new-tab-pages)
+  - [Plain tab while the toolbar hides](Plain-tab-while-the-toolbar-hides)
 - **Toolbar Items**
   - [Always show address field](Always-show-address-field)
   - [Hide sidebar button](Hide-sidebar-button)
@@ -15,6 +16,7 @@
 - **Sidebar & Tab Bar**
   - [Hide Chats button](Hide-Chats-button)
   - [Hide recent tabs button](Hide-recent-tabs-button)
+  - [Compact sidebar header](Compact-sidebar-header)
   - [Profile emoji](Profile-emoji)
   - [Hide pinned tab border](Hide-pinned-tab-border)
   - [Translucent sidebar](Translucent-sidebar)
@@ -24,6 +26,9 @@
   - [Command bar](Command-bar)
   - [Blur the page behind](Blur-the-page-behind)
   - [Darken the page behind](Darken-the-page-behind)
+- **Command Bar**
+  - [Hide upgrade banner](Hide-upgrade-banner)
+  - [Compact command bar](Compact-command-bar)
 - **Window**
   - [Keep windows active](Keep-windows-active)
   - [macOS 26 window corners](macOS-26-window-corners)
