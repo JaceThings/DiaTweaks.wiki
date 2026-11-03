@@ -8,6 +8,8 @@
   - [Show Toolbar on Hover](Show-Toolbar-on-Hover)
   - [Show Toolbar on New Tabs](Show-Toolbar-on-New-Tabs)
   - [Show Toolbar with Sidebar](Show-Toolbar-with-Sidebar)
+  - [Show Toast When Copying URL](Show-Toast-When-Copying-URL)
+  - [Show Toolbar When Copying URL](Show-Toolbar-When-Copying-URL)
   - [Hide Site Color in Tab Bar](Hide-Site-Color-in-Tab-Bar)
 - **Toolbar Items**
   - [Always Show Address Field](Always-Show-Address-Field)
