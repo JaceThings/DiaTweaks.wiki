@@ -16,6 +16,7 @@
   - [Hide Chat Button](Hide-Chat-Button)
   - [Hide Sidebar Button](Hide-Sidebar-Button)
 - **Sidebar & Tab Bar**
+  - [Tidy Tabs](Tidy-Tabs)
   - [Profile Emoji](Profile-Emoji)
   - [Translucent Sidebar](Translucent-Sidebar)
   - [Compact Sidebar Header](Compact-Sidebar-Header)
