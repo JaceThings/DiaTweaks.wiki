@@ -15,6 +15,8 @@ It's saved per window in the `persistedWindowData` default, as `"tabLayoutStyle"
 - Test in a new window of your own, and check it's in front before every keystroke. A window that's open at the start is someone's real tabs.
 - System Events' ⌘T doesn't open a new tab in a second window. Clicking **File → New Tab** does.
 - With several windows open, read state from the key window only. The first window in `NSApp.windows` is often another one.
+- Tooltips and hover hints only come up for real mouse-moved events. Warping the pointer moves it without one, so post `kCGEventMouseMoved` events along a path instead.
+- A window closed just before Dia quits can come back at the next launch. Check the window list after a relaunch.
 
 ### Catching a one-frame glitch
 

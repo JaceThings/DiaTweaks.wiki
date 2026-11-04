@@ -10,8 +10,24 @@ The broom shows when there are more than 5 tabs below the line. It leaves favori
 
 ## Needs
 
-- macOS 26 or later, with Apple Intelligence turned on in **System Settings → Apple Intelligence & Siri**. Without it, the broom still shows, and pointing at it says why it can't tidy.
+- A Mac with Apple silicon (M1 or later) on macOS 26 or later, with Apple Intelligence turned on. Without it, the broom still shows, and pointing at it or clicking it says why it can't tidy.
 - Tabs in the sidebar. With tabs at the top there's no line for the broom.
+
+## Turn on Apple Intelligence
+
+![The broom saying Apple Intelligence is still getting ready](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/images/tidy-tabs-tooltip.png)
+
+1. Open **System Settings** and choose **Apple Intelligence & Siri** in the sidebar.
+2. Switch on **Apple Intelligence**.
+3. Leave your Mac connected to the internet and to power while it downloads the models. Until it's done, the broom says "Apple Intelligence is still getting ready".
+
+If the switch isn't there or can't be turned on:
+
+- Set your Mac's language and Siri's language to the same supported language, such as English. Change them in **System Settings → General → Language & Region** and in **Apple Intelligence & Siri**.
+- Make room: Apple Intelligence needs up to 14 GB free.
+- Apple Intelligence isn't available in every country or region, or when your Mac starts up from an external drive.
+
+Apple's own guide is [How to get Apple Intelligence](https://support.apple.com/en-us/121115).
 
 ## Turn it on
 
