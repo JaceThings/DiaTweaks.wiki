@@ -1,5 +1,7 @@
 Shift-click a link to preview it in a card over the page, like Arc. The card grows out of the link you clicked, and shrinks back into it when you close it.
 
+![Shift-clicking links on an X profile to peek at them](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-peek.webp)
+
 ## Use it
 
 Hold **Shift** and click a link. Holding Shift over a link starts loading it, so the page is usually ready by the time you click.
