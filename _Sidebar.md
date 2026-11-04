@@ -58,4 +58,5 @@
     - [Tabs and Windows](Discoveries-Tabs-and-Windows)
     - [Password Managers](Discoveries-Password-Managers)
     - [Settings](Discoveries-Settings)
+    - [Apple Intelligence](Discoveries-Apple-Intelligence)
     - [Testing](Discoveries-Testing)

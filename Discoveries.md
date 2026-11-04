@@ -9,4 +9,5 @@ What we've learned about how Dia is built while making tweaks, and what worked w
 | [Tabs and Windows](Discoveries-Tabs-and-Windows) | Listing, moving and closing tabs, the tab switcher, downloads and helpers |
 | [Password Managers](Discoveries-Password-Managers) | Why helpers refuse a patched Dia, and how the original gets past them |
 | [Settings](Discoveries-Settings) | SF Symbols that differ between macOS versions |
+| [Apple Intelligence](Discoveries-Apple-Intelligence) | Why it says it isn't ready, and how to find the setting that's blocking it |
 | [Testing](Discoveries-Testing) | Dev notifications, switching tab layout, driving Dia from scripts and catching glitches |
