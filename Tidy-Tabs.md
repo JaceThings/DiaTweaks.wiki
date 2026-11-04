@@ -15,11 +15,13 @@ The broom shows when there are more than 5 tabs below the line. It leaves favori
 
 ## Turn on Apple Intelligence
 
-![The broom saying Apple Intelligence is still getting ready](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/images/tidy-tabs-tooltip.png)
+![The broom saying Siri needs to match the Mac's language](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/images/tidy-tabs-tooltip.png)
 
 1. Open **System Settings** and choose **Apple Intelligence & Siri** in the sidebar.
 2. Switch on **Apple Intelligence**.
-3. Leave your Mac connected to the internet and to power while it downloads the models. Until it's done, the broom says "Apple Intelligence is still getting ready".
+3. Leave your Mac connected to the internet and to power while it downloads the models. Until it's done, the broom says "Apple Intelligence is still downloading".
+
+If a setting stops Apple Intelligence from downloading at all, such as Siri and your Mac using different languages, the broom says which one to change instead.
 
 If the switch isn't there or can't be turned on:
 
