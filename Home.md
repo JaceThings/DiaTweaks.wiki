@@ -89,6 +89,7 @@ Every tweak DiaTweaks adds to Dia. Turn them on and off in **Dia â†’ Settings â†
 <table>
 <tr><th width="300" align="left">Tweak</th><th width="500" align="left">What it does</th></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/peek.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Peek-on-Shift-Click">Peek on Shift-Click</a></td><td>Shift-click a link to preview it in a card over the page, like Arc</td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideLinkAddress.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Link-Address">Hide Link Address</a></td><td>Hides the address that shows when you point at a link</td></tr>
 </table>
 
 ## Commands

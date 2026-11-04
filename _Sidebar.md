@@ -45,6 +45,7 @@
   - [Allow iCloud Passwords](Allow-iCloud-Passwords)
 - **Links**
   - [Peek on Shift-Click](Peek-on-Shift-Click)
+  - [Hide Link Address](Hide-Link-Address)
 - **Commands**
   - [Group Tabs by Domain](Group-Tabs-by-Domain)
 - **Making tweaks**
