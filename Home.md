@@ -4,7 +4,7 @@ Every tweak DiaTweaks adds to Dia. Turn them on and off in **Dia â†’ Settings â†
 ## Page
 
 <table>
-<tr><th width="380" align="left">Tweak</th><th width="420" align="left">What it does</th></tr>
+<tr><th width="440" align="left">Tweak</th><th width="360" align="left">What it does</th></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/edgeToEdge.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Edge-to-Edge-Web-Pages">Edge-to-Edge Web Pages</a></td><td>Removes the padding between pages and the window edge</td></tr>
 <tr><td>&emsp;&emsp;<img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/squareSidebarCorners.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Square-Corners-Next-to-Sidebar">Square Corners Next to Sidebar</a></td><td>Pages meet the sidebar with straight edges</td></tr>
 </table>
@@ -12,7 +12,7 @@ Every tweak DiaTweaks adds to Dia. Turn them on and off in **Dia â†’ Settings â†
 ## Toolbar
 
 <table>
-<tr><th width="380" align="left">Tweak</th><th width="420" align="left">What it does</th></tr>
+<tr><th width="440" align="left">Tweak</th><th width="360" align="left">What it does</th></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideToolbar.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Toolbar">Hide Toolbar</a></td><td>Hides the address bar, navigation buttons and extensions</td></tr>
 <tr><td>&emsp;&emsp;<img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/revealToolbarOnHover.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Show-Toolbar-on-Hover">Show Toolbar on Hover</a></td><td>Shows the hidden toolbar when the pointer is at the top of the page</td></tr>
 <tr><td>&emsp;&emsp;<img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/showToolbarOnNewTab.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Show-Toolbar-on-New-Tabs">Show Toolbar on New Tabs</a></td><td>Keeps the hidden toolbar on new tab pages</td></tr>
@@ -31,7 +31,7 @@ Every tweak DiaTweaks adds to Dia. Turn them on and off in **Dia â†’ Settings â†
 ## Sidebar & Tab Bar
 
 <table>
-<tr><th width="380" align="left">Tweak</th><th width="420" align="left">What it does</th></tr>
+<tr><th width="440" align="left">Tweak</th><th width="360" align="left">What it does</th></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/profileEmoji.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Profile-Emoji">Profile Emoji</a></td><td>Shows an emoji in place of each profile's dot</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/translucentSidebar.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Translucent-Sidebar">Translucent Sidebar</a></td><td>Lets the page show through the sidebar when it floats over it</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/compactSidebarHeader.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Compact-Sidebar-Header">Compact Sidebar Header</a></td><td>Moves the pinned tabs up into the space under the window buttons</td></tr>
@@ -43,7 +43,7 @@ Every tweak DiaTweaks adds to Dia. Turn them on and off in **Dia â†’ Settings â†
 ## Tabs
 
 <table>
-<tr><th width="380" align="left">Tweak</th><th width="420" align="left">What it does</th></tr>
+<tr><th width="440" align="left">Tweak</th><th width="360" align="left">What it does</th></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/tidyTabs.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Tidy-Tabs">Tidy Tabs</a></td><td>Groups your tabs by what they're for, with Apple Intelligence</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/unloadTab.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Unload-Tabs">Unload Tabs</a></td><td>Unload a tab from its right-click menu, keeping it in the sidebar</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/groupTabsByDomain.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Group-Tabs-by-Domain">Group Tabs by Domain</a></td><td>Adds Group Tabs by Domain to a tab's right-click menu</td></tr>
@@ -53,7 +53,7 @@ Every tweak DiaTweaks adds to Dia. Turn them on and off in **Dia â†’ Settings â†
 ## Command Bar
 
 <table>
-<tr><th width="380" align="left">Tweak</th><th width="420" align="left">What it does</th></tr>
+<tr><th width="440" align="left">Tweak</th><th width="360" align="left">What it does</th></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/compactCommandBar.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Compact-Command-Bar">Compact Command Bar</a></td><td>Fits the command bar on one line when its buttons need chat usage</td></tr>
 <tr><td>&emsp;&emsp;<img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/compactCommandBarWithChat.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Compact-with-Chat-Usage-Too">Compact with Chat Usage Too</a></td><td>Compacts the command bar even when you have chat usage</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/commandBar.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Open-New-Tabs-in-Command-Bar">Open New Tabs in Command Bar</a></td><td>Opens a new tab as Dia's command bar over the page you're on</td></tr>
@@ -66,7 +66,7 @@ Every tweak DiaTweaks adds to Dia. Turn them on and off in **Dia â†’ Settings â†
 ## New Tab Page
 
 <table>
-<tr><th width="380" align="left">Tweak</th><th width="420" align="left">What it does</th></tr>
+<tr><th width="440" align="left">Tweak</th><th width="360" align="left">What it does</th></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideNewTabLogo.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-New-Tab-Logo">Hide New Tab Logo</a></td><td>Hides the Dia logo above the search field</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideSkillsSuggestions.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Skills-Suggestions">Hide Skills Suggestions</a></td><td>Hides the Skills buttons under the search field</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hidePersonalizeButton.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Personalize-Button">Hide Personalize Button</a></td><td>Hides the Personalization button on new tab pages</td></tr>
@@ -75,7 +75,7 @@ Every tweak DiaTweaks adds to Dia. Turn them on and off in **Dia â†’ Settings â†
 ## Window
 
 <table>
-<tr><th width="380" align="left">Tweak</th><th width="420" align="left">What it does</th></tr>
+<tr><th width="440" align="left">Tweak</th><th width="360" align="left">What it does</th></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/windowMaterial.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Window-Material">Window Material</a></td><td>Shows a material or Liquid Glass behind the tabs and sidebar</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/keepWindowsActive.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Keep-Windows-Active">Keep Windows Active</a></td><td>Keeps a window's shadow, sidebar colour and window buttons after you click away</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/windowCorners.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="macOS-26-Window-Corners">macOS 26 Window Corners</a></td><td>Rounds windows to 26 points like other apps on macOS 26</td></tr>
@@ -85,7 +85,7 @@ Every tweak DiaTweaks adds to Dia. Turn them on and off in **Dia â†’ Settings â†
 ## Passwords
 
 <table>
-<tr><th width="380" align="left">Tweak</th><th width="420" align="left">What it does</th></tr>
+<tr><th width="440" align="left">Tweak</th><th width="360" align="left">What it does</th></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/onePassword.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Allow-1Password">Allow 1Password</a></td><td>Lets the 1Password extension connect to the 1Password app</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/passkeys.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Allow-iCloud-Passkeys">Allow iCloud Passkeys</a></td><td>Signs in with passkeys saved in Apple Passwords</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/icloudPasswords.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Allow-iCloud-Passwords">Allow iCloud Passwords</a></td><td>Lets the iCloud Passwords extension fill your Apple Passwords</td></tr>
@@ -94,7 +94,7 @@ Every tweak DiaTweaks adds to Dia. Turn them on and off in **Dia â†’ Settings â†
 ## Links
 
 <table>
-<tr><th width="380" align="left">Tweak</th><th width="420" align="left">What it does</th></tr>
+<tr><th width="440" align="left">Tweak</th><th width="360" align="left">What it does</th></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/peek.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Peek-on-Shift-Click">Peek on Shift-Click</a></td><td>Shift-click a link to preview it in a card over the page, like Arc</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideLinkAddress.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Link-Address">Hide Link Address</a></td><td>Hides the address that shows when you point at a link</td></tr>
 </table>
