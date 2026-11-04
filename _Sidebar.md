@@ -26,6 +26,7 @@
 - **Tabs & Downloads**
   - [Don’t Open Downloads List](Don’t-Open-Downloads-List)
   - [Close Tabs from Tab Switcher](Close-Tabs-from-Tab-Switcher)
+  - [Unload Tabs](Unload-Tabs)
 - **Command Bar**
   - [Compact Command Bar](Compact-Command-Bar)
   - [Compact with Chat Usage Too](Compact-with-Chat-Usage-Too)
