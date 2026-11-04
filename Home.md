@@ -22,23 +22,16 @@ Every tweak DiaTweaks adds to Dia. Turn them on and off in **Dia → Settings �
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/copyURLToast.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Show-Toast-When-Copying-URL">Show Toast When Copying URL</a></td><td>Shows a small Copied message at the top of the page after ⇧⌘C</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/peekToolbarOnCopy.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Show-Toolbar-When-Copying-URL">Show Toolbar When Copying URL</a></td><td>Shows the hidden toolbar for a moment after ⇧⌘C</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/plainSelectedTab.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Site-Color-in-Tab-Bar">Hide Site Color in Tab Bar</a></td><td>Keeps the selected tab at the top in the page colour while the toolbar is hidden</td></tr>
-</table>
-
-## Toolbar Items
-
-<table>
-<tr><th width="300" align="left">Tweak</th><th width="500" align="left">What it does</th></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/showAddressField.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Always-Show-Address-Field">Always Show Address Field</a></td><td>Keeps the address field's background and buttons showing</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideChatButton.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Chat-Button">Hide Chat Button</a></td><td>Hides the Chat button in the toolbar</td></tr>
-<tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hidePersonalizeButton.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Personalize-Button">Hide Personalize Button</a></td><td>Hides the Personalization button on new tab pages</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideSidebarButton.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Sidebar-Button">Hide Sidebar Button</a></td><td>Hides the sidebar button</td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/quietDownloads.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Don’t-Open-Downloads-List">Don’t Open Downloads List</a></td><td>Stops the downloads list opening by itself for each download</td></tr>
 </table>
 
 ## Sidebar & Tab Bar
 
 <table>
 <tr><th width="300" align="left">Tweak</th><th width="500" align="left">What it does</th></tr>
-<tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/tidyTabs.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Tidy-Tabs">Tidy Tabs</a></td><td>Groups your tabs by what they're for, with Apple Intelligence</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/profileEmoji.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Profile-Emoji">Profile Emoji</a></td><td>Shows an emoji in place of each profile's dot</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/translucentSidebar.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Translucent-Sidebar">Translucent Sidebar</a></td><td>Lets the page show through the sidebar when it floats over it</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/compactSidebarHeader.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Compact-Sidebar-Header">Compact Sidebar Header</a></td><td>Moves the pinned tabs up into the space under the window buttons</td></tr>
@@ -47,21 +40,14 @@ Every tweak DiaTweaks adds to Dia. Turn them on and off in **Dia → Settings �
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideRecentTabsButton.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Recent-Tabs-Button">Hide Recent Tabs Button</a></td><td>Hides the recent tabs button in the tab bar or sidebar</td></tr>
 </table>
 
-## Tabs & Downloads
+## Tabs
 
 <table>
 <tr><th width="300" align="left">Tweak</th><th width="500" align="left">What it does</th></tr>
-<tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/quietDownloads.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Don’t-Open-Downloads-List">Don’t Open Downloads List</a></td><td>Stops the downloads list opening by itself for each download</td></tr>
-<tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/closeFromTabSwitcher.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Close-Tabs-from-Tab-Switcher">Close Tabs from Tab Switcher</a></td><td>W or ⌘W in the tab switcher closes the highlighted tab</td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/tidyTabs.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Tidy-Tabs">Tidy Tabs</a></td><td>Groups your tabs by what they're for, with Apple Intelligence</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/unloadTab.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Unload-Tabs">Unload Tabs</a></td><td>Unload a tab from its right-click menu, keeping it in the sidebar</td></tr>
-</table>
-
-## New Tab Page
-
-<table>
-<tr><th width="300" align="left">Tweak</th><th width="500" align="left">What it does</th></tr>
-<tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideNewTabLogo.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-New-Tab-Logo">Hide New Tab Logo</a></td><td>Hides the Dia logo above the search field</td></tr>
-<tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideSkillsSuggestions.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Skills-Suggestions">Hide Skills Suggestions</a></td><td>Hides the Skills buttons under the search field</td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/groupTabsByDomain.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Group-Tabs-by-Domain">Group Tabs by Domain</a></td><td>Adds Group Tabs by Domain to a tab's right-click menu</td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/closeFromTabSwitcher.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Close-Tabs-from-Tab-Switcher">Close Tabs from Tab Switcher</a></td><td>W or ⌘W in the tab switcher closes the highlighted tab</td></tr>
 </table>
 
 ## Command Bar
@@ -75,6 +61,15 @@ Every tweak DiaTweaks adds to Dia. Turn them on and off in **Dia → Settings �
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/commandBarDarken.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Darken-Page-Behind">Darken Page Behind</a></td><td>Darkens the page behind the command bar</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/commandBarKeepText.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Remember-What-You-Typed">Remember What You Typed</a></td><td>Brings back what you typed when you open the command bar again</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideUpgradeBanner.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Upgrade-Banner">Hide Upgrade Banner</a></td><td>Hides the chat upgrade banner under the command bar</td></tr>
+</table>
+
+## New Tab Page
+
+<table>
+<tr><th width="300" align="left">Tweak</th><th width="500" align="left">What it does</th></tr>
+<tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideNewTabLogo.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-New-Tab-Logo">Hide New Tab Logo</a></td><td>Hides the Dia logo above the search field</td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideSkillsSuggestions.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Skills-Suggestions">Hide Skills Suggestions</a></td><td>Hides the Skills buttons under the search field</td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hidePersonalizeButton.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Personalize-Button">Hide Personalize Button</a></td><td>Hides the Personalization button on new tab pages</td></tr>
 </table>
 
 ## Window
@@ -102,15 +97,6 @@ Every tweak DiaTweaks adds to Dia. Turn them on and off in **Dia → Settings �
 <tr><th width="300" align="left">Tweak</th><th width="500" align="left">What it does</th></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/peek.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Peek-on-Shift-Click">Peek on Shift-Click</a></td><td>Shift-click a link to preview it in a card over the page, like Arc</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideLinkAddress.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Link-Address">Hide Link Address</a></td><td>Hides the address that shows when you point at a link</td></tr>
-</table>
-
-## Commands
-
-A command runs once each time you choose it. There's nothing to turn on.
-
-<table>
-<tr><th width="300" align="left">Command</th><th width="500" align="left">What it does</th></tr>
-<tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/groupTabsByDomain.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Group-Tabs-by-Domain">Group Tabs by Domain</a></td><td>Groups a window's tabs by site</td></tr>
 </table>
 
 ## Adding a tweak

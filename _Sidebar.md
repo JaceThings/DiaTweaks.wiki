@@ -13,26 +13,22 @@
   - [Show Toast When Copying URL](Show-Toast-When-Copying-URL)
   - [Show Toolbar When Copying URL](Show-Toolbar-When-Copying-URL)
   - [Hide Site Color in Tab Bar](Hide-Site-Color-in-Tab-Bar)
-- **Toolbar Items**
   - [Always Show Address Field](Always-Show-Address-Field)
   - [Hide Chat Button](Hide-Chat-Button)
-  - [Hide Personalize Button](Hide-Personalize-Button)
   - [Hide Sidebar Button](Hide-Sidebar-Button)
+  - [Don’t Open Downloads List](Don’t-Open-Downloads-List)
 - **Sidebar & Tab Bar**
-  - [Tidy Tabs](Tidy-Tabs)
   - [Profile Emoji](Profile-Emoji)
   - [Translucent Sidebar](Translucent-Sidebar)
   - [Compact Sidebar Header](Compact-Sidebar-Header)
   - [Hide Chats Button](Hide-Chats-Button)
   - [Hide Pinned Tab Border](Hide-Pinned-Tab-Border)
   - [Hide Recent Tabs Button](Hide-Recent-Tabs-Button)
-- **Tabs & Downloads**
-  - [Don’t Open Downloads List](Don’t-Open-Downloads-List)
-  - [Close Tabs from Tab Switcher](Close-Tabs-from-Tab-Switcher)
+- **Tabs**
+  - [Tidy Tabs](Tidy-Tabs)
   - [Unload Tabs](Unload-Tabs)
-- **New Tab Page**
-  - [Hide New Tab Logo](Hide-New-Tab-Logo)
-  - [Hide Skills Suggestions](Hide-Skills-Suggestions)
+  - [Group Tabs by Domain](Group-Tabs-by-Domain)
+  - [Close Tabs from Tab Switcher](Close-Tabs-from-Tab-Switcher)
 - **Command Bar**
   - [Compact Command Bar](Compact-Command-Bar)
   - [Compact with Chat Usage Too](Compact-with-Chat-Usage-Too)
@@ -41,6 +37,10 @@
   - [Darken Page Behind](Darken-Page-Behind)
   - [Remember What You Typed](Remember-What-You-Typed)
   - [Hide Upgrade Banner](Hide-Upgrade-Banner)
+- **New Tab Page**
+  - [Hide New Tab Logo](Hide-New-Tab-Logo)
+  - [Hide Skills Suggestions](Hide-Skills-Suggestions)
+  - [Hide Personalize Button](Hide-Personalize-Button)
 - **Window**
   - [Window Material](Window-Material)
   - [Keep Windows Active](Keep-Windows-Active)
@@ -53,8 +53,6 @@
 - **Links**
   - [Peek on Shift-Click](Peek-on-Shift-Click)
   - [Hide Link Address](Hide-Link-Address)
-- **Commands**
-  - [Group Tabs by Domain](Group-Tabs-by-Domain)
 - **Making tweaks**
   - [Discoveries](Discoveries)
     - [Reading Dia's State](Discoveries-Reading-Dias-State)
