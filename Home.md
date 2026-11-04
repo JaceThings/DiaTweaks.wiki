@@ -14,7 +14,9 @@ Every tweak DiaTweaks adds to Dia. Turn them on and off in **Dia → Settings �
 <table>
 <tr><th width="300" align="left">Tweak</th><th width="500" align="left">What it does</th></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideToolbar.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Toolbar">Hide Toolbar</a></td><td>Hides the address bar, navigation buttons and extensions</td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/toggleToolbarVisibility.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Toggle-toolbar-visibility">Toggle toolbar visibility</a></td><td>⌃D hides or shows the toolbar</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/revealToolbarOnHover.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Show-Toolbar-on-Hover">Show Toolbar on Hover</a></td><td>Shows the hidden toolbar when the pointer is at the top of the page</td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/showLoadingProgress.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Show-Loading-Progress">Show Loading Progress</a></td><td>Shows the loading glow along the top of the page while the toolbar is hidden</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/showToolbarOnNewTab.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Show-Toolbar-on-New-Tabs">Show Toolbar on New Tabs</a></td><td>Keeps the hidden toolbar on new tab pages</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/showToolbarWithSidebar.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Show-Toolbar-with-Sidebar">Show Toolbar with Sidebar</a></td><td>Shows the hidden toolbar while the sidebar is open</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/copyURLToast.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Show-Toast-When-Copying-URL">Show Toast When Copying URL</a></td><td>Shows a small Copied message at the top of the page after ⇧⌘C</td></tr>
@@ -28,6 +30,7 @@ Every tweak DiaTweaks adds to Dia. Turn them on and off in **Dia → Settings �
 <tr><th width="300" align="left">Tweak</th><th width="500" align="left">What it does</th></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/showAddressField.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Always-Show-Address-Field">Always Show Address Field</a></td><td>Keeps the address field's background and buttons showing</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideChatButton.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Chat-Button">Hide Chat Button</a></td><td>Hides the Chat button in the toolbar</td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hidePersonalizeButton.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Personalize-Button">Hide Personalize Button</a></td><td>Hides the Personalization button on new tab pages</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideSidebarButton.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Sidebar-Button">Hide Sidebar Button</a></td><td>Hides the sidebar button</td></tr>
 </table>
 
@@ -51,6 +54,14 @@ Every tweak DiaTweaks adds to Dia. Turn them on and off in **Dia → Settings �
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/quietDownloads.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Don’t-Open-Downloads-List">Don’t Open Downloads List</a></td><td>Stops the downloads list opening by itself for each download</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/closeFromTabSwitcher.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Close-Tabs-from-Tab-Switcher">Close Tabs from Tab Switcher</a></td><td>W or ⌘W in the tab switcher closes the highlighted tab</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/unloadTab.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Unload-Tabs">Unload Tabs</a></td><td>Unload a tab from its right-click menu, keeping it in the sidebar</td></tr>
+</table>
+
+## New Tab Page
+
+<table>
+<tr><th width="300" align="left">Tweak</th><th width="500" align="left">What it does</th></tr>
+<tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideNewTabLogo.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-New-Tab-Logo">Hide New Tab Logo</a></td><td>Hides the Dia logo above the search field</td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideSkillsSuggestions.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Skills-Suggestions">Hide Skills Suggestions</a></td><td>Hides the Skills buttons under the search field</td></tr>
 </table>
 
 ## Command Bar

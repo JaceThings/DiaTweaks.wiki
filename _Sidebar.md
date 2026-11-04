@@ -5,7 +5,9 @@
   - [Square Corners Next to Sidebar](Square-Corners-Next-to-Sidebar)
 - **Toolbar**
   - [Hide Toolbar](Hide-Toolbar)
+  - [Toggle toolbar visibility](Toggle-toolbar-visibility)
   - [Show Toolbar on Hover](Show-Toolbar-on-Hover)
+  - [Show Loading Progress](Show-Loading-Progress)
   - [Show Toolbar on New Tabs](Show-Toolbar-on-New-Tabs)
   - [Show Toolbar with Sidebar](Show-Toolbar-with-Sidebar)
   - [Show Toast When Copying URL](Show-Toast-When-Copying-URL)
@@ -14,6 +16,7 @@
 - **Toolbar Items**
   - [Always Show Address Field](Always-Show-Address-Field)
   - [Hide Chat Button](Hide-Chat-Button)
+  - [Hide Personalize Button](Hide-Personalize-Button)
   - [Hide Sidebar Button](Hide-Sidebar-Button)
 - **Sidebar & Tab Bar**
   - [Tidy Tabs](Tidy-Tabs)
@@ -27,6 +30,9 @@
   - [Don’t Open Downloads List](Don’t-Open-Downloads-List)
   - [Close Tabs from Tab Switcher](Close-Tabs-from-Tab-Switcher)
   - [Unload Tabs](Unload-Tabs)
+- **New Tab Page**
+  - [Hide New Tab Logo](Hide-New-Tab-Logo)
+  - [Hide Skills Suggestions](Hide-Skills-Suggestions)
 - **Command Bar**
   - [Compact Command Bar](Compact-Command-Bar)
   - [Compact with Chat Usage Too](Compact-with-Chat-Usage-Too)

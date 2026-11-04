@@ -1,0 +1,19 @@
+With [Hide Toolbar](Hide-Toolbar) on, shows Dia's loading glow along the top of the page while it loads, where the hidden toolbar would have shown it.
+
+![The loading glow along the top of the page](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/images/show-loading-progress.png)
+
+## Turn it on
+
+Open **Dia → Settings → Patches**, open **Hide Toolbar** and switch on **Show Loading Progress**. Or run:
+
+```sh
+diatweaks enable showLoadingProgress
+```
+
+## Color
+
+Pick a color under the switch. **Match Dia** uses the colors Dia gives its own loading glow in each window. **Accent Color** follows the accent color in System Settings, and there are fixed choices: Blue, Purple, Pink, Orange, Green, Graphite and Jace, a brown.
+
+## Needs
+
+[Hide Toolbar](Hide-Toolbar). Settings only shows this switch while that's on, and `diatweaks enable showLoadingProgress` offers to turn it on too.
