@@ -84,6 +84,13 @@ Every tweak DiaTweaks adds to Dia. Turn them on and off in **Dia â†’ Settings â†
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/icloudPasswords.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Allow-iCloud-Passwords">Allow iCloud Passwords</a></td><td>Lets the iCloud Passwords extension fill your Apple Passwords</td></tr>
 </table>
 
+## Links
+
+<table>
+<tr><th width="300" align="left">Tweak</th><th width="500" align="left">What it does</th></tr>
+<tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/peek.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Peek-on-Shift-Click">Peek on Shift-Click</a></td><td>Shift-click a link to preview it in a card over the page, like Arc</td></tr>
+</table>
+
 ## Commands
 
 A command runs once each time you choose it. There's nothing to turn on.

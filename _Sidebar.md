@@ -43,6 +43,8 @@
   - [Allow 1Password](Allow-1Password)
   - [Allow iCloud Passkeys](Allow-iCloud-Passkeys)
   - [Allow iCloud Passwords](Allow-iCloud-Passwords)
+- **Links**
+  - [Peek on Shift-Click](Peek-on-Shift-Click)
 - **Commands**
   - [Group Tabs by Domain](Group-Tabs-by-Domain)
 - **Making tweaks**
