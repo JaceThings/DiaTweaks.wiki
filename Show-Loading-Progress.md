@@ -2,9 +2,9 @@ With [Hide Toolbar](Hide-Toolbar) on, shows Dia's loading glow along the top of 
 
 ![The loading glow along the top of the page](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/images/show-loading-progress.png)
 
-## Turn it on
+## Turn it on or off
 
-Open **Dia → Settings → Patches**, open **Hide Toolbar** and switch on **Show Loading Progress**. Or run:
+It's on by default: turn on [Hide Toolbar](Hide-Toolbar) and it shows. To turn it off or back on, open **Dia → Settings → Patches**, open **Hide Toolbar** and use **Show Loading Progress**. Or run:
 
 ```sh
 diatweaks enable showLoadingProgress
