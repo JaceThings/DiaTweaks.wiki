@@ -6,9 +6,9 @@ With `devTools` on, `com.diapatches.dev.set` flips a tweak, and `com.diapatches.
 
 ### Tab layout without clicking
 
-It's saved per window in the `persistedWindowData` default, as `"tabLayoutStyle":{"sidebar":{}}` or `{"tabStrip":{}}`. Edit it while Dia is quit.
+It's saved per window in the `persistedWindowData` default, as `"tabLayoutStyle":{"sidebar":{}}` or `{"tabStrip":{}}`. Up to Dia 1.55 you could edit it while Dia was quit; Dia 1.56 ignores the edit.
 
-**View → Show Tabs in Sidebar** switches the front window while Dia runs, but clicked while a new window's command bar is still open, it does nothing.
+**View → Show Tabs in Sidebar** switches the front window while Dia runs, and its checkmark (`AXMenuItemMarkChar`) says which layout that window has. Clicked while a new window's command bar is still open, it does nothing. New windows, and windows restored after a relaunch, take the layout last chosen, so switch a throwaway window back to the sidebar when you're done.
 
 ### Driving Dia from a script
 
