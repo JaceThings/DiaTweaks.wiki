@@ -5,7 +5,7 @@ With [Hide Toolbar](Hide-Toolbar) on, ⇧⌘C or ⌥⇧⌘C shows a small Copied
 
 ## Turn it on
 
-Open **Dia → Settings → Patches → Hide Toolbar** and switch on **Show Toast When Copying URL**. Or run:
+Open **Dia → Settings → Patches → Hide Toolbar** and, under **Copying the URL**, switch on **Show Toast When Copying URL**. Or run:
 
 ```sh
 diatweaks enable copyURLToast
@@ -13,7 +13,7 @@ diatweaks enable copyURLToast
 
 ## Needs
 
-[Hide Toolbar](Hide-Toolbar). Settings only shows this switch while that's on, and `diatweaks enable copyURLToast` offers to turn it on too.
+[Hide Toolbar](Hide-Toolbar). Settings greys out this switch until that's on, and `diatweaks enable copyURLToast` offers to turn it on too.
 
 ## Works with
 

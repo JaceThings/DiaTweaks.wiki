@@ -38,4 +38,4 @@ The tab's view doesn't get `-layout` when it's selected, so a tweak can't notice
 
 ### Menu icons on macOS 27
 
-An `NSMenuItem`'s image is hidden unless its `preferredImageVisibility` is `.visible`. Dia's own tab menu items set it, so an added item without it shows no icon and sits further left than the rest.
+An `NSMenuItem`'s image is hidden unless its `preferredImageVisibility` is `.visible`. Dia's own tab menu items set it, so an added item without it shows no icon and sits further left than the rest. The property is new in the macOS 27 SDK, so a build with an older SDK, like the one CI uses, doesn't know it: set it by name, `[item setValue:@1 forKey:@"preferredImageVisibility"]` inside `@available(macOS 27, *)`, where 1 is `.visible`.

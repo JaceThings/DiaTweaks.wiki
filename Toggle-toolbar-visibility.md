@@ -2,7 +2,7 @@ Press a keyboard shortcut to hide or show the toolbar, as [Hide Toolbar](Hide-To
 
 ## Turn it on
 
-Open **Dia → Settings → Patches**, open **Hide Toolbar** and switch on **Toggle toolbar visibility**. Or run:
+Open **Dia → Settings → Patches → Hide Toolbar** and, under **Showing the Toolbar**, switch on **Toggle toolbar visibility**. Or run:
 
 ```sh
 diatweaks enable toggleToolbarVisibility

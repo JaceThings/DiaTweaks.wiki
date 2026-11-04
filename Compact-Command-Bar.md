@@ -11,6 +11,12 @@ Open **Dia → Settings → Patches** and switch on **Compact Command Bar**. Or 
 diatweaks enable compactCommandBar
 ```
 
+## Options
+
+On the same page, once it's on:
+
+- [Compact with Chat Usage Too](Compact-with-Chat-Usage-Too) compacts the bar even when you have chat usage.
+
 ## FAQ
 
 <details>

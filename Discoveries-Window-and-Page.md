@@ -74,3 +74,7 @@ The strip at the page's edge while it resizes is Chromium redrawing the page a f
 ### The link address bubble
 
 The address that shows when you point at a link is `StatusText.StatusTextView`, in a `StatusTextContainerView` along the bottom of the page's container.
+
+### Taking turns with Dia on a frame
+
+A tweak that sets a view's frame during layout, after Dia has set it, can start a fight: Dia sets its own back, the tweak sets it again, and once the passes outnumber the views in the window, AppKit throws its layout loop exception and Dia quits. It happened entering and leaving full screen with Edge-to-Edge, and while the menu bar slides in with Compact Sidebar Header, 8 to 100 seconds after launch. `DPMayAdjust` lets a tweak change a view's frame 8 times in one run loop turn, then leaves Dia's frame and lays the window out again once the run loop has waited.

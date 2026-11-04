@@ -11,9 +11,29 @@ Open **Dia → Settings → Patches** and switch on **Hide Toolbar**. Or run:
 diatweaks enable hideToolbar
 ```
 
+## Options
+
+On the same page, once it's on:
+
+**Showing the Toolbar**
+
+- [Show Toolbar on Hover](Show-Toolbar-on-Hover) shows the toolbar while the pointer is at the top of the page.
+- [Show Toolbar on New Tabs](Show-Toolbar-on-New-Tabs) keeps it on new tab pages.
+- [Show Toolbar with Sidebar](Show-Toolbar-with-Sidebar) shows it while the sidebar is open.
+- [Toggle toolbar visibility](Toggle-toolbar-visibility) hides or shows it with a shortcut, ⌃D unless you set another.
+
+**Copying the URL**
+
+- [Show Toast When Copying URL](Show-Toast-When-Copying-URL) shows a small Copied message after ⇧⌘C.
+- [Show Toolbar When Copying URL](Show-Toolbar-When-Copying-URL) shows the toolbar for a moment after ⇧⌘C.
+
+**While It's Hidden**
+
+- [Show Loading Progress](Show-Loading-Progress) shows Dia's loading glow along the top of the page. It's on by default.
+- [Hide Site Color in Tab Bar](Hide-Site-Color-in-Tab-Bar) keeps the selected tab at the top in the page's colour.
+
 ## Works with
 
-- [Show Toolbar on Hover](Show-Toolbar-on-Hover) shows the toolbar again while the pointer is at the top of the page.
 - [Command bar](Open-New-Tabs-in-Command-Bar) opens ⌘L's bar over the page, where a new tab's opens, while the toolbar is hidden.
 - [Hide Sidebar Button](Hide-Sidebar-Button) and [Hide Chat Button](Hide-Chat-Button) are greyed out in Settings while this is on, because their buttons are hidden with the toolbar.
 

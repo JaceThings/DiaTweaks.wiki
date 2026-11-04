@@ -11,7 +11,7 @@ With [Hide Toolbar](Hide-Toolbar) on, open the sidebar and the toolbar comes bac
 
 ## Turn it on
 
-Open **Dia → Settings → Patches** and switch on **Show Toolbar with Sidebar**. Or run:
+Open **Dia → Settings → Patches → Hide Toolbar** and, under **Showing the Toolbar**, switch on **Show Toolbar with Sidebar**. Or run:
 
 ```sh
 diatweaks enable showToolbarWithSidebar
@@ -19,7 +19,7 @@ diatweaks enable showToolbarWithSidebar
 
 ## Needs
 
-[Hide Toolbar](Hide-Toolbar). Settings only shows this switch while that's on, and `diatweaks enable showToolbarWithSidebar` offers to turn it on too.
+[Hide Toolbar](Hide-Toolbar). Settings greys out this switch until that's on, and `diatweaks enable showToolbarWithSidebar` offers to turn it on too.
 
 ## FAQ
 

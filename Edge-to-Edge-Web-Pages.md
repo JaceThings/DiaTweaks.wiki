@@ -13,9 +13,11 @@ It's on by default. Open **Dia → Settings → Patches** and switch on **Edge-t
 diatweaks enable edgeToEdge
 ```
 
-## Works with
+## Options
 
-[Square Corners Next to Sidebar](Square-Corners-Next-to-Sidebar) only works with this on.
+On the same page, once it's on:
+
+- [Square Corners Next to Sidebar](Square-Corners-Next-to-Sidebar) gives the page straight edges where it meets the sidebar. It's on by default.
 
 ## FAQ
 

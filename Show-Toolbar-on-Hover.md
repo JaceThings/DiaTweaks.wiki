@@ -11,7 +11,7 @@ With [Hide Toolbar](Hide-Toolbar) on, move the pointer to the very top of the pa
 
 ## Turn it on
 
-Open **Dia → Settings → Patches** and switch on **Show Toolbar on Hover**. Or run:
+Open **Dia → Settings → Patches → Hide Toolbar** and, under **Showing the Toolbar**, switch on **Show Toolbar on Hover**. Or run:
 
 ```sh
 diatweaks enable revealToolbarOnHover
@@ -19,7 +19,7 @@ diatweaks enable revealToolbarOnHover
 
 ## Needs
 
-[Hide Toolbar](Hide-Toolbar). Settings only shows this switch while that's on, and `diatweaks enable revealToolbarOnHover` offers to turn it on too.
+[Hide Toolbar](Hide-Toolbar). Settings greys out this switch until that's on, and `diatweaks enable revealToolbarOnHover` offers to turn it on too.
 
 ## FAQ
 

@@ -7,7 +7,7 @@ With [Hide Toolbar](Hide-Toolbar) on, new tab pages keep the toolbar and the boo
 
 ## Turn it on
 
-Open **Dia → Settings → Patches** and switch on **Show Toolbar on New Tabs**. Or run:
+Open **Dia → Settings → Patches → Hide Toolbar** and, under **Showing the Toolbar**, switch on **Show Toolbar on New Tabs**. Or run:
 
 ```sh
 diatweaks enable showToolbarOnNewTab
@@ -15,7 +15,7 @@ diatweaks enable showToolbarOnNewTab
 
 ## Needs
 
-[Hide Toolbar](Hide-Toolbar). Settings only shows this switch while that's on, and `diatweaks enable showToolbarOnNewTab` offers to turn it on too.
+[Hide Toolbar](Hide-Toolbar). Settings greys out this switch until that's on, and `diatweaks enable showToolbarOnNewTab` offers to turn it on too.
 
 ## FAQ
 

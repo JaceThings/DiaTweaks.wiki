@@ -20,13 +20,29 @@ Close a window's last tab and the window goes blank, with no new tab page and no
 
 ## Options
 
-On the same page, under **Options**:
+On the same page, once it's on:
 
-- **Position**: **Like Spotlight** puts the bar centred across the screen, a little above the middle, kept inside the Dia window. **Center of Window** puts it in the middle of the window.
-- [Blur Page Behind](Blur-Page-Behind) and [Darken Page Behind](Darken-Page-Behind), both on to begin with. They cover the page and move with it when the sidebar slides, but leave the sidebar alone.
-- Sliders for **Space Above Bar**, **Darkness** and **Blur Radius**. Type a number into the box beside one, or press **↑** and **↓** to step it by 1, or by 10 with **Shift**.
-- **Blur Sidebar Too**, to blur the whole window behind the bar.
+**Options**
+
+- **Position**: **Like Spotlight** puts the bar centred across the screen, a little above the middle, kept inside the Dia window. **Center of Window** puts it in the middle of the window. **Center of Page** puts it in the middle of the page, so it moves over when the sidebar is open.
+- **Space Above Bar** sets how far down the bar sits.
+
+**Blur**
+
+- [Blur Page Behind](Blur-Page-Behind), on to begin with. It covers the page and moves with it when the sidebar slides, but leaves the sidebar alone.
+- **Blur Radius** sets how strong the blur is.
+- **Blur Sidebar Too** blurs the whole window behind the bar.
+
+**Darken**
+
+- [Darken Page Behind](Darken-Page-Behind), on to begin with, like the blur.
+- **Darkness** sets how dark it gets.
+
+**Typing**
+
 - [Remember What You Typed](Remember-What-You-Typed), off to begin with, so the bar comes back with what you typed before Escape.
+
+For the sliders, type a number into the box beside one, or press **↑** and **↓** to step it by 1, or by 10 with **Shift**.
 
 To go back to the defaults, set them to these:
 

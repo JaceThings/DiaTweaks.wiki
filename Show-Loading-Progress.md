@@ -4,7 +4,7 @@ With [Hide Toolbar](Hide-Toolbar) on, shows Dia's loading glow along the top of 
 
 ## Turn it on or off
 
-It's on by default: turn on [Hide Toolbar](Hide-Toolbar) and it shows. To turn it off or back on, open **Dia → Settings → Patches**, open **Hide Toolbar** and use **Show Loading Progress**. Or run:
+It's on by default: turn on [Hide Toolbar](Hide-Toolbar) and it shows. To turn it off or back on, open **Dia → Settings → Patches → Hide Toolbar** and, under **While It's Hidden**, use **Show Loading Progress**. Or run:
 
 ```sh
 diatweaks enable showLoadingProgress
@@ -16,4 +16,4 @@ Pick a color under the switch. **Match Dia** uses the colors Dia gives its own l
 
 ## Needs
 
-[Hide Toolbar](Hide-Toolbar). Settings only shows this switch while that's on, and `diatweaks enable showLoadingProgress` offers to turn it on too.
+[Hide Toolbar](Hide-Toolbar). Settings greys out this switch until that's on, and `diatweaks enable showLoadingProgress` offers to turn it on too.

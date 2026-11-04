@@ -32,3 +32,15 @@ Copy the dylib to a new file, then `mv` it over the installed one. Copying over 
 ### The number of scenarios moves
 
 `make test`'s pairwise scenarios are picked greedily in Settings order, so moving a tweak to another section changes how many there are. Every pair is still covered.
+
+### Crashes after launch and safe mode
+
+Safe mode turns tweaks off when Dia crashes soon after launch. Layout loop crashes came up to 100 seconds in, so it now counts a crash for 3 minutes after launch, not 15 seconds.
+
+### Packaging on a Mac
+
+`ditto -c -k` keeps extended attributes, and macOS gives every file a build makes a `com.apple.provenance` attribute, so a zip packed on a Mac gets a `._` file beside each one. CI's runner doesn't add them. To pack a release by hand, copy the files somewhere, run `xattr -cr` on them and zip with `ditto -c -k --norsrc`.
+
+### CI builds with an older SDK
+
+CI's Xcode is older than the Mac we test on, so an API that's new in macOS 27 builds here and fails there. Check the `make` job on a PR before merging, and reach new properties by name until CI's SDK catches up.

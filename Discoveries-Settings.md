@@ -19,3 +19,15 @@ macOS 26's hints, the glass bubbles with an arrow that System Settings shows, ar
 ### Resizable turns on the green button
 
 The Patches pane makes the Settings window resizable so it can grow taller, and that turns on the green button, which then zooms or goes full screen. Disable `NSWindowZoomButton` and set `NSWindowCollectionBehaviorFullScreenNone` while the pane shows, and put both back when it goes.
+
+### Rows that appear slide over the row above
+
+Unhiding a row in an `NSStackView` while an animation is running makes it ride down from the top of its group over the row above, and hiding one inside an animation fades it out while it moves, which leaves a ghost behind. Hide or unhide inside an `NSAnimationContext` group with a duration of 0 and `allowsImplicitAnimation` off, so only the rows around it slide. A row that appears starts at alpha 0 and fades in once the gap has opened, about 0.2 seconds later. Take its separator with it, the view before it in `arrangedSubviews`.
+
+### Recording a shortcut
+
+Settings' shortcut field, like the one on Dia's Shortcuts page, records with a local `NSEvent` monitor for key-down events while it's recording, and returns `nil` from it so the keys don't reach Dia. It saves the key code, the modifier flags masked to ⌘⌃⌥⇧, and the characters for showing it. Ask for ⌘, ⌃ or ⌥ unless it's a function key, or plain letters get taken from text fields. Delete clears it and Escape cancels. `DPShortcutField` and `DPShortcutMatches` in StdPatch do this.
+
+### Sections and headings
+
+Settings sorts its sections by the `order` of each section's first tweak, and lists Hide tweaks last in each, shortest title first. An option, a tweak with `requires`, shows on its parent's page instead, under a heading named by its own `section`, or **Options** if it has none. A parent's own rows go under the heading their view's `identifier` names. Options this Dia can't use go in **Not Available in This Version**, last.

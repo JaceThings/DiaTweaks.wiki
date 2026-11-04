@@ -6,7 +6,7 @@ Each window keeps its own text. Choosing a result starts the next bar empty, and
 
 ## Turn it on
 
-It's off by default. Open **Dia → Settings → Patches → Open New Tabs in Command Bar** and switch on **Remember What You Typed**. Or run:
+It's off by default. Open **Dia → Settings → Patches → Open New Tabs in Command Bar** and, under **Typing**, switch on **Remember What You Typed**. Or run:
 
 ```sh
 diatweaks enable commandBarKeepText
@@ -14,4 +14,4 @@ diatweaks enable commandBarKeepText
 
 ## Needs
 
-[Command bar](Open-New-Tabs-in-Command-Bar). Settings only shows this switch while that's on, and `diatweaks enable commandBarKeepText` offers to turn it on too.
+[Command bar](Open-New-Tabs-in-Command-Bar). Settings greys out this switch until that's on, and `diatweaks enable commandBarKeepText` offers to turn it on too.

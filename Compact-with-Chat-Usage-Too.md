@@ -11,4 +11,4 @@ diatweaks enable compactCommandBarWithChat
 
 ## Needs
 
-[Compact Command Bar](Compact-Command-Bar). Settings only shows this switch while that's on, and `diatweaks enable compactCommandBarWithChat` offers to turn it on too.
+[Compact Command Bar](Compact-Command-Bar). Settings greys out this switch until that's on, and `diatweaks enable compactCommandBarWithChat` offers to turn it on too.

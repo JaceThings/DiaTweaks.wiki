@@ -5,7 +5,7 @@ With tabs at the top and [Hide Toolbar](Hide-Toolbar) on, the selected tab keeps
 
 ## Turn it on
 
-Open **Dia → Settings → Patches** and switch on **Hide Site Color in Tab Bar**. Or run:
+Open **Dia → Settings → Patches → Hide Toolbar** and, under **While It's Hidden**, switch on **Hide Site Color in Tab Bar**. Or run:
 
 ```sh
 diatweaks enable plainSelectedTab
@@ -13,7 +13,7 @@ diatweaks enable plainSelectedTab
 
 ## Needs
 
-[Hide Toolbar](Hide-Toolbar). Settings only shows this switch while that's on, and `diatweaks enable plainSelectedTab` offers to turn it on too.
+[Hide Toolbar](Hide-Toolbar). Settings greys out this switch until that's on, and `diatweaks enable plainSelectedTab` offers to turn it on too.
 
 ## FAQ
 

@@ -5,7 +5,7 @@ With [Hide Toolbar](Hide-Toolbar) on, ⇧⌘C or ⌥⇧⌘C shows the toolbar fo
 
 ## Turn it on
 
-Open **Dia → Settings → Patches → Hide Toolbar** and switch on **Show Toolbar When Copying URL**. Or run:
+Open **Dia → Settings → Patches → Hide Toolbar** and, under **Copying the URL**, switch on **Show Toolbar When Copying URL**. Or run:
 
 ```sh
 diatweaks enable peekToolbarOnCopy
@@ -13,7 +13,7 @@ diatweaks enable peekToolbarOnCopy
 
 ## Needs
 
-[Hide Toolbar](Hide-Toolbar). Settings only shows this switch while that's on, and `diatweaks enable peekToolbarOnCopy` offers to turn it on too.
+[Hide Toolbar](Hide-Toolbar). Settings greys out this switch until that's on, and `diatweaks enable peekToolbarOnCopy` offers to turn it on too.
 
 ## Works with
 
