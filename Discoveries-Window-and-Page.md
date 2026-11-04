@@ -40,6 +40,8 @@ It's an `ARCUI.FlippedView` inside `ContentContainerView`. Its layer's `cornerRa
 
 Dia crossfades a page that has a mask whenever it resizes. CALayer's private `cornerRadii` takes four sizes, in on-screen order from the top left, and animates like any property. Setting `cornerRadius` afterwards doesn't reset them.
 
+If all four are 0, Core Animation stops using them and clips to `cornerRadius` again, so a page that should be square goes round. Use 0.01 for a square corner.
+
 ### Shadow and border are paths
 
 An `ARCUI.ShadowView` draws a `shadowPath`, masked by a `CAShapeLayer` so the shadow only shows outside the page, plus a `CAShapeLayer` stroke for the border. All three have Dia's corner shape baked in, and need reshaping with the page.
@@ -68,3 +70,7 @@ Dia sets the page's frame inside an `NSAnimationContext` lasting 0.25 seconds. R
 ### The white strip
 
 The strip at the page's edge while it resizes is Chromium redrawing the page a few frames late. It happens in stock Dia.
+
+### The link address bubble
+
+The address that shows when you point at a link is `StatusText.StatusTextView`, in a `StatusTextContainerView` along the bottom of the page's container.

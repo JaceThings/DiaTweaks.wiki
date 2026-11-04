@@ -24,6 +24,8 @@ Dia animates the card's layer when the sidebar slides, so a view placed from out
 
 Dia opens the new tab that replaces it before the old one is gone, so for a moment both are in `appleScriptTabs`. The Close Tab shortcut in `NSApp.currentEvent` is the only sign of a close at that moment.
 
+Closing a window's only tab closes the window, and Dia quits with it. A command bar opened on that tab should blank the page when it's dismissed, not close the tab.
+
 ### Shortcuts before Dia
 
 A local `NSEvent` monitor sees a menu's shortcut before the menu does, and returning `nil` stops it. The sidebar's New Tab button is `TabList.NewTabCellView`, which acts on `-mouseDown:`.

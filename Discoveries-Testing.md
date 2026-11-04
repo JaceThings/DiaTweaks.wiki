@@ -17,6 +17,9 @@ It's saved per window in the `persistedWindowData` default, as `"tabLayoutStyle"
 - With several windows open, read state from the key window only. The first window in `NSApp.windows` is often another one.
 - Tooltips and hover hints only come up for real mouse-moved events. Warping the pointer moves it without one, so post `kCGEventMouseMoved` events along a path instead.
 - A window closed just before Dia quits can come back at the next launch. Check the window list after a relaunch.
+- A window's position doesn't tell yours from a test window. A new window opens at the same spot as a full-size one. Count windows before and after, and remember the new window's ID.
+- The Settings window has no title. Pick a pane with System Events' `set selected of row N of table 1 of scroll area 1 of splitter group 1`. Its scroll bar isn't exposed, so scroll with pixel scroll-wheel events.
+- A page waiting on an image the server answers after a few seconds keeps loading that long, which is enough to see loading progress.
 
 ### Catching a one-frame glitch
 
@@ -25,3 +28,7 @@ Screenshots in a loop are too slow. Record the window alone with ScreenCaptureKi
 ### Installing a build
 
 Copy the dylib to a new file, then `mv` it over the installed one. Copying over it in place makes Dia die with "Code Signature Invalid".
+
+### The number of scenarios moves
+
+`make test`'s pairwise scenarios are picked greedily in Settings order, so moving a tweak to another section changes how many there are. Every pair is still covered.

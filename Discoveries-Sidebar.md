@@ -20,6 +20,8 @@ In Dia 1.56 it hides the recent tabs button that way, but only if the button say
 
 `SpaceSwitcherItemView` redraws selection in `-updateLayer`, not `-layout`. Dia also moves the items outside layout, so spacing changes belong in `-setFrame:`. Profiles are keyed by `spaceID`, which survives renames.
 
+The footer centers `SpaceSwitcherView` between its Chats and Recent Tabs buttons, so hiding one of them pulls the dots off center. After the footer lays out, give the switcher the wider of its two gaps on both sides.
+
 ### Pinned tab border
 
 The colored border round the selected pinned tab is its own view, `SelectionOutlineView`, inside each `TabDockItemView`.

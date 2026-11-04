@@ -15,3 +15,7 @@ macOS 26's hints, the glass bubbles with an arrow that System Settings shows, ar
 - An `NSTrackingArea` doesn't retain its owner. Keep the owner alive with the view, and remove the area before letting the owner go.
 
 `DPSetHint` in StdPatch does all of this.
+
+### Resizable turns on the green button
+
+The Patches pane makes the Settings window resizable so it can grow taller, and that turns on the green button, which then zooms or goes full screen. Disable `NSWindowZoomButton` and set `NSWindowCollectionBehaviorFullScreenNone` while the pane shows, and put both back when it goes.

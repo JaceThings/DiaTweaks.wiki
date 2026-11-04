@@ -23,3 +23,19 @@ Dia opens the downloads list itself when a download starts, usually while the cl
 ### Native messaging hosts
 
 They're started with `posix_spawn`. Interposing it lets a tweak start a different helper.
+
+### A tab's page
+
+A sidebar tab is a `TabUI.TabView`. Its `contentViews` hold a `TabContentView` per page (more than one for a split), and each one's `viewModel.delegate` is a `TabContentController` with the tab's `contentID` and `webContentURL`. It doesn't lead to the page itself, an `ArcWebContents`, and none of the page's own IDs match the tab's `contentID`. Collect pages from `-[ArcWebContents setVisibility:]`, which every page gets, and match them by URL, only when one page has it.
+
+### Unloading a page
+
+`-[ArcWebContents discard]` asks Chromium to drop the page. The answer comes to the page's delegate, `ADK.WebContentChromium`, as `-webContents:finalizeDiscardRequest:` with a `BOOL`. Chromium says no for a page playing audio or one on screen. `-visibility` is 0 hidden, 1 occluded or 2 visible.
+
+### Selecting a tab doesn't lay it out
+
+The tab's view doesn't get `-layout` when it's selected, so a tweak can't notice there. Its page's `setVisibility:` with 2 is the cue. Whether a tab is selected is in its `viewModel.stateSubject.currentValue`, as `selectionStyle`.
+
+### Menu icons on macOS 27
+
+An `NSMenuItem`'s image is hidden unless its `preferredImageVisibility` is `.visible`. Dia's own tab menu items set it, so an added item without it shows no icon and sits further left than the rest.
