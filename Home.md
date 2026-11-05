@@ -26,6 +26,7 @@ Every tweak DiaTweaks adds to Dia. Turn them on and off in **Dia → Settings �
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideChatButton.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Chat-Button">Hide Chat Button</a></td><td>Hides the Chat button in the toolbar</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideSidebarButton.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Sidebar-Button">Hide Sidebar Button</a></td><td>Hides the sidebar button</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/quietDownloads.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Don’t-Open-Downloads-List">Don’t Open Downloads List</a></td><td>Stops the downloads list opening by itself for each download</td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideReloadNudge.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Site-Not-Working-Prompt">Hide Site Not Working Prompt</a></td><td>Stops the “not working correctly?” prompt after a few reloads</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/extensionsShortcut.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Extensions-Shortcut">Extensions Shortcut</a></td><td>⇧⌘X opens a menu of your extensions</td></tr>
 </table>
 

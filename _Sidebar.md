@@ -17,6 +17,7 @@
   - [Hide Chat Button](Hide-Chat-Button)
   - [Hide Sidebar Button](Hide-Sidebar-Button)
   - [Don’t Open Downloads List](Don’t-Open-Downloads-List)
+  - [Hide Site Not Working Prompt](Hide-Site-Not-Working-Prompt)
   - [Extensions Shortcut](Extensions-Shortcut)
 - **Sidebar & Tab Bar**
   - [Profile Emoji](Profile-Emoji)
