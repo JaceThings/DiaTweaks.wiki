@@ -26,6 +26,7 @@ Every tweak DiaTweaks adds to Dia. Turn them on and off in **Dia → Settings �
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideChatButton.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Chat-Button">Hide Chat Button</a></td><td>Hides the Chat button in the toolbar</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideSidebarButton.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Sidebar-Button">Hide Sidebar Button</a></td><td>Hides the sidebar button</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/quietDownloads.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Don’t-Open-Downloads-List">Don’t Open Downloads List</a></td><td>Stops the downloads list opening by itself for each download</td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/extensionsShortcut.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Extensions-Shortcut">Extensions Shortcut</a></td><td>⇧⌘X opens a menu of your extensions</td></tr>
 </table>
 
 ## Sidebar & Tab Bar
@@ -33,10 +34,13 @@ Every tweak DiaTweaks adds to Dia. Turn them on and off in **Dia → Settings �
 <table>
 <tr><th width="440" align="left">Tweak</th><th width="360" align="left">What it does</th></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/profileEmoji.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Profile-Emoji">Profile Emoji</a></td><td>Shows an emoji in place of each profile's dot</td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/profileShortcuts.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Switch-Profiles-with-⌘1–9">Switch Profiles with ⌘1–9</a></td><td>⌘ and a number switches profile; the sidebar items move to ⌃</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/translucentSidebar.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Translucent-Sidebar">Translucent Sidebar</a></td><td>Lets the page show through the sidebar when it floats over it</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/compactSidebarHeader.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Compact-Sidebar-Header">Compact Sidebar Header</a></td><td>Moves the pinned tabs up into the space under the window buttons</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideChatsButton.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Chats-Button">Hide Chats Button</a></td><td>Hides the Chats button in the tab bar or sidebar</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hidePinnedTabBorder.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Pinned-Tab-Border">Hide Pinned Tab Border</a></td><td>Removes the colored border around the selected pinned tab</td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hidePinnedTabCard.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Pinned-Tab-Card">Hide Pinned Tab Card</a></td><td>Stops the card popping up when you point at a pinned tab</td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideTabGroupBackground.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Group-Background">Hide Group Background</a></td><td>Removes the grey behind open tab groups without a colour</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideRecentTabsButton.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Recent-Tabs-Button">Hide Recent Tabs Button</a></td><td>Hides the recent tabs button in the tab bar or sidebar</td></tr>
 </table>
 
@@ -48,6 +52,8 @@ Every tweak DiaTweaks adds to Dia. Turn them on and off in **Dia → Settings �
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/unloadTab.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Unload-Tabs">Unload Tabs</a></td><td>Unload a tab from its right-click menu, keeping it in the sidebar</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/groupTabsByDomain.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Group-Tabs-by-Domain">Group Tabs by Domain</a></td><td>Adds Group Tabs by Domain to a tab's right-click menu</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/closeFromTabSwitcher.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Close-Tabs-from-Tab-Switcher">Close Tabs from Tab Switcher</a></td><td>W or ⌘W in the tab switcher closes the highlighted tab</td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/savePageAs.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Save-Page-As">Save Page As</a></td><td>Adds Save Page As… to the File menu, with ⌥⌘S</td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideSleepingTabs.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Sleeping-Tabs">Hide Sleeping Tabs</a></td><td>Leaves closed pinned tabs out of the ⌃⇥ switcher</td></tr>
 </table>
 
 ## Command Bar
@@ -61,6 +67,7 @@ Every tweak DiaTweaks adds to Dia. Turn them on and off in **Dia → Settings �
 <tr><td>&emsp;&emsp;<img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/commandBarDarken.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Darken-Page-Behind">Darken Page Behind</a></td><td>Darkens the page behind the command bar</td></tr>
 <tr><td>&emsp;&emsp;<img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/commandBarKeepText.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Remember-What-You-Typed">Remember What You Typed</a></td><td>Brings back what you typed when you open the command bar again</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideUpgradeBanner.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Upgrade-Banner">Hide Upgrade Banner</a></td><td>Hides the chat upgrade banner under the command bar</td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideHistorySuggestions.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-History-Suggestions">Hide History Suggestions</a></td><td>Leaves visited pages out of address and command bar suggestions</td></tr>
 </table>
 
 ## New Tab Page
@@ -78,7 +85,7 @@ Every tweak DiaTweaks adds to Dia. Turn them on and off in **Dia → Settings �
 <tr><th width="440" align="left">Tweak</th><th width="360" align="left">What it does</th></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/windowMaterial.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Window-Material">Window Material</a></td><td>Shows a material or Liquid Glass behind the tabs and sidebar</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/keepWindowsActive.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Keep-Windows-Active">Keep Windows Active</a></td><td>Keeps a window's shadow, sidebar colour and window buttons after you click away</td></tr>
-<tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/windowCorners.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="macOS-26-Window-Corners">macOS 26 Window Corners</a></td><td>Rounds windows to 26 points like other apps on macOS 26</td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/windowCorners.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Window-Corners">Window Corners</a></td><td>Rounds windows like other apps on macOS 26, or to any radius down to square</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideTrafficLights.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Window-Controls">Hide Window Controls</a></td><td>Hides the close, minimize and zoom buttons</td></tr>
 </table>
 
@@ -96,6 +103,7 @@ Every tweak DiaTweaks adds to Dia. Turn them on and off in **Dia → Settings �
 <table>
 <tr><th width="440" align="left">Tweak</th><th width="360" align="left">What it does</th></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/peek.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Peek-on-Shift-Click">Peek on Shift-Click</a></td><td>Shift-click a link to preview it in a card over the page, like Arc</td></tr>
+<tr><td>&emsp;&emsp;<img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/peekPinnedLinks.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Peek-from-Pinned-Tabs">Peek from Pinned Tabs</a></td><td>Opens links that leave a pinned tab's site in Peek</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideLinkAddress.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Link-Address">Hide Link Address</a></td><td>Hides the address that shows when you point at a link</td></tr>
 </table>
 

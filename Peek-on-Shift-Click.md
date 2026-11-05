@@ -30,6 +30,10 @@ On the same page, under **Options**:
 | **Speed** | How fast the card opens and closes, from 25% to 300% | 90% |
 | **Genie effect** | The card bends as it travels, like a window going into the Dock. Switch it off for a plain zoom | On |
 
+Also under **Options**:
+
+- [Peek from Pinned Tabs](Peek-from-Pinned-Tabs) opens links that leave a pinned tab's site in Peek instead of a new tab.
+
 ## FAQ
 
 <details>

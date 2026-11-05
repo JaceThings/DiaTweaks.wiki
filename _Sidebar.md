@@ -17,18 +17,24 @@
   - [Hide Chat Button](Hide-Chat-Button)
   - [Hide Sidebar Button](Hide-Sidebar-Button)
   - [Don’t Open Downloads List](Don’t-Open-Downloads-List)
+  - [Extensions Shortcut](Extensions-Shortcut)
 - **Sidebar & Tab Bar**
   - [Profile Emoji](Profile-Emoji)
+  - [Switch Profiles with ⌘1–9](Switch-Profiles-with-⌘1–9)
   - [Translucent Sidebar](Translucent-Sidebar)
   - [Compact Sidebar Header](Compact-Sidebar-Header)
   - [Hide Chats Button](Hide-Chats-Button)
   - [Hide Pinned Tab Border](Hide-Pinned-Tab-Border)
+  - [Hide Pinned Tab Card](Hide-Pinned-Tab-Card)
+  - [Hide Group Background](Hide-Group-Background)
   - [Hide Recent Tabs Button](Hide-Recent-Tabs-Button)
 - **Tabs**
   - [Tidy Tabs](Tidy-Tabs)
   - [Unload Tabs](Unload-Tabs)
   - [Group Tabs by Domain](Group-Tabs-by-Domain)
   - [Close Tabs from Tab Switcher](Close-Tabs-from-Tab-Switcher)
+  - [Save Page As](Save-Page-As)
+  - [Hide Sleeping Tabs](Hide-Sleeping-Tabs)
 - **Command Bar**
   - [Compact Command Bar](Compact-Command-Bar)
     - [Compact with Chat Usage Too](Compact-with-Chat-Usage-Too)
@@ -37,6 +43,7 @@
     - [Darken Page Behind](Darken-Page-Behind)
     - [Remember What You Typed](Remember-What-You-Typed)
   - [Hide Upgrade Banner](Hide-Upgrade-Banner)
+  - [Hide History Suggestions](Hide-History-Suggestions)
 - **New Tab Page**
   - [Hide New Tab Logo](Hide-New-Tab-Logo)
   - [Hide Skills Suggestions](Hide-Skills-Suggestions)
@@ -44,7 +51,7 @@
 - **Window**
   - [Window Material](Window-Material)
   - [Keep Windows Active](Keep-Windows-Active)
-  - [macOS 26 Window Corners](macOS-26-Window-Corners)
+  - [Window Corners](Window-Corners)
   - [Hide Window Controls](Hide-Window-Controls)
 - **Passwords**
   - [Allow 1Password](Allow-1Password)
@@ -52,6 +59,7 @@
   - [Allow iCloud Passwords](Allow-iCloud-Passwords)
 - **Links**
   - [Peek on Shift-Click](Peek-on-Shift-Click)
+    - [Peek from Pinned Tabs](Peek-from-Pinned-Tabs)
   - [Hide Link Address](Hide-Link-Address)
 - **Making tweaks**
   - [Discoveries](Discoveries)
