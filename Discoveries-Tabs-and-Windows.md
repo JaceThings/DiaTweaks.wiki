@@ -32,6 +32,10 @@ A sidebar tab is a `TabUI.TabView`. Its `contentViews` hold a `TabContentView` p
 
 `-[ArcWebContents discard]` asks Chromium to drop the page. The answer comes to the page's delegate, `ADK.WebContentChromium`, as `-webContents:finalizeDiscardRequest:` with a `BOOL`. Chromium says no for a page playing audio or one on screen. `-visibility` is 0 hidden, 1 occluded or 2 visible.
 
+### Closing a page
+
+A page made with `createWebContents:` is closed with `-close`. With some extensions installed (Quillbot is one), closing a page that still shows a site crashes Dia inside ArcCore, on a null pointer. Dia closes its own tabs with `-closeWithForegroundCommitTiming:1`, but that crashes too, and so do closing later or closing right after starting a load of `about:blank`. What works is loading `about:blank`, waiting until the page's `url` is `about:blank` (about 50 ms), and only then closing it.
+
 ### Selecting a tab doesn't lay it out
 
 The tab's view doesn't get `-layout` when it's selected, so a tweak can't notice there. Its page's `setVisibility:` with 2 is the cue. Whether a tab is selected is in its `viewModel.stateSubject.currentValue`, as `selectionStyle`.

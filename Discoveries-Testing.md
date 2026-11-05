@@ -10,6 +10,8 @@ It's saved per window in the `persistedWindowData` default, as `"tabLayoutStyle"
 
 **View → Show Tabs in Sidebar** switches the front window while Dia runs, and its checkmark (`AXMenuItemMarkChar`) says which layout that window has. Clicked while a new window's command bar is still open, it does nothing. New windows, and windows restored after a relaunch, take the layout last chosen, so switch a throwaway window back to the sidebar when you're done.
 
+Clicked through System Events while Dia is in the background, it does nothing, even after `AXRaise` on the window: activate Dia first. `make test` reports tabs in the sidebar if any visible window has them, so switch each one.
+
 ### Driving Dia from a script
 
 - Test in a new window of your own, and check it's in front before every keystroke. A window that's open at the start is someone's real tabs.
@@ -20,6 +22,14 @@ It's saved per window in the `persistedWindowData` default, as `"tabLayoutStyle"
 - A window's position doesn't tell yours from a test window. A new window opens at the same spot as a full-size one. Count windows before and after, and remember the new window's ID.
 - The Settings window has no title. Pick a pane with System Events' `set selected of row N of table 1 of scroll area 1 of splitter group 1`. Its scroll bar isn't exposed, so scroll with pixel scroll-wheel events.
 - A page waiting on an image the server answers after a few seconds keeps loading that long, which is enough to see loading progress.
+
+### Crashes that need an extension
+
+Some crashes only happen with a certain extension installed. Install it in a separate test profile, so nobody's own profile runs it, and remove it from `chrome://extensions` when done. macOS's crash dialog belongs to the `UserNotificationCenter` process; its Ignore button dismisses it.
+
+### Putting settings back
+
+`defaults import` merges into the domain rather than replacing it, so keys a test added stay behind. Note each key's old value before a test and write it back after.
 
 ### Catching a one-frame glitch
 

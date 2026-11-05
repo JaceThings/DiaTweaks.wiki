@@ -26,6 +26,10 @@ Dia opens the new tab that replaces it before the old one is gone, so for a mome
 
 Closing a window's only tab closes the window, and Dia quits with it. A command bar opened on that tab should blank the page when it's dismissed, not close the tab.
 
+### A restored bar is laid out narrow first
+
+On a new tab restored at launch, Dia first lays the bar out 28 pt wide, which wraps the input to 87 pt instead of 23. A height measured then is wrong, so measure it again whenever the bar's width changes.
+
 ### Shortcuts before Dia
 
 A local `NSEvent` monitor sees a menu's shortcut before the menu does, and returning `nil` stops it. The sidebar's New Tab button is `TabList.NewTabCellView`, which acts on `-mouseDown:`.

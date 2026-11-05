@@ -18,6 +18,10 @@ Dia's windows have no toolbar, so macOS gives them 16 point corners rather than 
 - set `window.opaque = NO` and `backgroundColor = clearColor`
 - set the tiles to `NSVisualEffectBlendingModeBehindWindow` and `NSVisualEffectStateActive`, or they go flat when Dia isn't in front
 
+### Inside the tint
+
+The tint holds a white or black wash, an `ARCUI.BackgroundColorView` at 70%, under a gradient of the profile's color at about 36%. A profile with no color still gets the gradient, as 3% grey. The wash is what covers the material, so hide only it to see through the window and keep the profile's color.
+
 ### Two copies of the tint
 
 The selected tab draws its own small `WindowBackgroundOverlayTintView`. When looking for the window's tint, only take one whose grandparent is the theme frame.
@@ -29,6 +33,10 @@ The selected tab draws its own small `WindowBackgroundOverlayTintView`. When loo
 ### Dia's own toasts
 
 Dia 1.56 shows its own toasts, such as "Copied Current URL" after ⇧⌘C, in a `_TtC11DiaToastsV210ToastPanel`. Older versions don't have the class, so checking for it tells whether a tweak's own toast would show twice.
+
+### Prompts are popovers
+
+Dia's downloads list (`DownloadsButton.DownloadsMenuViewController`) and the "not working correctly?" prompt after a few reloads (`NavigationBar.AdBlockReloadNudgeContentViewController`) are `NSPopover`s. To stop one, hook `-[NSPopover showRelativeToRect:ofView:preferredEdge:]` and skip it when `contentViewController` is that class.
 
 ## The page
 
