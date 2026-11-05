@@ -29,7 +29,7 @@ If the switch isn't there or can't be turned on:
 - Make room: Apple Intelligence needs up to 14 GB free.
 - Apple Intelligence isn't available in every country or region, or when your Mac starts up from an external drive.
 
-Apple's own guide is [How to get Apple Intelligence](https://support.apple.com/en-us/121115). How the broom finds the setting is in [Discoveries: Apple Intelligence](Discoveries-Apple-Intelligence).
+Apple's own guide is [Get started with Apple Intelligence on your Mac](https://support.apple.com/guide/mac-help/get-started-with-apple-intelligence-mchl46361784/mac). How the broom finds the setting is in [Discoveries: Apple Intelligence](Discoveries-Apple-Intelligence).
 
 ## Turn it on
 
