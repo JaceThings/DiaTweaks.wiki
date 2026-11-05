@@ -53,6 +53,7 @@
 - **Window**
   - [Window Material](Window-Material)
   - [Keep Windows Active](Keep-Windows-Active)
+  - [Drag Window from Page](Drag-Window-from-Page)
   - [Window Corners](Window-Corners)
   - [Hide Window Controls](Hide-Window-Controls)
 - **Passwords**
