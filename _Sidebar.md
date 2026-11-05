@@ -60,6 +60,7 @@
 - **Links**
   - [Peek on Shift-Click](Peek-on-Shift-Click)
     - [Peek from Pinned Tabs](Peek-from-Pinned-Tabs)
+    - [Drag Links to Peek](Drag-Links-to-Peek)
   - [Hide Link Address](Hide-Link-Address)
 - **Making tweaks**
   - [Discoveries](Discoveries)

@@ -33,6 +33,7 @@ On the same page, under **Options**:
 Also under **Options**:
 
 - [Peek from Pinned Tabs](Peek-from-Pinned-Tabs) opens links that leave a pinned tab's site in Peek instead of a new tab.
+- [Drag Links to Peek](Drag-Links-to-Peek) shows a small card above a link you drag; drop the link on it to open it in Peek.
 
 ## FAQ
 
