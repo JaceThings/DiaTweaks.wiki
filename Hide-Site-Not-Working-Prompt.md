@@ -1,7 +1,5 @@
 Stops the “not working correctly?” prompt that Dia shows under the ad blocker button after you reload a page a few times. Reloading still works, and the ad blocker stays as it was.
 
-![Hide Site Not Working Prompt](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-hideReloadNudge.webp)
-
 ## Turn it on
 
 Open **Dia → Settings → Patches** and switch on **Hide Site Not Working Prompt**. Or run:

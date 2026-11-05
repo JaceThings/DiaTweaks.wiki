@@ -1,7 +1,5 @@
 Press a shortcut for a menu of your extensions at the top right of the page. Choosing one opens it as clicking its toolbar button would, pinned or not.
 
-![Extensions Shortcut, off and on](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-extensionsShortcut.png)
-
 ## Turn it on
 
 Open **Dia → Settings → Patches** and switch on **Extensions Shortcut**. Or run:

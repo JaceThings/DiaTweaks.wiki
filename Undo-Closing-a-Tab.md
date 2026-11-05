@@ -1,7 +1,5 @@
 Closed a tab by mistake? Press ⌘Z straight away and it comes back, like History › Reopen Closed Tab (⇧⌘T). You can set another shortcut on its Settings page. It only works right after closing: once you type or click, ⌘Z goes back to undoing whatever you're doing.
 
-![Undo Closing a Tab](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-undoCloseTab.webp)
-
 ## Turn it on
 
 Open **Dia → Settings → Patches** and switch on **Undo Closing a Tab**. Or run:
