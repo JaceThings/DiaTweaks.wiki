@@ -1,11 +1,28 @@
 
-Puts tabs from the same site into a group named after it, like `example.com`. It groups once, each time you choose it.
+Puts tabs from the same site into a group named after it, like **YouTube** or **Wikipedia**. It groups once, each time you choose it.
 
 ![Group Tabs by Domain](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-groupTabsByDomain.webp)
 
 ## Use it
 
-Right-click a tab and choose **Group Tabs by Domain**, or choose **Tabs → Group Tabs by Domain**. It groups the tabs in the front window. Press **⌘Z** right after to put them back where they were.
+Right-click a tab and choose **Group Tabs by Domain**, choose **Tabs → Group Tabs by Domain**, or press **⌃⇧G**. It groups the tabs in the front window. Press **⌘Z** right after to put them back where they were.
+
+The same menus have:
+
+- **Group Selected Tabs by Domain**: groups only the tabs you've selected, with ⌘-click or ⇧-click.
+- **Expand All Tab Groups** and **Collapse All Tab Groups**: open or close every group in the front window.
+- **Ungroup This Domain**: takes apart the current tab's site group. The tabs stay open.
+- **Ungroup All Domains**: takes apart every site group in the front window. Groups you named yourself stay.
+
+**⌘Z** right after either ungroup puts the groups back.
+
+## Shortcut
+
+Open **Dia → Settings → Patches**, click the chevron next to **Group Tabs by Domain**, and set **Shortcut**. If the keys already belong to a Dia menu item or another tweak, it says so.
+
+## Merge Subdomains
+
+Off, `docs.example.com` and `example.com` get their own groups. Open its page from the chevron next to **Group Tabs by Domain** and turn on **Merge Subdomains** to put them in one. Sites where each subdomain belongs to someone else, like `github.io`, stay apart.
 
 ## Turn it off
 
@@ -34,13 +51,20 @@ Pinned tabs, tabs already in a group, new tab pages, files and Dia's own pages. 
 <details>
 <summary><strong>What if I already have a group for a site?</strong></summary>
 
-If a group's name is exactly the site, like `example.com`, that site's tabs join it instead of making a new group.
+If a group's name is the site, like **GitHub** or `github.com`, that site's tabs join it instead of making a new group.
 
 </details>
 
 <details>
 <summary><strong>Are www.example.com and example.com the same site?</strong></summary>
 
-Yes, it ignores `www.`. Other subdomains, like `docs.example.com`, get their own group.
+Yes, it ignores `www.`. Other subdomains, like `docs.example.com`, get their own group unless **Merge Subdomains** is on.
+
+</details>
+
+<details>
+<summary><strong>Why is a group named after the address?</strong></summary>
+
+When two sites would get the same name, like `apple.com` and `apple.org`, each keeps its address so the groups stay apart. Addresses like `localhost` keep theirs too.
 
 </details>
