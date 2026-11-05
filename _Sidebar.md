@@ -35,6 +35,7 @@
   - [Group Tabs by Domain](Group-Tabs-by-Domain)
   - [Close Tabs from Tab Switcher](Close-Tabs-from-Tab-Switcher)
   - [Save Page As](Save-Page-As)
+  - [Undo Closing a Tab](Undo-Closing-a-Tab)
   - [Hide Sleeping Tabs](Hide-Sleeping-Tabs)
 - **Command Bar**
   - [Compact Command Bar](Compact-Command-Bar)

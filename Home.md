@@ -54,6 +54,7 @@ Every tweak DiaTweaks adds to Dia. Turn them on and off in **Dia → Settings �
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/groupTabsByDomain.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Group-Tabs-by-Domain">Group Tabs by Domain</a></td><td>Adds Group Tabs by Domain to a tab's right-click menu</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/closeFromTabSwitcher.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Close-Tabs-from-Tab-Switcher">Close Tabs from Tab Switcher</a></td><td>W or ⌘W in the tab switcher closes the highlighted tab</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/savePageAs.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Save-Page-As">Save Page As</a></td><td>Adds Save Page As… to the File menu, with ⌥⌘S</td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/undoCloseTab.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Undo-Closing-a-Tab">Undo Closing a Tab</a></td><td>Brings back a tab you just closed when you press ⌘Z</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideSleepingTabs.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Sleeping-Tabs">Hide Sleeping Tabs</a></td><td>Leaves closed pinned tabs out of the ⌃⇥ switcher</td></tr>
 </table>
 
