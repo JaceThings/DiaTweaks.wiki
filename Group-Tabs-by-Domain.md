@@ -3,6 +3,10 @@ Puts tabs from the same site into a group named after it, like **YouTube** or **
 
 ![Group Tabs by Domain](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-groupTabsByDomain.webp)
 
+## Why use it
+
+Handy when a window has filled up with tabs from a few sites, like a research session or a long day of links. One command tidies them into groups you can fold away, without Dia's AI picking the names. Use [Tidy Tabs](Tidy-Tabs) instead if you'd rather group by topic than by site.
+
 ## Use it
 
 Right-click a tab and choose **Group Tabs by Domain**, choose **Tabs → Group Tabs by Domain**, or press **⌃⇧G**. It groups the tabs in the front window. Press **⌘Z** right after to put them back where they were.
@@ -22,7 +26,7 @@ Open **Dia → Settings → Patches**, click the chevron next to **Group Tabs by
 
 ## Merge Subdomains
 
-Off, `docs.example.com` and `example.com` get their own groups. Open its page from the chevron next to **Group Tabs by Domain** and turn on **Merge Subdomains** to put them in one. Sites where each subdomain belongs to someone else, like `github.io`, stay apart.
+Off, `docs.example.com` and `example.com` get their own groups. Turn on [Merge Subdomains](Merge-Subdomains) to put them in one. Sites where each subdomain belongs to someone else, like `github.io`, stay apart.
 
 ## Turn it off
 

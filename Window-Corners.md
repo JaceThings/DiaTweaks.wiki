@@ -4,6 +4,12 @@ Rounds browser windows to 26 points, like apps with a toolbar on macOS 26, or to
 |:---:|:---:|
 | ![Window Corners off, then on, with tabs in the sidebar](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-windowCorners.webp) | ![Window Corners off, then on, with tabs at the top](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/horizontal-windowCorners.webp) |
 
+## Why use it
+
+Dia's windows have smaller corners than most macOS 26 apps, so Dia looks out of place next to them. This rounds them to match, and keeps the page's corners in step.
+
+Handy if you want Dia to look native on macOS 26. If you prefer a sharper look, set the radius lower, down to square.
+
 ## Turn it on
 
 Open **Dia → Settings → Patches** and switch on **Window Corners**. Or run:

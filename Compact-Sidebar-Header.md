@@ -3,6 +3,13 @@ Moves the pinned tabs up into the empty space under the window buttons, and puts
 
 ![Compact sidebar header off, then on](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-compactSidebarHeader.webp)
 
+## Why use it
+
+The sidebar header leaves an empty band beside the window buttons. Moving the pinned tabs up into it frees room for the tab list.
+
+- Handy if you have a short screen or lots of tabs.
+- It only affects tabs in the sidebar.
+
 ## Turn it on
 
 Open **Dia → Settings → Patches** and switch on **Compact Sidebar Header**. Or run:

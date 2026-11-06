@@ -1,5 +1,13 @@
 Press a keyboard shortcut to hide or show the toolbar, as [Hide Toolbar](Hide-Toolbar) does. It's ⌃D unless you set another.
 
+## Why use it
+
+A shortcut is the quickest way to flip between a clean page and the full toolbar, and it doesn't depend on where the pointer is.
+
+- Use it if you like to hide the toolbar for reading and bring it back for a moment.
+- It works even when Hide Toolbar is off, so one key switches the whole feature.
+- Change the shortcut if ⌃D clashes with forward delete in text fields.
+
 ## Turn it on
 
 Open **Dia → Settings → Patches → Hide Toolbar** and, under **Showing the Toolbar**, switch on **Toggle toolbar visibility**. Or run:

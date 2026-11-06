@@ -1,5 +1,12 @@
 Press a shortcut for a menu of your extensions at the top right of the page. Choosing one opens it as clicking its toolbar button would, pinned or not.
 
+## Why use it
+
+Dia only reaches an extension through its toolbar button, and unpinned ones are buried. This lists them all from one key.
+
+- Handy if you use extensions often, or hide the toolbar.
+- Useful if you rely on the keyboard more than the mouse.
+
 ## Turn it on
 
 Open **Dia → Settings → Patches** and switch on **Extensions Shortcut**. Or run:

@@ -1,5 +1,12 @@
 Press **⌘** and a number to switch to that profile, in the order of the dots at the bottom of the sidebar, like Arc's spaces. Dia's shortcuts for the sidebar's items move to **⌃** and a number, so nothing is lost.
 
+## Why use it
+
+Dia has no ready shortcut for jumping to a profile. This gives you one, like Arc's spaces.
+
+- Handy if you keep work and personal profiles and switch often.
+- The cost is that the sidebar items move to ⌃ and a number. Skip it if you rely on ⌘1–9 for those.
+
 ## Turn it on
 
 Open **Dia → Settings → Patches** and switch on **Switch Profiles with ⌘1–9**. Or run:

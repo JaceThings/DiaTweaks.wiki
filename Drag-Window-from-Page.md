@@ -2,6 +2,12 @@ Drag an empty spot near the top of a page to move the window, like a title bar. 
 
 ![Drag Window from Page](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-dragWindowFromPage.webp)
 
+## Why use it
+
+With the toolbar and sidebar hidden, Dia has no title bar to grab, so moving the window is awkward.
+
+Use it with the toolbar or sidebar hidden, or any time you want a bigger target to drag from. Nothing changes for links, buttons or text near the top.
+
 ## Turn it on
 
 Open **Dia → Settings → Patches** and switch on **Drag Window from Page**. Or run:

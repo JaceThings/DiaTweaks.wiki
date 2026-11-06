@@ -2,6 +2,11 @@ Darkens the page behind the [command bar](Open-New-Tabs-in-Command-Bar) while it
 
 ![Darken Page Behind off, then on](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-commandBarDarken.webp)
 
+## Why use it
+
+Dimming the page makes the command bar stand out, especially over a bright page.
+Turn it off if you want the page to keep its colors, or set **Darkness** low for a light dim.
+
 ## Turn it off
 
 It's on by default. Open **Dia → Settings → Patches → Open New Tabs in Command Bar** and, under **Darken**, switch off **Darken Page Behind**. Or run:

@@ -2,6 +2,11 @@ Groups your tabs by what they're for, like Arc's Tidy Tabs. A broom shows on the
 
 ![The broom beside Close All, above the tabs](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/images/tidy-tabs-broom.png)
 
+## Why use it
+
+If your sidebar fills up with tabs from a day of research, sorting them by hand is slow. The broom sorts them in one click, and **⌘Z** undoes it if you don't like the result.
+It suits people who open many tabs and want them in named groups. It does nothing for a short list, since the broom only shows with more than 5 tabs below the line, and it needs Apple Intelligence on your Mac.
+
 ## Use it
 
 With tabs in the sidebar, point at the line above your tabs and click the broom. The line ripples while it works. Press **⌘Z** right after to put the tabs back where they were.

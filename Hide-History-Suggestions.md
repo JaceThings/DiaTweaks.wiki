@@ -2,6 +2,11 @@ Leaves pages you've visited and searches you've made before out of the suggestio
 
 ![Hide History Suggestions, off and on](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-hideHistorySuggestions.png)
 
+## Why use it
+
+Old pages and searches in the suggestion list can bury what you're looking for, and show things you'd rather not see when someone is looking at your screen.
+Handy if you want suggestions to be only searches and open tabs. You lose the shortcut of typing a few letters to reach a page you've visited before.
+
 ## Turn it on
 
 Open **Dia → Settings → Patches** and switch on **Hide History Suggestions**. Or run:

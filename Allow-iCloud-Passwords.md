@@ -1,5 +1,11 @@
 Apple's iCloud Passwords extension fills and saves your Apple Passwords in Dia again. Without it, a patched Dia gets "iCloud Passwords couldn't connect to a helper application".
 
+## Why use it
+
+If you keep passwords in Apple Passwords, Apple's iCloud Passwords extension fails in a patched Dia, so you can't fill or save them.
+
+Turn it on if you use that extension. The tradeoff is the original Dia flashing in the Dock for about half a second as the extension connects.
+
 ## Turn it on
 
 It's off by default. Open **Dia → Settings → Patches** and switch on **Allow iCloud Passwords**. Or run:

@@ -5,6 +5,13 @@ With [Hide Toolbar](Hide-Toolbar) on, new tab pages keep the toolbar and the boo
 |:---:|:---:|
 | ![Show Toolbar on New Tabs off, then on, with tabs in the sidebar](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-showToolbarOnNewTab.webp) | ![Show Toolbar on New Tabs off, then on, with tabs at the top](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/horizontal-showToolbarOnNewTab.webp) |
 
+## Why use it
+
+A new tab page is where you type an address or pick a bookmark, and both are in the toolbar. Without it you'd have to reveal the toolbar first.
+
+- Handy if you start most browsing from a blank tab.
+- Skip it if you open new tabs with the command bar instead.
+
 ## Turn it on
 
 Open **Dia → Settings → Patches → Hide Toolbar** and, under **Showing the Toolbar**, switch on **Show Toolbar on New Tabs**. Or run:

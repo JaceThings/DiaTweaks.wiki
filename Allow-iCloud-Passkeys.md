@@ -3,6 +3,12 @@ Lets sites sign you in with passkeys saved in Apple Passwords (iCloud Keychain).
 
 ![The Touch ID prompt for a passkey, over the small window the original Dia opens](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/images/allow-icloud-passkeys.png)
 
+## Why use it
+
+If your passkeys are in Apple Passwords, a patched Dia can't offer them, so sites that need a passkey leave you stuck.
+
+Turn it on if you sign in to sites with iCloud passkeys. The tradeoff is a brief second Dia window behind the Touch ID prompt each time, and it is experimental.
+
 ## Why this is needed
 
 Apple only lets a browser use your iCloud passkeys if that browser has Apple's permission. Dia has it. But that permission is tied to Dia exactly as The Browser Company shipped it, and the moment DiaTweaks changes Dia, macOS no longer counts it as the browser Apple approved. Without this tweak, sites that ask for a passkey in a patched Dia can't see the ones in Apple Passwords.

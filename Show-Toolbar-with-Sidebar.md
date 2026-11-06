@@ -9,6 +9,13 @@ With [Hide Toolbar](Hide-Toolbar) on, open the sidebar and the toolbar comes bac
 |:---:|:---:|
 | _Screenshot coming soon._ | _Screenshot coming soon._ |
 
+## Why use it
+
+When you open the sidebar you're usually navigating, so the address bar is useful there. This shows it for exactly that time and hides it the rest of the time.
+
+- Handy if you keep the sidebar closed while reading and open it to switch or search.
+- It does nothing with tabs at the top. Use Show Toolbar on Hover there.
+
 ## Turn it on
 
 Open **Dia → Settings → Patches → Hide Toolbar** and, under **Showing the Toolbar**, switch on **Show Toolbar with Sidebar**. Or run:

@@ -3,6 +3,11 @@ Press **W** or **⌘W** while the tab switcher is open to close the highlighted 
 
 ![Close Tabs from Tab Switcher](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-closeFromTabSwitcher.webp)
 
+## Why use it
+
+Dia's tab switcher lets you jump between tabs, but not clear out the ones you don't need. With this, you can close tabs as you cycle past them and never leave the keyboard.
+Handy when you're tidying up a pile of tabs. It's on by default, so turn it off only if pressing **W** in the switcher by accident bothers you.
+
 ## Use it
 
 Hold **⌃** and press **⇥** to open the tab switcher, move to a tab, then press **W** or **⌘W** while you still hold **⌃**. Let go of **⌃** to switch to the highlighted tab, as usual.

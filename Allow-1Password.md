@@ -1,5 +1,11 @@
 The 1Password extension connects to the 1Password app in Dia again. Without it, a patched Dia gets stuck on "waiting for potential partner browser authorization".
 
+## Why use it
+
+If you use 1Password, its browser extension stops working in a patched Dia, so you can't fill or save logins from it.
+
+Turn it on if 1Password is your password manager. The tradeoff is a hidden copy of the original Dia running in the background while the extension is connected, which uses some memory.
+
 ## Turn it on
 
 It's off by default, since it keeps the original Dia running in the background. Open **Dia → Settings → Patches** and switch on **Allow 1Password**. Or run:

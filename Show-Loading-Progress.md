@@ -2,6 +2,13 @@ With [Hide Toolbar](Hide-Toolbar) on, shows Dia's loading glow along the top of 
 
 ![The loading glow along the top of the page](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/images/show-loading-progress.png)
 
+## Why use it
+
+With the toolbar hidden you lose Dia's sign that a page is still loading. The glow gives it back along the top edge.
+
+- If you hide the toolbar, leave this on so slow pages don't look stuck.
+- Pick a color that suits your theme, or turn it off if you find the glow distracting.
+
 ## Turn it on or off
 
 It's on by default: turn on [Hide Toolbar](Hide-Toolbar) and it shows. To turn it off or back on, open **Dia → Settings → Patches → Hide Toolbar** and, under **While It's Hidden**, use **Show Loading Progress**. Or run:

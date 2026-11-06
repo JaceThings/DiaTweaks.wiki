@@ -1,5 +1,10 @@
 Closed a tab by mistake? Press ⌘Z straight away and it comes back, like History › Reopen Closed Tab (⇧⌘T). You can set another shortcut on its Settings page. It only works right after closing: once you type or click, ⌘Z goes back to undoing whatever you're doing.
 
+## Why use it
+
+It's easy to close the wrong tab, and ⇧⌘T is a long reach. This lets ⌘Z, which you already press to undo, bring the tab back.
+Handy if you undo by habit. It only takes the shortcut right after a tab closes, so it doesn't get in the way of undo in text fields. If you'd rather keep ⇧⌘T, leave it off.
+
 ## Turn it on
 
 Open **Dia → Settings → Patches** and switch on **Undo Closing a Tab**. Or run:

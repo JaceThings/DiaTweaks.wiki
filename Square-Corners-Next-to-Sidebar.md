@@ -3,6 +3,13 @@ Dia rounds all four corners of the page, even the two next to the sidebar. This 
 
 ![Square corners by the sidebar off, then on](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-squareSidebarCorners.webp)
 
+## Why use it
+
+With the page running to the window edge, rounded corners at the sidebar leave small wedges of background. Square corners there make the page and sidebar meet cleanly.
+
+- Handy if you use tabs in the sidebar and want a tidy seam.
+- Switch it off if you prefer all four corners rounded.
+
 ## Turn it on
 
 It's on by default. Open **Dia → Settings → Patches → Edge-to-Edge Web Pages** and switch on **Square Corners Next to Sidebar**. Or run:

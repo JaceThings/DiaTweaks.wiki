@@ -12,6 +12,12 @@ Hold **Shift** and click a link. Holding Shift over a link starts loading it, so
 
 The tab you peeked from shows a small badge while the card is open.
 
+## Why use it
+
+Opening a link in a new tab pulls you away from the page you were reading, and you have to find your way back.
+
+Use it to check an article, a profile or a search result and then dismiss it, or to keep it as a tab with ⌘O if it's worth it.
+
 ## Turn it on
 
 It's off by default. Open **Dia → Settings → Patches** and switch on **Peek on Shift-Click**. Or run:

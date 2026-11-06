@@ -33,6 +33,7 @@
   - [Tidy Tabs](Tidy-Tabs)
   - [Unload Tabs](Unload-Tabs)
   - [Group Tabs by Domain](Group-Tabs-by-Domain)
+    - [Merge Subdomains](Merge-Subdomains)
   - [Close Tabs from Tab Switcher](Close-Tabs-from-Tab-Switcher)
   - [Save Page As](Save-Page-As)
   - [Undo Closing a Tab](Undo-Closing-a-Tab)

@@ -5,6 +5,13 @@ Hides the Chat button at the top right of the toolbar.
 |:---:|:---:|
 | ![Hide Chat button off, then on, with tabs in the sidebar](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-hideChatButton.webp) | ![Hide Chat button off, then on, with tabs at the top](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/horizontal-hideChatButton.webp) |
 
+## Why use it
+
+If you don't use Chat, the button is a permanent bit of clutter at the toolbar's corner, and easy to click by accident.
+
+- Handy if you want a quieter toolbar.
+- Chat is still in the menu, so nothing is lost.
+
 ## Turn it on
 
 Open **Dia → Settings → Patches** and switch on **Hide Chat Button**. Or run:

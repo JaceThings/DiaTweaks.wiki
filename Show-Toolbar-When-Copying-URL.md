@@ -3,6 +3,13 @@ With [Hide Toolbar](Hide-Toolbar) on, ⇧⌘C or ⌥⇧⌘C shows the toolbar fo
 
 ![The toolbar showing Dia's Copied message after ⇧⌘C](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/images/copy-url-peek.png)
 
+## Why use it
+
+With the toolbar hidden you don't see Dia confirm a copied URL. This shows the toolbar briefly so you get Dia's own message in the address field.
+
+- Use it if you want to see the real message, or the address you just copied.
+- Dia 1.56 and later show their own message, so this only matters on older versions.
+
 ## Turn it on
 
 Open **Dia → Settings → Patches → Hide Toolbar** and, under **Copying the URL**, switch on **Show Toolbar When Copying URL**. Or run:

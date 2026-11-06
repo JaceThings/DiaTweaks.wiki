@@ -2,6 +2,11 @@ A new tab opens as Dia's command bar over the page you're on, like Arc, instead 
 
 ![Command bar over a page](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-commandBar.png)
 
+## Why use it
+
+A new tab page takes over the page you were reading. This opens the command bar over the page instead, so you can search or go somewhere and go back with **Escape**, like Arc.
+It suits people who open a new tab only to type an address or a question. If you like browsing from the new tab page, its shortcuts and tiles, leave it off.
+
 ## Turn it on
 
 Open **Dia → Settings → Patches** and switch on **Open New Tabs in Command Bar**. Or run:

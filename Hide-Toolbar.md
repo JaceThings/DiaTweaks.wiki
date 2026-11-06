@@ -3,6 +3,14 @@ Hides the bar above the page with the address, navigation buttons and extensions
 
 ![Hide Toolbar](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-hideToolbar.webp)
 
+## Why use it
+
+The toolbar takes a strip of height from every page, and you may rarely use it if you open sites from the command bar or the sidebar.
+
+- If you want the most page possible, or a focused, Arc-like window, hide it.
+- Pair it with the options below so the toolbar comes back when you need the address.
+- It's experimental, so skip it if you click the toolbar's buttons all day.
+
 ## Turn it on
 
 Open **Dia → Settings → Patches** and switch on **Hide Toolbar**. Or run:
@@ -30,7 +38,7 @@ On the same page, once it's on:
 **While It's Hidden**
 
 - [Show Loading Progress](Show-Loading-Progress) shows Dia's loading glow along the top of the page. It's on by default.
-- [Hide Site Color in Tab Bar](Hide-Site-Color-in-Tab-Bar) keeps the selected tab at the top in the page's colour.
+- [Hide Site Color in Tab Bar](Hide-Site-Color-in-Tab-Bar) keeps the selected tab at the top in the page's color.
 
 ## Works with
 

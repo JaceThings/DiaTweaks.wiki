@@ -9,6 +9,14 @@ With [Hide Toolbar](Hide-Toolbar) on, move the pointer to the very top of the pa
 |:---:|:---:|
 | _Screenshot coming soon._ | _Screenshot coming soon._ |
 
+## Why use it
+
+Hiding the toolbar leaves no way to see the address or reach its buttons with the mouse. This brings it back on demand without taking space.
+
+- Use it if you hide the toolbar but still want the address bar one flick away.
+- It's the choice for tabs at the top, where there's no sidebar to open.
+- Leave it off if you keep brushing the top edge and the toolbar keeps popping up.
+
 ## Turn it on
 
 Open **Dia → Settings → Patches → Hide Toolbar** and, under **Showing the Toolbar**, switch on **Show Toolbar on Hover**. Or run:

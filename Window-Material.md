@@ -1,6 +1,12 @@
-Puts a macOS material or Liquid Glass behind the tabs and sidebar instead of your theme color, so they pick up the color of whatever is behind the window.
+Puts a macOS material or Liquid Glass behind the tabs and sidebar, still tinted with your profile's color, so they pick up what is behind the window.
 
 ![Every material and Liquid Glass in light mode, one second each](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-windowMaterial.webp)
+
+## Why use it
+
+Dia's window is a flat color. If you like the translucent look other Mac apps have, this gives Dia the same, and you can pick from every material and Liquid Glass style macOS has.
+
+Handy when you want Dia to match macOS 26 or a wallpaper you like. Skip it if you want text on the sidebar to stay as high contrast as possible, since translucent materials let busy backgrounds show through.
 
 ## Turn it on
 

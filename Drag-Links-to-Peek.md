@@ -2,6 +2,12 @@ With [Peek on Shift-Click](Peek-on-Shift-Click) on, start dragging a link and a 
 
 ![Drag Links to Peek](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-peekDragLinks.webp)
 
+## Why use it
+
+Shift-click needs a key held down while you click. Dragging is a one-handed way to peek, handy on a trackpad when your other hand is busy.
+
+Use it if you already drag links around, for example to the sidebar. It only reacts to links, so it stays out of the way otherwise.
+
 ## Turn it on
 
 Open **Dia → Settings → Patches → Peek on Shift-Click** and, under **Options**, switch on **Drag Links to Peek**. Or run:

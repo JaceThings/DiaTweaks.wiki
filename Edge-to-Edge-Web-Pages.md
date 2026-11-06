@@ -5,6 +5,13 @@ Dia leaves a thin gap between the page and the edges of the window. This tweak r
 |:---:|:---:|
 | ![Edge-to-Edge Web Pages with vertical tabs](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-edgeToEdge.webp) | ![Edge-to-Edge Web Pages with horizontal tabs](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/horizontal-edgeToEdge.webp) |
 
+## Why use it
+
+Dia pads the page with a few pixels of window color on every side. That strip wastes room and makes the page look like a floating card.
+
+- If you want more of the screen for the page, or a cleaner look, switch it on.
+- Skip it if you like the framed look Dia ships with.
+
 ## Turn it on
 
 It's on by default. Open **Dia → Settings → Patches** and switch on **Edge-to-Edge Web Pages**. Or run:
