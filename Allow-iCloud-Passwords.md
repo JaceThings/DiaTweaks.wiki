@@ -38,3 +38,10 @@ Apple's helper names the browser after the app that started it, and by then the 
 Yes. It doesn't change anything you see in Dia.
 
 </details>
+
+<details>
+<summary><strong>Why did it switch itself off?</strong></summary>
+
+It checks its setup when you turn it on and each time Dia opens: Apple's helper, the file that tells the extension where to connect, and the files DiaTweaks keeps. If something's missing, it sets it up again, up to three times. If that doesn't fix it, it switches itself off and an alert says what's wrong, like that file not being writable, another app having replaced it, or DiaTweaks needing to be installed again.
+
+</details>

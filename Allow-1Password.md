@@ -31,3 +31,10 @@ Then unlock the 1Password app. The extension picks it up within a minute.
 Yes. It doesn't change anything you see in Dia.
 
 </details>
+
+<details>
+<summary><strong>Why did it switch itself off?</strong></summary>
+
+It checks its setup when you turn it on and each time Dia opens: 1Password's browser support, DiaTweaks' background helper and the files DiaTweaks keeps. If something's missing, it sets it up again, up to three times. If that doesn't fix it, it switches itself off and an alert says what's wrong, like 1Password not having set up its browser support yet, or the helper being off in **System Settings → General → Login Items & Extensions**.
+
+</details>

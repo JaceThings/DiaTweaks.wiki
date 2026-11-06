@@ -79,3 +79,10 @@ That's how the patched Dia hands passkey requests to the original one. It's ther
 They come from their own browser extensions, not Apple Passwords, so this tweak doesn't change how they work.
 
 </details>
+
+<details>
+<summary><strong>Why did it switch itself off?</strong></summary>
+
+It checks its setup when you turn it on and each time Dia opens: its extension's files, the file that tells the extension where to connect, and the files DiaTweaks keeps. If something's missing, it sets it up again, up to three times. If that doesn't fix it, it switches itself off and an alert says what's wrong, like a file not being writable, another app having replaced it, or DiaTweaks needing to be installed again.
+
+</details>
