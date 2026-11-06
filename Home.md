@@ -23,7 +23,6 @@ Every tweak DiaTweaks adds to Dia. Turn them on and off in **Dia → Settings �
 <tr><td>&emsp;&emsp;<img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/showLoadingProgress.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Show-Loading-Progress">Show Loading Progress</a></td><td>Shows the loading glow along the top of the page while the toolbar is hidden</td></tr>
 <tr><td>&emsp;&emsp;<img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/plainSelectedTab.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Site-Color-in-Tab-Bar">Hide Site Color in Tab Bar</a></td><td>Keeps the selected tab at the top in the page colour while the toolbar is hidden</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/showAddressField.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Always-Show-Address-Field">Always Show Address Field</a></td><td>Keeps the address field's background and buttons showing</td></tr>
-<tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideChatButton.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Chat-Button">Hide Chat Button</a></td><td>Hides the Chat button in the toolbar</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideSidebarButton.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Sidebar-Button">Hide Sidebar Button</a></td><td>Hides the sidebar button</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/quietDownloads.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Don’t-Open-Downloads-List">Don’t Open Downloads List</a></td><td>Stops the downloads list opening by itself for each download</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideReloadNudge.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Site-Not-Working-Prompt">Hide Site Not Working Prompt</a></td><td>Stops the “not working correctly?” prompt after a few reloads</td></tr>
@@ -38,7 +37,6 @@ Every tweak DiaTweaks adds to Dia. Turn them on and off in **Dia → Settings �
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/profileShortcuts.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Switch-Profiles-with-⌘1–9">Switch Profiles with ⌘1–9</a></td><td>⌘ and a number switches profile; the sidebar items move to ⌃</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/translucentSidebar.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Translucent-Sidebar">Translucent Sidebar</a></td><td>Lets the page show through the sidebar when it floats over it</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/compactSidebarHeader.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Compact-Sidebar-Header">Compact Sidebar Header</a></td><td>Moves the pinned tabs up into the space under the window buttons</td></tr>
-<tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideChatsButton.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Chats-Button">Hide Chats Button</a></td><td>Hides the Chats button in the tab bar or sidebar</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hidePinnedTabBorder.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Pinned-Tab-Border">Hide Pinned Tab Border</a></td><td>Removes the colored border around the selected pinned tab</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hidePinnedTabCard.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Pinned-Tab-Card">Hide Pinned Tab Card</a></td><td>Stops the card popping up when you point at a pinned tab</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/collapsePinned.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Collapse-Pinned-Tabs">Collapse Pinned Tabs</a></td><td>Folds your pinned tabs away under a Pinned line, like Arc</td></tr>
@@ -71,9 +69,7 @@ Every tweak DiaTweaks adds to Dia. Turn them on and off in **Dia → Settings �
 <tr><td>&emsp;&emsp;<img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/commandBarBlur.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Blur-Page-Behind">Blur Page Behind</a></td><td>Blurs the page behind the command bar</td></tr>
 <tr><td>&emsp;&emsp;<img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/commandBarDarken.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Darken-Page-Behind">Darken Page Behind</a></td><td>Darkens the page behind the command bar</td></tr>
 <tr><td>&emsp;&emsp;<img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/commandBarKeepText.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Remember-What-You-Typed">Remember What You Typed</a></td><td>Brings back what you typed when you open the command bar again</td></tr>
-<tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideUpgradeBanner.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Upgrade-Banner">Hide Upgrade Banner</a></td><td>Hides the chat upgrade banner under the command bar</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideHistorySuggestions.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-History-Suggestions">Hide History Suggestions</a></td><td>Leaves visited pages out of address and command bar suggestions</td></tr>
-<tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/turnOffAI.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Turn-Off-AI">Turn Off AI</a></td><td>Hides every AI feature in Dia</td></tr>
 </table>
 
 ## New Tab Page
@@ -81,8 +77,18 @@ Every tweak DiaTweaks adds to Dia. Turn them on and off in **Dia → Settings �
 <table>
 <tr><th width="440" align="left">Tweak</th><th width="360" align="left">What it does</th></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideNewTabLogo.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-New-Tab-Logo">Hide New Tab Logo</a></td><td>Hides the Dia logo above the search field</td></tr>
-<tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideSkillsSuggestions.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Skills-Suggestions">Hide Skills Suggestions</a></td><td>Hides the Skills buttons under the search field</td></tr>
+</table>
+
+## AI
+
+<table>
+<tr><th width="440" align="left">Tweak</th><th width="360" align="left">What it does</th></tr>
+<tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/turnOffAI.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Turn-Off-AI">Turn Off AI</a></td><td>Turns off every AI feature in Dia, and cuts it off from its AI servers</td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideChatButton.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Chat-Button">Hide Chat Button</a></td><td>Hides the Chat button in the toolbar</td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideChatsButton.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Chats-Button">Hide Chats Button</a></td><td>Hides the Chats button in the tab bar or sidebar</td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideUpgradeBanner.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Upgrade-Banner">Hide Upgrade Banner</a></td><td>Hides the chat upgrade banner under the command bar</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hidePersonalizeButton.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Personalize-Button">Hide Personalize Button</a></td><td>Hides the Personalization button on new tab pages</td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideSkillsSuggestions.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Skills-Suggestions">Hide Skills Suggestions</a></td><td>Hides the Skills buttons under the search field</td></tr>
 </table>
 
 ## Window

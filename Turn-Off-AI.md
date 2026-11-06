@@ -1,9 +1,9 @@
 
-Hides every AI feature in Dia, so Dia works as a plain browser.
+Turns off every AI feature in Dia and cuts it off from its AI servers, so Dia works as a plain browser.
 
 ## Why use it
 
-If you never use Dia's AI, it's still in a dozen places: a Chat button in the toolbar, Chats in the sidebar, a Chat suggestion every time you type in the command bar, Ask Dia when you right-click, shortcuts you can hit by accident, whole panes in Settings, and more. This one switch takes all of them away at once. Skip it if you use chat even now and then; the separate Hide tweaks let you pick and choose.
+If you never use Dia's AI, it's still in a dozen places: a Chat button in the toolbar, Chats in the sidebar, a Chat suggestion every time you type in the command bar, Ask Dia when you right-click, shortcuts you can hit by accident, whole panes in Settings, and more. This one switch takes all of them away at once, and stops Dia talking to its AI servers behind them. Skip it if you use chat even now and then; the separate Hide tweaks let you pick and choose.
 
 ## Turn it on
 
@@ -12,6 +12,8 @@ Open **Dia → Settings → Patches** and switch on **Turn Off AI**. Or run:
 ```sh
 diatweaks enable turnOffAI
 ```
+
+Dia asks to relaunch: it can only be cut off from its AI servers as it starts. Turning it off asks again, so chat can reach them.
 
 To send questions you type to your search engine as well, open **Dia → Settings → Advanced** and set **Address Bar** to **Prefer Search Engine**.
 
@@ -26,14 +28,20 @@ To send questions you type to your search engine as well, open **Dia → Setting
 - **Ask Dia about…** when you right-click selected text.
 - In Settings: the **Apps** and **Skills** panes, **Morning Brief**, the **Chat events** and **Daily report** sounds, and the chat shortcuts.
 
-Turn it off and they all come back.
+Chat beside the page closes if it's open, and closes again if anything opens it.
+
+## What it blocks
+
+After a relaunch, Dia can't reach the servers behind chat, its web results, AI apps and skills, and artifacts. Anything that asks them fails at once, as if you were offline. Your account and subscription still work, and websites you visit aren't affected.
+
+Turn it off and relaunch, and they all come back.
 
 ## FAQ
 
 <details>
 <summary><strong>Does it make Dia use less memory?</strong></summary>
 
-Not by much. It hides AI rather than removing it from Dia, so the parts that run behind it are still there.
+Not by much. Dia's AI code is still loaded; it just can't show anything or reach its servers.
 
 </details>
 
@@ -47,7 +55,7 @@ Dia sizes the suggestion list for every row, the hidden Chat row included, so it
 <details>
 <summary><strong>What about Hide Chat Button and the other Hide tweaks?</strong></summary>
 
-They still work on their own. With this on, what they hide stays hidden whether they're on or off.
+They're in the same **AI** section, and still work on their own. With this on, they're greyed out: what they hide stays hidden whether they're on or off.
 
 </details>
 
