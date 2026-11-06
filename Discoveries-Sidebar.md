@@ -27,3 +27,15 @@ The footer centers `SpaceSwitcherView` between its Chats and Recent Tabs buttons
 ### Pinned tab border
 
 The colored border round the selected pinned tab is its own view, `SelectionOutlineView`, inside each `TabDockItemView`.
+
+### The tab list
+
+It's a collection view, `TabList.TabListView.CollectionView`, laid out by `TabList.TabListCollectionViewLayout`. Section 0 is the pinned tabs and folders, and its last item is a short row that draws the line under them (Dia's Close All line). Section 1 is today's tabs and section 2 is New Tab. The profile is `viewModel.delegate.spaceID` on the `TabList.TabListView`.
+
+### Moving rows in the tab list
+
+Wrapping the layout's `-prepareLayout`, `-layoutAttributesForItemAtIndexPath:`, `-layoutAttributesForElementsInRect:` and `-collectionViewContentSize` moves rows without Dia knowing. A hidden row should be left out of the elements in a rect, or the list keeps a see-through view for it that still catches the pointer. Animate with `performBatchUpdates:` on the list's animator, invalidating the layout inside it.
+
+### Drops follow Dia's own layout
+
+Dia works out where a dragged tab lands from its own row positions, so with rows moved, wrap the `TabList.TabListView` dragging methods and hand Dia an `NSProxy` of the drag with the pointer moved back. Dia pins a tab dropped above the middle of the first tab after the line.

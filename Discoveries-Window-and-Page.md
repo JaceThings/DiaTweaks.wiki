@@ -86,3 +86,11 @@ The address that shows when you point at a link is `StatusText.StatusTextView`, 
 ### Taking turns with Dia on a frame
 
 A tweak that sets a view's frame during layout, after Dia has set it, can start a fight: Dia sets its own back, the tweak sets it again, and once the passes outnumber the views in the window, AppKit throws its layout loop exception and Dia quits. It happened entering and leaving full screen with Edge-to-Edge, and while the menu bar slides in with Compact Sidebar Header, 8 to 100 seconds after launch. `DPMayAdjust` lets a tweak change a view's frame 8 times in one run loop turn, then leaves Dia's frame and lays the window out again once the run loop has waited.
+
+### Colors with alpha keep one appearance
+
+`[NSColor.labelColor colorWithAlphaComponent:]` is fixed to the appearance it was made in, so it stays white on a light background. For one that follows the view, use `+colorWithName:dynamicProvider:` and resolve `labelColor` inside `-performAsCurrentDrawingAppearance:` on the appearance it's given.
+
+### Concentric corners
+
+A button tucked into a window's corner looks right with that corner's radius set to the window's minus the gap, 16 − 6 = 10 points for a 6-point gap. Little Dia's buttons get one corner like that with a mask path. They never change size, so the crossfade under [Different corners need `cornerRadii`](#different-corners-need-cornerradii-not-a-mask) doesn't come up.

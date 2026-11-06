@@ -54,3 +54,15 @@ Safe mode turns tweaks off when Dia crashes soon after launch. Layout loop crash
 ### CI builds with an older SDK
 
 CI's Xcode is older than the Mac we test on, so an API that's new in macOS 27 builds here and fails there. Check the `make` job on a PR before merging, and reach new properties by name until CI's SDK catches up.
+
+### Modifier keys get stuck
+
+A synthetic click posted with Shift or ⌘ can leave the key down for every later click, which turns them into Shift- or ⌘-clicks: Peek opens and links go to background tabs. Post key-up events for every modifier after any test that holds one.
+
+### Timing and drawing inside Dia
+
+A dev notification can time Dia's own code where it runs, such as selecting a Settings pane, and render a view offscreen with `-cacheDisplayInRect:toBitmapImageRep:` to compare before and after pixel by pixel. An `NSWindow` made in code is released when closed unless `releasedWhenClosed` is NO, and with ARC that crashes Dia.
+
+### Window order
+
+`CGWindowListCopyWindowInfo` with on-screen windows lists them front to back with their app and number, no screen recording permission needed. It's how to check which windows came forward.

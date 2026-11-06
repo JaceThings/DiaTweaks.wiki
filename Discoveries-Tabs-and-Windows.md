@@ -43,3 +43,19 @@ The tab's view doesn't get `-layout` when it's selected, so a tweak can't notice
 ### Menu icons on macOS 27
 
 An `NSMenuItem`'s image is hidden unless its `preferredImageVisibility` is `.visible`. Dia's own tab menu items set it, so an added item without it shows no icon and sits further left than the rest. The property is new in the macOS 27 SDK, so a build with an older SDK, like the one CI uses, doesn't know it: set it by name, `[item setValue:@1 forKey:@"preferredImageVisibility"]` inside `@available(macOS 27, *)`, where 1 is `.visible`.
+
+### Where a link goes
+
+Every link and `window.open` is asked about in `-[ADK.WebContentChromium webContents:decidePolicyForNavigationAction:]`, which returns a disposition: 0 ignore, 1 this tab, 2 a new tab in front, 3 a new tab behind (⌘-click), 5 a new window (Shift-click) and 6 a popup (`window.open` with a size). The action's `navigationDisposition` is what the page asked for. To make a new-tab link stay in its page, pass Dia an `NSProxy` around the action whose `navigationDisposition` is 1: no other page is made, and tweaks that look at links, like Peek, see an ordinary link. A popup with a size skips this and opens its own window, which sign-in pages need.
+
+### A new tab from a popup window
+
+A popup window has no tabs, so a new-tab link in it opens a tab in a normal window and brings that window forward. Little Arc opens such links in hidden tabs instead, so ⌘W shows the page before.
+
+### `didCreateNewWebContent`
+
+`-[ADK.WebContentChromium webContents:didCreateNewWebContent:targetURL:disposition:]` is shared by every page. Its first argument is the page that opened the new one, an `ArcWebContents`; `self` isn't.
+
+### Coming forward for a link
+
+A link clicked in another app makes macOS bring Dia forward before the link arrives. With Dia hidden, it comes in this order, about 100 ms apart overall: will unhide, did unhide, will become active, did become active, and only then the `GURL` Apple event. Every window shows for that moment. To show only some, make the others see-through in `NSApplicationWillUnhideNotification` (`alphaValue` 0), and put them back after the event, or after a quarter of a second if none comes.

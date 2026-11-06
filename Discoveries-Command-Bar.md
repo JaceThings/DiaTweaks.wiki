@@ -57,3 +57,15 @@ Its `-viewDidMoveToWindow` runs with a window as the bar opens and without one a
 ### Skipping Dia's own animations
 
 Removing every animation from the bar's layer tree (`-removeAllAnimations`, recursively) drops the fades Dia already started, and the bar shows as it ends up.
+
+### The placeholder
+
+The field is an `ARCUI.TextViewWithPlaceholder`. Dia sets "Ask anything…" from Swift, so hooking `-setPlaceholderAttributedString:` sees nothing. Hook the getter, `-placeholderAttributedString`, which AppKit reads to draw it.
+
+### Hiding a suggestion
+
+The list is an `NSTableView` in `BoostCommandBar.SuggestionsView`, fed by a diffable data source. Asking it for a row's view while it updates throws and crashes Dia, so look at rows after `-endUpdates` and `-reloadData`. The chat row is the one with an `NSImageView` labelled "chat". `-hideRowsAtIndexes:withAnimation:` hides it with nothing left behind, but the list keeps its height for every row, so a gap stays at the bottom. Dia keeps its own idea of the selected suggestion, so landing on a hidden row has to move on with `moveUp:` or `moveDown:` on the field.
+
+### Chat's menu items
+
+Dia hides and shows some chat menu items itself, so a tweak hiding them should hook `-[NSMenuItem setHidden:]`, keep what Dia asked for, and add its own. Dia runs those items' shortcuts, custom ones included, before the menus, so a hidden item's shortcut still works until a local key monitor takes it.

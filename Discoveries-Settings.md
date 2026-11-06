@@ -31,3 +31,17 @@ Settings' shortcut field, like the one on Dia's Shortcuts page, records with a l
 ### Sections and headings
 
 Settings sorts its sections by the `order` of each section's first tweak, and lists Hide tweaks last in each, shortest title first. An option, a tweak with `requires`, shows on its parent's page instead, under a heading named by its own `section`, or **Options** if it has none. A parent's own rows go under the heading their view's `identifier` names. Options this Dia can't use go in **Not Available in This Version**, last.
+
+### Making Patches open quickly
+
+With about 60 rows, building the pane and laying it out took about 370 ms. What cost most:
+
+- `-[NSSwitch intrinsicContentSize]`, about a quarter of layout. Every switch here is the same small one, so cache it.
+- `NSBox` separators. A one-point view with `separatorColor`, its `alignmentRectInsets` set to (0.5, 0, -0.5, 0), draws the same line in the same place.
+- Building a new symbol image per row. Look each one up and size it once, with `-imageWithSymbolConfiguration:`, and share it.
+
+Laying a view out before it's in the window doesn't carry over: adding it costs about as much again. Adding it hidden as Settings opens and showing it on click takes about 5 ms.
+
+### Hiding Dia's own rows
+
+The sidebar (`Preferences.SidebarListView`) doesn't implement `-tableView:heightOfRow:`, and Shortcuts and Advanced are `NSTableView`s too. `-hideRowsAtIndexes:withAnimation:` hides rows in all of them. Unhide with the table's own `hiddenRowIndexes`: indexes saved earlier can point past the end after the list changes, and unhiding those crashes Dia.
