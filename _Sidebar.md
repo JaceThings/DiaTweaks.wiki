@@ -27,6 +27,7 @@
   - [Hide Chats Button](Hide-Chats-Button)
   - [Hide Pinned Tab Border](Hide-Pinned-Tab-Border)
   - [Hide Pinned Tab Card](Hide-Pinned-Tab-Card)
+  - [Collapse Pinned Tabs](Collapse-Pinned-Tabs)
   - [Hide Group Background](Hide-Group-Background)
   - [Hide Recent Tabs Button](Hide-Recent-Tabs-Button)
 - **Tabs**
@@ -37,6 +38,7 @@
   - [Close Tabs from Tab Switcher](Close-Tabs-from-Tab-Switcher)
   - [Save Page As](Save-Page-As)
   - [Undo Closing a Tab](Undo-Closing-a-Tab)
+  - [Pin Tab Shortcut](Pin-Tab-Shortcut)
   - [Hide Sleeping Tabs](Hide-Sleeping-Tabs)
 - **Command Bar**
   - [Compact Command Bar](Compact-Command-Bar)
@@ -47,6 +49,7 @@
     - [Remember What You Typed](Remember-What-You-Typed)
   - [Hide Upgrade Banner](Hide-Upgrade-Banner)
   - [Hide History Suggestions](Hide-History-Suggestions)
+  - [Turn Off AI](Turn-Off-AI)
 - **New Tab Page**
   - [Hide New Tab Logo](Hide-New-Tab-Logo)
   - [Hide Skills Suggestions](Hide-Skills-Suggestions)
@@ -65,6 +68,8 @@
   - [Peek on Shift-Click](Peek-on-Shift-Click)
     - [Peek from Pinned Tabs](Peek-from-Pinned-Tabs)
     - [Drag Links to Peek](Drag-Links-to-Peek)
+  - [Little Dia](Little-Dia)
+    - [Close with Escape](Close-with-Escape)
   - [Hide Link Address](Hide-Link-Address)
 - **Making tweaks**
   - [Discoveries](Discoveries)
