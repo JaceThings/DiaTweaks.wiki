@@ -1,6 +1,8 @@
 
 Opens links from other apps, like Slack, Discord or Mail, in a small window instead of a new tab, like Little Arc. The window has close, back, forward, reload and an address you can edit, and **Open in Dia** keeps the page as a tab.
 
+![Little Dia](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-littleDia.webp)
+
 ## Why use it
 
 Most links you click in a chat or an email are a quick look. Without this, each one lands as a tab in your main window and brings Dia to the front. With it, the page opens over the app you clicked it in, and closing it takes you straight back there. Skip it if you'd rather every link end up as a tab.

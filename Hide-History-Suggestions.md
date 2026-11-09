@@ -1,6 +1,6 @@
 Leaves pages you've visited and searches you've made before out of the suggestions in the address field and the command bar. Searching, Chat, search suggestions and switching to open tabs still show.
 
-![Hide History Suggestions, off and on](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-hideHistorySuggestions.png)
+![Hide History Suggestions off, then on](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-hideHistorySuggestions.webp)
 
 ## Why use it
 

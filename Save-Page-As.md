@@ -1,6 +1,6 @@
 Adds **Save Page As…** to the File menu, above Print, with a shortcut. It saves the page you're on, as Chrome does, which Dia only offers in the page's right-click menu.
 
-![Save Page As, off and on](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-savePageAs.png)
+![Save Page As](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-savePageAs.webp)
 
 ## Why use it
 
