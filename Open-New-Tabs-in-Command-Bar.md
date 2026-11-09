@@ -43,6 +43,15 @@ On the same page, once it's on:
 - [Darken Page Behind](Darken-Page-Behind), on to begin with, like the blur.
 - **Darkness** sets how dark it gets.
 
+**Shadow**
+
+- **Shadow Behind Bar**, on to begin with, puts a soft shadow around the bar so it stands out on a page of the same colour, even with Blur and Darken off.
+- **Shadow Intensity** sets how dark the shadow is.
+
+**Interaction**
+
+- **Scroll Page Behind**, on to begin with, lets you scroll the page under the bar while it's open, like Arc. Pointing at the page doesn't highlight anything, and clicking it closes the bar and acts on the page.
+
 **Typing**
 
 - [Remember What You Typed](Remember-What-You-Typed), off to begin with, so the bar comes back with what you typed before Escape.
@@ -57,6 +66,7 @@ To go back to the defaults, set them to these:
 | Darkness | 24% |
 | Blur radius | 4 pt |
 | Blur the sidebar too | Off |
+| Shadow intensity | 30% |
 
 ## FAQ
 
