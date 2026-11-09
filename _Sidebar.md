@@ -66,6 +66,7 @@
   - [Drag Window from Page](Drag-Window-from-Page)
   - [Window Corners](Window-Corners)
   - [Hide Window Controls](Hide-Window-Controls)
+  - [App Icon](App-Icon)
 - **Passwords**
   - [Allow 1Password](Allow-1Password)
   - [Allow iCloud Passkeys](Allow-iCloud-Passkeys)

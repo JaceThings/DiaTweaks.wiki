@@ -105,6 +105,7 @@ Every tweak DiaTweaks adds to Dia. Turn them on and off in **Dia → Settings �
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/dragWindowFromPage.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Drag-Window-from-Page">Drag Window from Page</a></td><td>Moves the window when you drag an empty spot at the top of a page</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/windowCorners.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Window-Corners">Window Corners</a></td><td>Rounds windows like other apps on macOS 26, or to any radius down to square</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideTrafficLights.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Window-Controls">Hide Window Controls</a></td><td>Hides the close, minimize and zoom buttons</td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/appIcon.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="App-Icon">App Icon</a></td><td>Gives Dia a different icon, in any of macOS’s icon styles</td></tr>
 </table>
 
 ## Passwords
