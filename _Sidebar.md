@@ -28,6 +28,7 @@
   - [Collapse Pinned Tabs](Collapse-Pinned-Tabs)
   - [Hide Group Background](Hide-Group-Background)
   - [Hide Recent Tabs Button](Hide-Recent-Tabs-Button)
+  - [Show Repo on Pull Requests](Show-Repo-on-Pull-Requests)
 - **Tabs**
   - [Tidy Tabs](Tidy-Tabs)
   - [Unload Tabs](Unload-Tabs)
@@ -37,6 +38,7 @@
   - [Save Page As](Save-Page-As)
   - [Undo Closing a Tab](Undo-Closing-a-Tab)
   - [Pin Tab Shortcut](Pin-Tab-Shortcut)
+  - [Mouse Back and Forward Buttons](Mouse-Back-and-Forward-Buttons)
   - [Hide Sleeping Tabs](Hide-Sleeping-Tabs)
 - **Command Bar**
   - [Compact Command Bar](Compact-Command-Bar)

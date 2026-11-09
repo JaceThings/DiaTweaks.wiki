@@ -42,6 +42,7 @@ Every tweak DiaTweaks adds to Dia. Turn them on and off in **Dia → Settings �
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/collapsePinned.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Collapse-Pinned-Tabs">Collapse Pinned Tabs</a></td><td>Folds your pinned tabs away under a Pinned line, like Arc</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideTabGroupBackground.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Group-Background">Hide Group Background</a></td><td>Removes the grey behind open tab groups without a colour</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideRecentTabsButton.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Recent-Tabs-Button">Hide Recent Tabs Button</a></td><td>Hides the recent tabs button in the tab bar or sidebar</td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/pullRequestRepo.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Show-Repo-on-Pull-Requests">Show Repo on Pull Requests</a></td><td>Shows “repo #number” instead of the author on pull requests in GitHub live folders</td></tr>
 </table>
 
 ## Tabs
@@ -56,6 +57,7 @@ Every tweak DiaTweaks adds to Dia. Turn them on and off in **Dia → Settings �
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/savePageAs.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Save-Page-As">Save Page As</a></td><td>Adds Save Page As… to the File menu, with ⌥⌘S</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/undoCloseTab.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Undo-Closing-a-Tab">Undo Closing a Tab</a></td><td>Brings back a tab you just closed when you press ⌘Z</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/pinTabShortcut.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Pin-Tab-Shortcut">Pin Tab Shortcut</a></td><td>Pins the tab you’re on below your pinned tabs with ⌘D</td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/mouseBackForward.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Mouse-Back-and-Forward-Buttons">Mouse Back and Forward Buttons</a></td><td>Your mouse’s side buttons go back and forward, even when they send swipes</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideSleepingTabs.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Sleeping-Tabs">Hide Sleeping Tabs</a></td><td>Leaves closed pinned tabs out of the ⌃⇥ switcher</td></tr>
 </table>
 
