@@ -46,13 +46,6 @@ Not by much. Dia's AI code is still loaded; it just can't show anything or reach
 </details>
 
 <details>
-<summary><strong>Why is there a little extra space under the suggestions?</strong></summary>
-
-Dia sizes the suggestion list for every row, the hidden Chat row included, so its space stays at the bottom.
-
-</details>
-
-<details>
 <summary><strong>What about Hide Chat Button and the other Hide tweaks?</strong></summary>
 
 They're in the same **AI** section, and still work on their own. With this on, they're greyed out: what they hide stays hidden whether they're on or off.
