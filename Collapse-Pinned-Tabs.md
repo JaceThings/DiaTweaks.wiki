@@ -1,5 +1,5 @@
 
-Adds a **Pinned** line above your pinned tabs and folders in the sidebar. Click it to fold them away, like in Arc, and click again to bring them back.
+Adds a **Pinned** line above your pinned tabs and folders in the sidebar. Click it to fold them away, like in Arc, and click again to bring them back. For now it only works with tabs in the sidebar.
 
 ## Why use it
 
