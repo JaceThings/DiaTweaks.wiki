@@ -1,5 +1,7 @@
 Press a shortcut for a menu of your extensions at the top right of the page. Choosing one opens it as clicking its toolbar button would, pinned or not.
 
+![Extensions Shortcut](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-extensionsShortcut.webp)
+
 ## Why use it
 
 Dia only reaches an extension through its toolbar button, and unpinned ones are buried. This lists them all from one key.
