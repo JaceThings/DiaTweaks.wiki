@@ -31,6 +31,7 @@
   - [Hide Group Background](Hide-Group-Background)
   - [Hide Recent Tabs Button](Hide-Recent-Tabs-Button)
   - [Show Repo on Pull Requests](Show-Repo-on-Pull-Requests)
+  - [Keep Folders Open](Keep-Folders-Open)
 - **Tabs**
   - [Tidy Tabs](Tidy-Tabs)
   - [Unload Tabs](Unload-Tabs)
