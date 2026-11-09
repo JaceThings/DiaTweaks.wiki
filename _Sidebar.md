@@ -43,6 +43,8 @@
   - [Pin Tab Shortcut](Pin-Tab-Shortcut)
   - [Mouse Back and Forward Buttons](Mouse-Back-and-Forward-Buttons)
   - [Hide Sleeping Tabs](Hide-Sleeping-Tabs)
+  - [Close Button on Pinned Tabs](Close-Button-on-Pinned-Tabs)
+    - [Minus Button on Open Pinned Tabs](Minus-Button-on-Open-Pinned-Tabs)
 - **Command Bar**
   - [Compact Command Bar](Compact-Command-Bar)
     - [Compact with Chat Usage Too](Compact-with-Chat-Usage-Too)

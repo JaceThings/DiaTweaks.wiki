@@ -62,6 +62,8 @@ Every tweak DiaTweaks adds to Dia. Turn them on and off in **Dia → Settings �
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/pinTabShortcut.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Pin-Tab-Shortcut">Pin Tab Shortcut</a></td><td>Pins the tab you’re on below your pinned tabs with ⌘D</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/mouseBackForward.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Mouse-Back-and-Forward-Buttons">Mouse Back and Forward Buttons</a></td><td>Your mouse’s side buttons go back and forward, even when they send swipes</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideSleepingTabs.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Sleeping-Tabs">Hide Sleeping Tabs</a></td><td>Leaves closed pinned tabs out of the ⌃⇥ switcher</td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/pinnedTabCloseButton.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Close-Button-on-Pinned-Tabs">Close Button on Pinned Tabs</a></td><td>Shows the close button when you point at a pinned tab outside a folder</td></tr>
+<tr><td>&emsp;&emsp;<img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/pinnedTabMinusButton.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Minus-Button-on-Open-Pinned-Tabs">Minus Button on Open Pinned Tabs</a></td><td>Shows a – that closes the page and keeps the pinned tab</td></tr>
 </table>
 
 ## Command Bar
