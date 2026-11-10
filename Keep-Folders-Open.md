@@ -1,4 +1,4 @@
-Keeps a sidebar folder open when it empties by itself, so new items show up. A folder you fold away yourself stays folded.
+Keeps a folder open when it empties by itself, so new items show up. A folder you fold away yourself stays folded.
 
 ## Why use it
 
@@ -15,7 +15,7 @@ Open **Dia → Settings → Patches** and switch on **Keep Folders Open**. Or ru
 diatweaks enable keepFoldersOpen
 ```
 
-It only works with tabs in the sidebar.
+It works with tabs in the sidebar and at the top.
 
 ## FAQ
 
@@ -29,7 +29,7 @@ No. If you click a folder to fold it, it stays folded. Only folders that Dia fol
 <details>
 <summary><strong>Does it work with tabs at the top?</strong></summary>
 
-No. Folders at the top are a different view, and this does nothing there.
+Yes. A folder in the tab bar that Dia folds on its own is opened again, and one you fold yourself stays folded.
 
 </details>
 
