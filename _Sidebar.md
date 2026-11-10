@@ -32,6 +32,7 @@
   - [Hide Recent Tabs Button](Hide-Recent-Tabs-Button)
   - [Show Repo on Pull Requests](Show-Repo-on-Pull-Requests)
   - [Keep Folders Open](Keep-Folders-Open)
+  - [Open Sidebar Instantly](Open-Sidebar-Instantly)
 - **Tabs**
   - [Tidy Tabs](Tidy-Tabs)
   - [Unload Tabs](Unload-Tabs)
