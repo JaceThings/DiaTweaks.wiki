@@ -1,5 +1,5 @@
 
-Opens links from other apps, like Slack, Discord or Mail, in a small window instead of a new tab, like Little Arc. The window has close, back, forward, reload and an address you can edit, and **Open in Dia** keeps the page as a tab.
+Opens links from other apps, like Slack, Discord or Mail, in a small window instead of a new tab, like Little Arc. You can also right-click any link in a page and choose **Open Link in Little Dia**, or open a blank one from **File → New Little Dia Window**. The window has close, back, forward, reload and an address you can edit, and **Open in Dia** keeps the page as a tab.
 
 ![Little Dia](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-littleDia.webp)
 
@@ -17,7 +17,13 @@ diatweaks enable littleDia
 
 ## Use it
 
-Click a link in another app. In the small window:
+Click a link in another app, or right-click a link in a page in Dia and choose **Open Link in Little Dia**. It sits with the other Open Link items.
+
+![The Open Link in Little Dia item in a link's right-click menu](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/littleDia-link-menu.webp)
+
+To start from an empty window, choose **File → New Little Dia Window** or press **⌥⌘N**. It opens a blank page in your current profile with the address ready to type. Both show only while Little Dia is on.
+
+In the small window:
 
 - **✕**, **⌘W** or **Escape** closes it and goes back to the app you came from.
 - **Open in Dia** or **⌘O** moves the page to a tab in your main window.
@@ -53,7 +59,7 @@ Only Dia's browser engine can make the small window, so a small extension makes 
 <details>
 <summary><strong>Which links does it leave alone?</strong></summary>
 
-Links you click in Dia itself, links you Option-click, and anything that isn't a web address, like `mailto:` links.
+Links you click in Dia itself, links you Option-click, and anything that isn't a web address, like `mailto:` links. To send a link in Dia to the small window, right-click it and choose Open Link in Little Dia.
 
 </details>
 
