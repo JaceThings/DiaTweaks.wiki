@@ -51,6 +51,8 @@
   - [Open New Tabs in Command Bar](Open-New-Tabs-in-Command-Bar)
     - [Blur Page Behind](Blur-Page-Behind)
     - [Darken Page Behind](Darken-Page-Behind)
+    - [Shadow Behind Bar](Shadow-Behind-Bar)
+    - [Scroll Page Behind](Scroll-Page-Behind)
     - [Remember What You Typed](Remember-What-You-Typed)
   - [Hide History Suggestions](Hide-History-Suggestions)
 - **New Tab Page**
