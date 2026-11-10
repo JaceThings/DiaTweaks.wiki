@@ -45,7 +45,7 @@ Every tweak DiaTweaks adds to Dia. Turn them on and off in **Dia → Settings �
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideTabGroupBackground.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Group-Background">Hide Group Background</a></td><td>Removes the grey behind open tab groups without a colour</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideRecentTabsButton.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Recent-Tabs-Button">Hide Recent Tabs Button</a></td><td>Hides the recent tabs button in the tab bar or sidebar</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/pullRequestRepo.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Show-Repo-on-Pull-Requests">Show Repo on Pull Requests</a></td><td>Shows “repo #number” instead of the author on pull requests in GitHub live folders</td></tr>
-<tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/keepFoldersOpen.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Keep-Folders-Open">Keep Folders Open</a></td><td>Reopens a sidebar folder that empties by itself, so new items show up</td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/keepFoldersOpen.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Keep-Folders-Open">Keep Folders Open</a></td><td>Reopens a folder that empties by itself, so new items show up</td></tr>
 </table>
 
 ## Tabs
