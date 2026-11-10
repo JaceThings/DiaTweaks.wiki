@@ -42,6 +42,7 @@
   - [Save Page As](Save-Page-As)
   - [Undo Closing a Tab](Undo-Closing-a-Tab)
   - [Pin Tab Shortcut](Pin-Tab-Shortcut)
+  - [Open New Tabs Next to Current](Open-New-Tabs-Next-to-Current)
   - [Mouse Back and Forward Buttons](Mouse-Back-and-Forward-Buttons)
   - [Hide Sleeping Tabs](Hide-Sleeping-Tabs)
   - [Close Button on Pinned Tabs](Close-Button-on-Pinned-Tabs)
