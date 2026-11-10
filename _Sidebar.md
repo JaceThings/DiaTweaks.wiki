@@ -71,6 +71,7 @@
   - [Keep Windows Active](Keep-Windows-Active)
   - [Drag Window from Page](Drag-Window-from-Page)
   - [Window Corners](Window-Corners)
+  - [Dock Click Shows Existing Window](Dock-Click-Shows-Existing-Window)
   - [Hide Window Controls](Hide-Window-Controls)
   - [App Icon](App-Icon)
 - **Passwords**
