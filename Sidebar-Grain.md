@@ -24,11 +24,16 @@ diatweaks enable sidebarGrain
 The options sit under the switch in Settings, with a small preview.
 
 - **Texture:** Grain, Sand, Tweed, Denim, Matte or Fine. The default is Sand.
-- **Grain:** how strong the texture is, from 0% to 100%. The default is 100%.
+- **Grain:** how strong the texture is, from 0% to 100%. The default is 50%.
 - **Softness:** how much the texture is blurred, from 0% to 100%. The default is 0%.
-- **Reset** puts all three back to their defaults.
+- **Scale:** how large the texture is, from 50% to 300%. The default is 100%.
+- **Reset** puts grain, softness and scale back to their defaults.
 
 You can also change them without opening Settings: right-click an empty part of the sidebar and choose **Edit Sidebar Grain…**. With tabs at the top, right-click an empty part of the tab bar.
+
+### Each profile its own grain
+
+In **Edit Sidebar Grain…**, set **Apply to** to **This Profile** to give the profile you're in its own texture, grain, softness and scale, or untick **Show grain in this profile** to turn it off there. Anything you don't change follows the settings for all profiles. **Reset** clears that profile's own settings. Settings always edits the settings for all profiles.
 
 ## FAQ
 
@@ -36,6 +41,13 @@ You can also change them without opening Settings: right-click an empty part of 
 <summary><strong>Does it work with tabs at the top?</strong></summary>
 
 Yes. The texture goes behind the tab bar instead of the sidebar.
+
+</details>
+
+<details>
+<summary><strong>Can each profile have a different grain?</strong></summary>
+
+Yes. Right-click the sidebar, choose **Edit Sidebar Grain…** and set **Apply to** to **This Profile**. Each window shows the grain of the profile it's on, and switches with it.
 
 </details>
 
