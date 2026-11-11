@@ -25,6 +25,7 @@
   - [Translucent Sidebar](Translucent-Sidebar)
   - [Sidebar Grain](Sidebar-Grain)
   - [Compact Sidebar Header](Compact-Sidebar-Header)
+  - [Compact Tab Rows](Compact-Tab-Rows)
   - [Hide Pinned Tab Border](Hide-Pinned-Tab-Border)
   - [Hide Pinned Tab Card](Hide-Pinned-Tab-Card)
   - [Hide Vertical Tab Glow](Hide-Vertical-Tab-Glow)
