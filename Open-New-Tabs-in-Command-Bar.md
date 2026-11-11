@@ -50,7 +50,7 @@ On the same page, once it's on:
 
 **Interaction**
 
-- **Scroll Page Behind**, on to begin with, lets you scroll the page under the bar while it's open, like Arc. Pointing at the page doesn't highlight anything, and clicking it closes the bar and acts on the page.
+- **Scroll Page Behind**, on to begin with, lets you scroll the page under the bar while it's open, like Arc. Pointing at the page doesn't highlight anything, and clicking it only closes the bar.
 
 **Typing**
 

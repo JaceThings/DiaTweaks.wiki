@@ -1,4 +1,4 @@
-Adds **Unload Tab** to a tab's right-click menu. It frees the memory the page uses but keeps the tab where it is, dimmed, and the page loads again when you open it.
+Adds **Unload Tab** to a tab's right-click menu. It frees the memory the page uses but keeps the tab where it is, and the page loads again when you open it.
 
 ![Unload Tab in a tab's right-click menu](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-unloadTab.png)
 
@@ -9,7 +9,7 @@ Handy when your Mac is slow or low on memory and you have heavy pages, like web 
 
 ## Use it
 
-Right-click a tab you're not looking at and choose **Unload Tab**. The page reloads from scratch when you open the tab again, so anything you'd typed into it that the site didn't save is gone.
+Right-click a tab and choose **Unload Tab**. If it's the tab you're on, you go back to the tab you were on before, then it unloads. An open pinned tab goes back to its pinned page, like the minus button. The page reloads from scratch when you open the tab again, so anything you'd typed into it that the site didn't save is gone.
 
 ## Turn it on
 
@@ -24,7 +24,7 @@ diatweaks enable unloadTab
 <details>
 <summary><strong>Why is Unload Tab greyed out?</strong></summary>
 
-The tab is the one on screen. Switch to another tab first.
+The page is on screen somewhere Dia can't leave, such as another window, or it's the only tab in the window, so there's nowhere to go back to.
 
 </details>
 
@@ -36,8 +36,8 @@ It only shows for a tab whose page has loaded, isn't unloaded already, and isn't
 </details>
 
 <details>
-<summary><strong>Why didn't the tab dim?</strong></summary>
+<summary><strong>Why does an unloaded tab look the same?</strong></summary>
 
-Dia keeps some pages loaded, such as one playing audio. The tab only dims once the page has really gone.
+Dia doesn't mark the tabs it unloads itself, or hasn't loaded yet, so an unloaded tab looks like any other. Unload Tab leaves its menu until you open the tab again. Dia keeps some pages loaded, such as one playing audio.
 
 </details>
