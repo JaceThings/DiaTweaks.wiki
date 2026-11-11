@@ -18,6 +18,8 @@ Then add **iCloud Passwords** from the Chrome Web Store and click its icon. If i
 
 It works for [Better Passwords](https://betterpasswords.app) too, which talks to the same Apple helper. Set it up as its site says, then turn this on. While it's on, Better Passwords' own setup file for Chrome's folder is kept aside and put back when you turn it off.
 
+It works for [Open Passwords](https://github.com/araeyn/apple-passwords-bridge) too. Install its extension; you don't need its helper app, since DiaTweaks starts Apple's helper for it. If you have the helper app, its setup file is kept aside the same way while this is on.
+
 ## FAQ
 
 <details>
