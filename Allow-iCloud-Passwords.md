@@ -16,7 +16,16 @@ diatweaks enable icloudPasswords
 
 Then add **iCloud Passwords** from the Chrome Web Store and click its icon. If it asks for a code, type the 6-digit code macOS shows you.
 
+It works for [Better Passwords](https://betterpasswords.app) too, which talks to the same Apple helper. Set it up as its site says, then turn this on. While it's on, Better Passwords' own setup file for Chrome's folder is kept aside and put back when you turn it off.
+
 ## FAQ
+
+<details>
+<summary><strong>Why doesn't Better Passwords' setup reach Dia?</strong></summary>
+
+Dia reads these setup files only from Chrome's folder, `~/Library/Application Support/Google/Chrome/NativeMessagingHosts`, not from Dia's own. With this on, DiaTweaks writes the file Better Passwords needs there, whether or not Chrome is installed.
+
+</details>
 
 <details>
 <summary><strong>Why does a second Dia flash in the Dock?</strong></summary>
