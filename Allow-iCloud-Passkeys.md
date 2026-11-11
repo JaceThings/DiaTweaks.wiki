@@ -39,6 +39,19 @@ diatweaks enable passkeys
 ## FAQ
 
 <details>
+<summary><strong>It says "Couldn't write … NativeMessagingHosts: You don't have permission"</strong></summary>
+
+Dia only reads extension helpers from `~/Library/Application Support/Google/Chrome`, and on your Mac that folder isn't yours to write to, usually because an installer or a command run with `sudo` made it. Take it back by running this in Terminal and typing your Mac password when asked:
+
+```sh
+sudo chown -R "$(whoami)" "$HOME/Library/Application Support/Google/Chrome" && chmod -R u+w "$HOME/Library/Application Support/Google/Chrome"
+```
+
+Then turn the switch on again. Chrome keeps working as before, since the folder still belongs to you.
+
+</details>
+
+<details>
 <summary><strong>Is it safe?</strong></summary>
 
 Yes. Your passkeys never leave Apple Passwords, and each one still needs your Touch ID or password, the same as in Safari or Chrome. The original Dia is the one The Browser Company signed, untouched. It only opens the site that asked, and it quits as soon as you're done.

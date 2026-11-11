@@ -21,6 +21,19 @@ It works for [Better Passwords](https://betterpasswords.app) too, which talks to
 ## FAQ
 
 <details>
+<summary><strong>It says "Couldn't write … NativeMessagingHosts: You don't have permission"</strong></summary>
+
+Dia only reads extension helpers from `~/Library/Application Support/Google/Chrome`, and on your Mac that folder isn't yours to write to, usually because an installer or a command run with `sudo` made it. Take it back by running this in Terminal and typing your Mac password when asked:
+
+```sh
+sudo chown -R "$(whoami)" "$HOME/Library/Application Support/Google/Chrome" && chmod -R u+w "$HOME/Library/Application Support/Google/Chrome"
+```
+
+Then turn the switch on again. Chrome keeps working as before, since the folder still belongs to you.
+
+</details>
+
+<details>
 <summary><strong>Why doesn't Better Passwords' setup reach Dia?</strong></summary>
 
 Dia reads these setup files only from Chrome's folder, `~/Library/Application Support/Google/Chrome/NativeMessagingHosts`, not from Dia's own. With this on, DiaTweaks writes the file Better Passwords needs there, whether or not Chrome is installed.
