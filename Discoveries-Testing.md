@@ -45,7 +45,7 @@ Copy the dylib to a new file, then `mv` it over the installed one. Copying over 
 
 ### Crashes after launch and safe mode
 
-Safe mode turns tweaks off when Dia crashes soon after launch. Layout loop crashes came up to 100 seconds in, so it now counts a crash for 3 minutes after launch, not 15 seconds.
+Safe mode turns tweaks off when Dia crashes soon after launch. Layout loop crashes came up to 100 seconds in, so it now counts a crash for 3 minutes after launch, not 15 seconds. Four such crashes in a row turn DiaTweaks off completely. After one launch that stays open or quits normally, the next launch brings Settings back with tweaks paused; that happens once per build.
 
 ### Packaging on a Mac
 

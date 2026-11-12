@@ -30,3 +30,10 @@ Dia lets you set ⌘1 for a profile there, but a page takes ⌘ and a number bef
 It goes to your last profile, as ⌃9 went to the last sidebar item.
 
 </details>
+
+<details>
+<summary><strong>My keyboard needs Shift for numbers. Which keys do I press?</strong></summary>
+
+On AZERTY and other layouts where the number row types symbols, press ⌘⇧ and the number key. That is how macOS itself matches ⌘1 on those layouts.
+
+</details>
