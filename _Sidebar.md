@@ -10,8 +10,6 @@
     - [Show Toolbar with Sidebar](Show-Toolbar-with-Sidebar)
     - [Show Toolbar with Tabs at the Top](Show-Toolbar-with-Tabs-at-the-Top)
     - [Toggle toolbar visibility](Toggle-toolbar-visibility)
-    - [Show Toast When Copying URL](Show-Toast-When-Copying-URL)
-    - [Show Toolbar When Copying URL](Show-Toolbar-When-Copying-URL)
     - [Show Loading Progress](Show-Loading-Progress)
     - [Hide Site Color in Tab Bar](Hide-Site-Color-in-Tab-Bar)
   - [Always Show Address Field](Always-Show-Address-Field)

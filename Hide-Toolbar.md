@@ -30,11 +30,6 @@ On the same page, once it's on:
 - [Show Toolbar with Sidebar](Show-Toolbar-with-Sidebar) shows it while the sidebar is open.
 - [Toggle toolbar visibility](Toggle-toolbar-visibility) hides or shows it with a shortcut, ⌃D unless you set another.
 
-**Copying the URL**
-
-- [Show Toast When Copying URL](Show-Toast-When-Copying-URL) shows a small Copied message after ⇧⌘C.
-- [Show Toolbar When Copying URL](Show-Toolbar-When-Copying-URL) shows the toolbar for a moment after ⇧⌘C.
-
 **While It's Hidden**
 
 - [Show Loading Progress](Show-Loading-Progress) shows Dia's loading glow along the top of the page. It's on by default.
