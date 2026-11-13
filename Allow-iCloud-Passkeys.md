@@ -41,10 +41,10 @@ diatweaks enable passkeys
 <details>
 <summary><strong>It says "Couldn't write … NativeMessagingHosts: You don't have permission"</strong></summary>
 
-Dia only reads extension helpers from `~/Library/Application Support/Google/Chrome`, and on your Mac that folder isn't yours to write to, usually because an installer or a command run with `sudo` made it. Take it back by running this in Terminal and typing your Mac password when asked:
+Dia only reads extension helpers from `~/Library/Application Support/Google/Chrome`, and on your Mac that folder, or the Google folder it sits in, isn't yours to write to, usually because an installer or a command run with `sudo` made it. Take it back by running the command the alert shows in Terminal and typing your Mac password when asked. This one works whether or not Chrome is installed:
 
 ```sh
-sudo chown -R "$(whoami)" "$HOME/Library/Application Support/Google/Chrome" && chmod -R u+w "$HOME/Library/Application Support/Google/Chrome"
+sudo chown -R "$(whoami)" "$HOME/Library/Application Support/Google" && chmod -R u+rwX "$HOME/Library/Application Support/Google"
 ```
 
 Then turn the switch on again. Chrome keeps working as before, since the folder still belongs to you.
