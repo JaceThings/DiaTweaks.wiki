@@ -88,6 +88,8 @@
   - [Little Dia](Little-Dia)
     - [Close with Escape](Close-with-Escape)
   - [Hide Link Address](Hide-Link-Address)
+- **Network**
+  - [Split TLS ClientHello](Split-TLS-ClientHello)
 - **Making tweaks**
   - [Discoveries](Discoveries)
     - [Reading Dia's State](Discoveries-Reading-Dias-State)

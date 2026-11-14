@@ -139,6 +139,13 @@ Every tweak DiaTweaks adds to Dia. Turn them on and off in **Dia â†’ Settings â†
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideLinkAddress.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Link-Address">Hide Link Address</a></td><td>Hides the address that shows when you point at a link</td></tr>
 </table>
 
+## Network
+
+<table>
+<tr><th width="440" align="left">Tweak</th><th width="360" align="left">What it does</th></tr>
+<tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/splitClientHello.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Split-TLS-ClientHello">Split TLS ClientHello</a></td><td>Sends each secure connection's first message in two pieces, to try to get past networks that block sites by name</td></tr>
+</table>
+
 ## Adding a tweak
 
 Start a page titled as the tweak is in Settings, paste in [the page template](https://github.com/JaceThings/DiaTweaks/blob/main/docs/tweak-page.md), and link it from the sidebar and a row above. See [CONTRIBUTING.md](https://github.com/JaceThings/DiaTweaks/blob/main/CONTRIBUTING.md#documenting-a-patch).
