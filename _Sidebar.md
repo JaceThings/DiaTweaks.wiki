@@ -62,6 +62,7 @@
   - [Hide New Tab Logo](Hide-New-Tab-Logo)
 - **AI**
   - [Turn Off AI](Turn-Off-AI)
+  - [Morning Brief Language](Morning-Brief-Language)
   - [Hide Chat Button](Hide-Chat-Button)
   - [Hide Chats Button](Hide-Chats-Button)
   - [Hide Upgrade Banner](Hide-Upgrade-Banner)
