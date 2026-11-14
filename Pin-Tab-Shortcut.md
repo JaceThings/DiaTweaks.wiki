@@ -34,6 +34,13 @@ Where Dia puts new tabs, the same as choosing **Unpin** from its right-click men
 </details>
 
 <details>
+<summary><strong>Which page does a pinned tab go back to?</strong></summary>
+
+The page you were on when you pinned it. If a pinned tab had moved off its page when you unpinned it, Dia keeps remembering the old page, and pinning that tab again would send it back there. Pinning with the shortcut sets the page you're on instead. **Pin as Tab** in the right-click menu keeps Dia's own behavior.
+
+</details>
+
+<details>
 <summary><strong>I pinned a tab and it disappeared.</strong></summary>
 
 With [Collapse Pinned Tabs](Collapse-Pinned-Tabs) folded, a tab you pin joins the folded pinned tabs. Unfold them to see it.
