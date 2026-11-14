@@ -121,6 +121,7 @@ Every tweak DiaTweaks adds to Dia. Turn them on and off in **Dia â†’ Settings â†
 <table>
 <tr><th width="440" align="left">Tweak</th><th width="360" align="left">What it does</th></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/onePassword.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Allow-1Password">Allow 1Password</a></td><td>Lets the 1Password extension connect to the 1Password app</td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/bitwarden.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Allow-Bitwarden">Allow Bitwarden</a></td><td>Lets the Bitwarden extension connect to the Bitwarden app</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/passkeys.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Allow-iCloud-Passkeys">Allow iCloud Passkeys</a></td><td>Signs in with passkeys saved in Apple Passwords</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/icloudPasswords.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Allow-iCloud-Passwords">Allow iCloud Passwords</a></td><td>Lets the iCloud Passwords extension fill your Apple Passwords</td></tr>
 </table>

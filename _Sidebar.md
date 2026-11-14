@@ -77,6 +77,7 @@
   - [App Icon](App-Icon)
 - **Passwords**
   - [Allow 1Password](Allow-1Password)
+  - [Allow Bitwarden](Allow-Bitwarden)
   - [Allow iCloud Passkeys](Allow-iCloud-Passkeys)
   - [Allow iCloud Passwords](Allow-iCloud-Passwords)
 - **Links**
