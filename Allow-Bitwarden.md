@@ -27,7 +27,7 @@ If your Bitwarden app has an **Allow browser integration** switch under **Settin
 <details>
 <summary><strong>I press Continue and nothing happens</strong></summary>
 
-If Dia doesn't show the permission question, it may be because the extension is in its small window, which this tweak can't change. Try opening the extension in a normal tab instead: choose **Pop out** in the extension, copy the address of the window it opens, and open that address in a normal Dia tab. Press **Continue** there and press **Allow**. We haven't confirmed that this works.
+Dia doesn't show the permission question when the extension is in its small window, and this tweak can't change that. Open the extension in a normal tab instead: choose **Pop out** in the extension, copy the address of the window it opens, and open that address in a normal Dia tab. Press **Continue** there and press **Allow**.
 
 </details>
 
