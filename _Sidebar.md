@@ -76,6 +76,7 @@
   - [Dock Click Shows Existing Window](Dock-Click-Shows-Existing-Window)
   - [Hide Window Controls](Hide-Window-Controls)
   - [App Icon](App-Icon)
+  - [Skip Account](Skip-Account)
 - **Passwords**
   - [Allow 1Password](Allow-1Password)
   - [Allow Bitwarden](Allow-Bitwarden)

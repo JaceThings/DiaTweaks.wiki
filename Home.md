@@ -115,6 +115,7 @@ Every tweak DiaTweaks adds to Dia. Turn them on and off in **Dia → Settings �
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/dockClickWindow.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Dock-Click-Shows-Existing-Window">Dock Click Shows Existing Window</a></td><td>A Dock click goes to the window Dia already has on another Desktop</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideTrafficLights.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Window-Controls">Hide Window Controls</a></td><td>Hides the close, minimize and zoom buttons</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/appIcon.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="App-Icon">App Icon</a></td><td>Gives Dia a different icon, in any of macOS’s icon styles</td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/skipAccount.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Skip-Account">Skip Account</a></td><td>Opens Dia without signing in, as long as it has never signed in</td></tr>
 </table>
 
 ## Passwords
