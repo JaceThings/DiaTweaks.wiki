@@ -39,6 +39,15 @@ diatweaks enable passkeys
 ## FAQ
 
 <details>
+<summary><strong>My passkey prompt only offers "Use a phone or tablet" and a security key</strong></summary>
+
+That's what Dia shows when it can't reach the passkeys on your Mac, so it offers a QR code for your phone or a USB security key instead. To load tweaks, DiaTweaks has to sign Dia again, and macOS only lets an app use passkeys on the Mac itself (Touch ID, Apple Passwords) if the company that made it signed it. Turn this tweak on and relaunch Dia, and the Touch ID prompt comes back for passkeys saved in Apple Passwords.
+
+It's experimental and only works on websites. It can't help with a passkey a browser extension asks for itself, like a password manager unlocking itself. For those, use the extension's master password, or go back to the original Dia with `diatweaks restore`.
+
+</details>
+
+<details>
 <summary><strong>It says "Couldn't write … NativeMessagingHosts: You don't have permission"</strong></summary>
 
 Dia only reads extension helpers from `~/Library/Application Support/Google/Chrome`, and on your Mac that folder, or the Google folder it sits in, isn't yours to write to, usually because an installer or a command run with `sudo` made it. Take it back by running the command the alert shows in Terminal and typing your Mac password when asked. This one works whether or not Chrome is installed:
