@@ -38,7 +38,8 @@ A link on the page that would open a new tab opens in the small window instead, 
 ## Options
 
 - **[Close with Escape](Close-with-Escape)**: on by default.
-- **Window Width** and **Window Height**: the size it opens at, centred on the screen with the pointer. A size larger than the screen opens as large as fits.
+- **[Open Links from Tabs](Open-Links-from-Tabs)**: off by default. Opens a link you click in a pinned tab, or in any tab, over the page.
+- **Window Width** and **Window Height**: the size it opens at, centred on the screen with the pointer. A size larger than the screen opens as large as fits. Links from Open Links from Tabs use the page's size instead.
 
 ## FAQ
 
@@ -59,7 +60,7 @@ Only Dia's browser engine can make the small window, so a small extension makes 
 <details>
 <summary><strong>Which links does it leave alone?</strong></summary>
 
-Links you click in Dia itself, links you Option-click, and anything that isn't a web address, like `mailto:` links. To send a link in Dia to the small window, right-click it and choose Open Link in Little Dia.
+Links you click in Dia itself, unless Open Links from Tabs is on, links you Option-click, and anything that isn't a web address, like `mailto:` links. To send a link in Dia to the small window, right-click it and choose Open Link in Little Dia.
 
 </details>
 

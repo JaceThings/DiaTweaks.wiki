@@ -88,6 +88,7 @@
     - [Drag Links to Peek](Drag-Links-to-Peek)
   - [Little Dia](Little-Dia)
     - [Close with Escape](Close-with-Escape)
+    - [Open Links from Tabs](Open-Links-from-Tabs)
   - [Hide Link Address](Hide-Link-Address)
 - **Network**
   - [Split TLS ClientHello](Split-TLS-ClientHello)
