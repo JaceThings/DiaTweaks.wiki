@@ -55,3 +55,10 @@ Dia puts it right under the toolbar, so it hides too. With [Show Toolbar on Hove
 Yes. The hidden toolbar doesn't take clicks, so the top of the page works as usual.
 
 </details>
+
+<details>
+<summary><strong>What if a site asks for permission?</strong></summary>
+
+Dia anchors its Allow and Block prompt to the toolbar's site controls, so the toolbar opens while the prompt is up and hides again when you answer or dismiss it. The page moves down with it while it is open.
+
+</details>
