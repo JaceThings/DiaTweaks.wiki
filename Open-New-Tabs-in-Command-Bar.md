@@ -21,7 +21,7 @@ Press your New Tab shortcut or click **New Tab**, then type. Press **Return** or
 
 With [Hide Toolbar](Hide-Toolbar) on, **⌘L** opens the same bar in the same place, filled in with the page's address, and what you pick opens in the tab you're on instead of a new one. When the toolbar is showing, ⌘L opens Dia's own bar under the address field as usual.
 
-Close a window's last tab and the window goes blank, with no new tab page and no bar. Your New Tab shortcut or the **New Tab** button opens the bar over the blank window without making another tab, and what you pick opens right there. With no page behind it, the bar doesn't blur or darken anything.
+Close a window's last tab and the window goes blank, with no new tab page and no bar. Your New Tab shortcut or the **New Tab** button opens the bar over the blank window without making another tab, and what you pick opens right there. With no page behind it, the bar doesn't blur or darken anything. With [Hide New Tab Until Opened](Hide-New-Tab-Until-Opened) on and tabs in the sidebar, the sidebar leaves the blank tab out, and the toolbar and bookmarks bar are hidden too.
 
 ## Options
 
@@ -56,6 +56,10 @@ On the same page, once it's on:
 
 - [Remember What You Typed](Remember-What-You-Typed), off to begin with, so the bar comes back with what you typed before Escape.
 
+**Tabs**
+
+- [Hide New Tab Until Opened](Hide-New-Tab-Until-Opened), off to begin with and experimental, keeps the bar's new tab out of the sidebar and the tab bar until you choose a result.
+
 For the sliders, type a number into the box beside one, or press **↑** and **↓** to step it by 1, or by 10 with **Shift**.
 
 To go back to the defaults, set them to these:
@@ -73,7 +77,7 @@ To go back to the defaults, set them to these:
 <details>
 <summary><strong>Why does a New Tab show in the sidebar while the bar is open?</strong></summary>
 
-The bar opens a real tab and waits there, so whatever you pick loads in it. Going back closes it.
+The bar opens a real tab and waits there, so whatever you pick loads in it. Going back closes it. With [Hide New Tab Until Opened](Hide-New-Tab-Until-Opened) on, the tab stays out of the list until you pick something, and **New Tab** shows as selected instead.
 
 </details>
 
@@ -87,7 +91,7 @@ It opens with the bar over it, without blur or darkening. Going back closes the 
 <details>
 <summary><strong>Why does a blank window still show a New Tab in the sidebar?</strong></summary>
 
-Dia always keeps a tab in a window, so the blank window is that tab with its new tab page hidden. It closes as soon as you move to another tab.
+Dia always keeps a tab in a window, so the blank window is that tab with its new tab page hidden. It closes as soon as you move to another tab. With [Hide New Tab Until Opened](Hide-New-Tab-Until-Opened) on and tabs in the sidebar, the sidebar leaves it out, and the toolbar and bookmarks bar are hidden too.
 
 </details>
 

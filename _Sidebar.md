@@ -57,6 +57,7 @@
     - [Shadow Behind Bar](Shadow-Behind-Bar)
     - [Scroll Page Behind](Scroll-Page-Behind)
     - [Remember What You Typed](Remember-What-You-Typed)
+    - [Hide New Tab Until Opened](Hide-New-Tab-Until-Opened)
   - [Hide History Suggestions](Hide-History-Suggestions)
 - **New Tab Page**
   - [Hide New Tab Logo](Hide-New-Tab-Logo)
