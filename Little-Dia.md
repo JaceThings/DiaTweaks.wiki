@@ -38,6 +38,7 @@ A link on the page that would open a new tab opens in the small window instead, 
 ## Options
 
 - **[Close with Escape](Close-with-Escape)**: on by default.
+- **[Follow Link Rules](Follow-Link-Rules)**: off by default. Hands links from other apps to Dia, so its Link Rules choose the profile.
 - **[Open Links from Tabs](Open-Links-from-Tabs)**: off by default. Opens a link you click in a pinned tab, or in any tab, over the page.
 - **Window Width** and **Window Height**: the size it opens at, centred on the screen with the pointer. A size larger than the screen opens as large as fits. Links from Open Links from Tabs use the page's size instead.
 
@@ -60,14 +61,14 @@ Only Dia's browser engine can make the small window, so a small extension makes 
 <details>
 <summary><strong>Which links does it leave alone?</strong></summary>
 
-Links you click in Dia itself, unless Open Links from Tabs is on, links you Option-click, and anything that isn't a web address, like `mailto:` links. To send a link in Dia to the small window, right-click it and choose Open Link in Little Dia.
+Links you click in Dia itself, unless Open Links from Tabs is on, links you Option-click, every link from another app while Follow Link Rules is on, and anything that isn't a web address, like `mailto:` links. To send a link in Dia to the small window, right-click it and choose Open Link in Little Dia.
 
 </details>
 
 <details>
 <summary><strong>Does Open in Dia keep my place on the page?</strong></summary>
 
-It opens the same address in a new tab, so the page loads again. A form you were filling in won't carry over.
+Yes. It moves the page itself into a tab in your main window, so what you typed and where you'd scrolled stay. Picking a profile with **⌄** opens the address in that profile instead, so that page loads again.
 
 </details>
 
