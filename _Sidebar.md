@@ -76,6 +76,7 @@
   - [Window Corners](Window-Corners)
   - [Dock Click Shows Existing Window](Dock-Click-Shows-Existing-Window)
   - [Hide Window Controls](Hide-Window-Controls)
+  - [Private Window Theme](Private-Window-Theme)
   - [App Icon](App-Icon)
   - [Skip Account](Skip-Account)
 - **Passwords**
