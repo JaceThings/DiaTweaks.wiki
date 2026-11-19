@@ -14,6 +14,20 @@ To look on your Mac, run this right after a notification:
 log show --last 2m --info --debug --predicate 'process == "usernoted" AND eventMessage CONTAINS "company.thebrowser.dia"'
 ```
 
-### What DiaTweaks can't change
+### What macOS keeps for Dia
 
-The original Dia is signed with entitlements tied to The Browser Company's provisioning profile: its application and team identifiers, `aps-environment` for push, shared keychain groups and passkeys. macOS won't launch a re-signed Dia that claims them, so DiaTweaks keeps only the camera, microphone and location entitlements. We haven't found a way to get banners back on a patched Dia. `diatweaks restore` puts the original back, and with it the banners.
+macOS 27.0.1 keeps per-app notification settings in `~/Library/Group Containers/group.com.apple.usernoted/Library/Preferences/group.com.apple.usernoted.plist`, not in `com.apple.ncprefs.plist`, which is gone. Dia's entry reads Allow Notifications **on**, the same value as other apps that are allowed to notify on that Mac, so this isn't the switch being off. The entry holds one source for each copy of Dia that has talked to macOS, and each source carries a code requirement:
+
+- the original Dia: a requirement that names The Browser Company's team identifier,
+- a patched Dia: a requirement that names only the certificate it was signed with, or the copy's own hash,
+- the push source, with no requirement at all.
+
+Apps with several sources are normal, so this alone doesn't show that re-signing is the cause. The log doesn't show it either: macOS reports `Denied` for the push source too, which has no requirement, and all 237 notifications it logged for Dia over three days (236 pushes, one local) were treated that way.
+
+### What we don't know
+
+- Why macOS reports `Denied`. The one test we have is the report that banners come back after `diatweaks restore`. We haven't compared the same Mac before and after, and we couldn't find Apple documentation that says what happens to a notification permission when an app's signature changes.
+- Whether switching Dia's Allow Notifications off and on under **System Settings → Notifications** changes anything. We haven't tried it.
+- Whether DiaTweaks could do anything about it. It signs the main app with your certificate and keeps only the camera, microphone and location entitlements, because macOS won't launch a re-signed Dia that claims the rest (application and team identifiers, `aps-environment` for push, shared keychain groups, passkeys). Whether those matter for notifications is open.
+
+`diatweaks restore` puts the original Dia back, and banners come back with it.
