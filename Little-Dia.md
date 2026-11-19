@@ -40,7 +40,8 @@ A link on the page that would open a new tab opens in the small window instead, 
 - **[Close with Escape](Close-with-Escape)**: on by default.
 - **[Follow Link Rules](Follow-Link-Rules)**: off by default. Hands links from other apps to Dia, so its Link Rules choose the profile.
 - **[Open Links from Tabs](Open-Links-from-Tabs)**: off by default. Opens a link you click in a pinned tab, or in any tab, over the page.
-- **Window Width** and **Window Height**: the size it opens at, centred on the screen with the pointer. A size larger than the screen opens as large as fits. Links from Open Links from Tabs use the page's size instead.
+- **[Remember Size and Position](Remember-Size-and-Position)**: off by default. Opens it where and how big you last left it.
+- **Window Width** and **Window Height**: the size it opens at, centred on the screen with the pointer. A size larger than the screen opens as large as fits. Links from Open Links from Tabs use the page's size instead, and Remember Size and Position uses the last window's.
 
 ## FAQ
 

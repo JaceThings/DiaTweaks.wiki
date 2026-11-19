@@ -92,6 +92,7 @@
     - [Close with Escape](Close-with-Escape)
     - [Follow Link Rules](Follow-Link-Rules)
     - [Open Links from Tabs](Open-Links-from-Tabs)
+    - [Remember Size and Position](Remember-Size-and-Position)
   - [Hide Link Address](Hide-Link-Address)
 - **Network**
   - [Split TLS ClientHello](Split-TLS-ClientHello)
