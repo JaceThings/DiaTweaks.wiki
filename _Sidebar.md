@@ -102,6 +102,7 @@
     - [Sidebar](Discoveries-Sidebar)
     - [Tabs and Windows](Discoveries-Tabs-and-Windows)
     - [Password Managers](Discoveries-Password-Managers)
+    - [Notifications](Discoveries-Notifications)
     - [Settings](Discoveries-Settings)
     - [Apple Intelligence](Discoveries-Apple-Intelligence)
     - [Testing](Discoveries-Testing)
