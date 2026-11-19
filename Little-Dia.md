@@ -26,7 +26,7 @@ To start from an empty window, choose **File → New Little Dia Window** or pres
 In the small window:
 
 - **✕**, **⌘W** or **Escape** closes it and goes back to the app you came from.
-- **Open in Dia** or **⌘O** moves the page to a tab in your main window.
+- **Open in Dia** or **⌘O** moves the page to a tab in your main window. With more than one profile it reads **Open in** and the profile's name, so you can tell which profile the window is in.
 - **⌄**, next to Open in Dia, lists your profiles with their dots, as Dia's Move to Profile does. Pick one to move the page to a tab in that profile instead. It shows when you have more than one profile.
 - Click the address, or press **⌘L**, to type another address or search with your search engine.
 - **⌘R** reloads.
