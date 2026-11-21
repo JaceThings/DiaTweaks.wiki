@@ -25,7 +25,7 @@ It works for [Open Passwords](https://github.com/araeyn/apple-passwords-bridge) 
 <details>
 <summary><strong>It says "Couldn't write … NativeMessagingHosts: You don't have permission"</strong></summary>
 
-Dia only reads extension helpers from `~/Library/Application Support/Google/Chrome`, and on your Mac that folder, or the Google folder it sits in, isn't yours to write to, usually because an installer or a command run with `sudo` made it. Take it back by running the command the alert shows in Terminal and typing your Mac password when asked. This one works whether or not Chrome is installed:
+When `~/Library/Application Support/Google/Chrome/NativeMessagingHosts` already exists on your Mac, Dia reads extension helpers from there. If that folder, or the Google folder it sits in, isn't yours to write to (usually because an installer or a command run with `sudo` made it), take it back by running the command the alert shows in Terminal and typing your Mac password when asked:
 
 ```sh
 sudo chown -R "$(whoami)" "$HOME/Library/Application Support/Google" && chmod -R u+rwX "$HOME/Library/Application Support/Google"
@@ -33,12 +33,21 @@ sudo chown -R "$(whoami)" "$HOME/Library/Application Support/Google" && chmod -R
 
 Then turn the switch on again. Chrome keeps working as before, since the folder still belongs to you.
 
+On a Mac without Chrome where macOS blocks creating Chrome's folder, Dia and DiaTweaks automatically fall back to Dia's own `~/Library/Application Support/Dia/User Data/NativeMessagingHosts` folder instead, so no Terminal command is needed.
+
+</details>
+
+<details>
+<summary><strong>Does it work on a Mac without Chrome installed?</strong></summary>
+
+Yes. When `~/Library/Application Support/Google/Chrome` doesn't exist and macOS blocks creating it, Dia and DiaTweaks fall back to `~/Library/Application Support/Dia/User Data/NativeMessagingHosts`. If `/Library/Google/Chrome/NativeMessagingHosts/com.apple.passwordmanager.json` is also missing, DiaTweaks reads Apple's system copy under `/System/Library/Templates/Data/Library/Google/Chrome/NativeMessagingHosts/` (or `/System/Cryptexes/App/Library/Google/Chrome/NativeMessagingHosts/`) automatically.
+
 </details>
 
 <details>
 <summary><strong>Why doesn't Better Passwords' setup reach Dia?</strong></summary>
 
-Dia reads these setup files only from Chrome's folder, `~/Library/Application Support/Google/Chrome/NativeMessagingHosts`, not from Dia's own. With this on, DiaTweaks writes the file Better Passwords needs there, whether or not Chrome is installed.
+Dia normally reads these setup files from Chrome's folder (`~/Library/Application Support/Google/Chrome/NativeMessagingHosts`), or falls back to `~/Library/Application Support/Dia/User Data/NativeMessagingHosts` on Macs where Chrome's folder can't be created. With this on, DiaTweaks writes the file Better Passwords needs in whichever folder Dia uses, whether or not Chrome is installed.
 
 </details>
 

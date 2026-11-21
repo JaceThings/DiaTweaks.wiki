@@ -34,7 +34,7 @@ Dia doesn't show the permission question when the extension is in its small wind
 <details>
 <summary><strong>What does it change?</strong></summary>
 
-It writes one file, `~/Library/Application Support/Google/Chrome/NativeMessagingHosts/com.8bit.bitwarden.json`, which points at the helper inside the installed Bitwarden app. It creates the folders on the way if they aren't there.
+It writes one file, `com.8bit.bitwarden.json`, inside `~/Library/Application Support/Google/Chrome/NativeMessagingHosts` — or `~/Library/Application Support/Dia/User Data/NativeMessagingHosts` on Macs where Chrome's folder doesn't exist and macOS blocks creating it — pointing at the helper inside the installed Bitwarden app. It creates the folders on the way if they aren't there.
 
 It only writes the file when it's missing. If Bitwarden already wrote that file, it leaves it alone and never changes it.
 
@@ -57,13 +57,15 @@ It deletes only the file it wrote. A file written by Bitwarden stays, and so do 
 <details>
 <summary><strong>It says "Couldn't write … NativeMessagingHosts: You don't have permission"</strong></summary>
 
-Dia only reads extension helpers from `~/Library/Application Support/Google/Chrome`, and on your Mac that folder, or the Google folder it sits in, isn't yours to write to, usually because an installer or a command run with `sudo` made it. Take it back by running the command the alert shows in Terminal and typing your Mac password when asked. This one works whether or not Chrome is installed:
+When `~/Library/Application Support/Google/Chrome/NativeMessagingHosts` already exists on your Mac, Dia reads extension helpers from there. If that folder, or the Google folder it sits in, isn't yours to write to (usually because an installer or a command run with `sudo` made it), take it back by running the command the alert shows in Terminal and typing your Mac password when asked:
 
 ```sh
 sudo chown -R "$(whoami)" "$HOME/Library/Application Support/Google" && chmod -R u+rwX "$HOME/Library/Application Support/Google"
 ```
 
 Then turn the switch on again. Chrome keeps working as before, since the folder still belongs to you.
+
+On a Mac without Chrome where macOS blocks creating Chrome's folder, Dia and DiaTweaks automatically fall back to Dia's own `~/Library/Application Support/Dia/User Data/NativeMessagingHosts` folder instead, so no Terminal command is needed.
 
 </details>
 
