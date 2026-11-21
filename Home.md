@@ -1,6 +1,8 @@
 
 Every tweak DiaTweaks adds to Dia. Turn them on and off in **Dia → Settings → Patches**, or with the [`diatweaks` command](https://github.com/JaceThings/DiaTweaks/blob/main/README.md#the-diatweaks-command).
 
+Something wrong? [Pause every tweak at once](Troubleshooting) to see whether it's Dia or DiaTweaks.
+
 ## Page
 
 <table>
@@ -67,6 +69,7 @@ Every tweak DiaTweaks adds to Dia. Turn them on and off in **Dia → Settings �
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideSleepingTabs.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Sleeping-Tabs">Hide Sleeping Tabs</a></td><td>Leaves closed pinned tabs out of the ⌃⇥ switcher</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/pinnedTabCloseButton.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Close-Button-on-Pinned-Tabs">Close Button on Pinned Tabs</a></td><td>Shows the close button when you point at a pinned tab outside a folder</td></tr>
 <tr><td>&emsp;&emsp;<img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/pinnedTabMinusButton.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Minus-Button-on-Open-Pinned-Tabs">Minus Button on Open Pinned Tabs</a></td><td>Shows a – that closes the page and keeps the pinned tab</td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/tabTitles.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Clean-Tab-Titles">Clean Tab Titles</a></td><td>Shows a tab's own title when invisible leading characters make Dia show the domain instead</td></tr>
 </table>
 
 ## Command Bar
@@ -82,6 +85,7 @@ Every tweak DiaTweaks adds to Dia. Turn them on and off in **Dia → Settings �
 <tr><td>&emsp;&emsp;<img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/commandBarInteractive.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Scroll-Page-Behind">Scroll Page Behind</a></td><td>Scrolls the page behind the open command bar, like Arc</td></tr>
 <tr><td>&emsp;&emsp;<img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/commandBarKeepText.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Remember-What-You-Typed">Remember What You Typed</a></td><td>Brings back what you typed when you open the command bar again</td></tr>
 <tr><td>&emsp;&emsp;<img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/commandBarHideTab.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-New-Tab-Until-Opened">Hide New Tab Until Opened</a></td><td>Keeps the command bar's new tab out of the sidebar and the tab bar until you choose a result</td></tr>
+<tr><td>&emsp;&emsp;<img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/commandBarSpare.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Open-the-Bar-Instantly">Open the Bar Instantly</a></td><td>Keeps one hidden new tab ready so the command bar opens at once</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideHistorySuggestions.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-History-Suggestions">Hide History Suggestions</a></td><td>Leaves visited pages out of address and command bar suggestions</td></tr>
 </table>
 

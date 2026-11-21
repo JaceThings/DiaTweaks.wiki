@@ -48,6 +48,7 @@
   - [Hide Sleeping Tabs](Hide-Sleeping-Tabs)
   - [Close Button on Pinned Tabs](Close-Button-on-Pinned-Tabs)
     - [Minus Button on Open Pinned Tabs](Minus-Button-on-Open-Pinned-Tabs)
+  - [Clean Tab Titles](Clean-Tab-Titles)
 - **Command Bar**
   - [Compact Command Bar](Compact-Command-Bar)
     - [Compact with Chat Usage Too](Compact-with-Chat-Usage-Too)
@@ -58,6 +59,7 @@
     - [Scroll Page Behind](Scroll-Page-Behind)
     - [Remember What You Typed](Remember-What-You-Typed)
     - [Hide New Tab Until Opened](Hide-New-Tab-Until-Opened)
+    - [Open the Bar Instantly](Open-the-Bar-Instantly)
   - [Hide History Suggestions](Hide-History-Suggestions)
 - **New Tab Page**
   - [Hide New Tab Logo](Hide-New-Tab-Logo)
@@ -96,6 +98,8 @@
   - [Hide Link Address](Hide-Link-Address)
 - **Network**
   - [Split TLS ClientHello](Split-TLS-ClientHello)
+- **Help**
+  - [Troubleshooting](Troubleshooting)
 - **Making tweaks**
   - [Discoveries](Discoveries)
     - [Reading Dia's State](Discoveries-Reading-Dias-State)

@@ -59,6 +59,7 @@ On the same page, once it's on:
 **Tabs**
 
 - [Hide New Tab Until Opened](Hide-New-Tab-Until-Opened), off to begin with and experimental, keeps the bar's new tab out of the sidebar and the tab bar until you choose a result.
+- [Open the Bar Instantly](Open-the-Bar-Instantly), off to begin with and experimental, keeps one hidden new tab ready so the bar opens at once.
 
 For the sliders, type a number into the box beside one, or press **↑** and **↓** to step it by 1, or by 10 with **Shift**.
 
