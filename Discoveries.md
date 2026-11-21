@@ -8,7 +8,7 @@ What we've learned about how Dia is built while making tweaks, and what worked w
 | [Sidebar](Discoveries-Sidebar) | The floating sidebar, the header, profile dots and views Dia hides itself |
 | [Tabs and Windows](Discoveries-Tabs-and-Windows) | Listing, moving, unloading and closing tabs and pages, menu icons, the tab switcher, downloads and helpers |
 | [Password Managers](Discoveries-Password-Managers) | Why helpers refuse a patched Dia, and how the original gets past them |
-| [Notifications](Discoveries-Notifications) | Why a patched Dia's website notifications show no banner |
+| [Notifications](Discoveries-Notifications) | How Dia posts website notifications, what `usernoted` checks, and what remains open |
 | [Settings](Discoveries-Settings) | SF Symbols across macOS versions, glass hints, the window's green button, rows that appear, recording shortcuts and how options are grouped |
 | [Apple Intelligence](Discoveries-Apple-Intelligence) | Why it says it isn't ready, and how to find the setting that's blocking it |
 | [Testing](Discoveries-Testing) | Dev notifications, switching tab layout, driving Dia from scripts, crashes that need an extension, putting settings back, catching glitches, safe mode and packaging |

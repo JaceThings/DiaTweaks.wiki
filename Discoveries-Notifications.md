@@ -2,32 +2,37 @@ Part of [Discoveries](Discoveries).
 
 ### Dia shows website notifications itself
 
-Dia posts notifications through macOS's UserNotifications from the main app: `ADKApplication` is the notification center its browser engine calls to display or close one, and a `UserNotificationsClient` adds, removes and handles replies to them. Dia logs `[company.thebrowser.dia] Creating a user notification center` when it starts. The two alert helper apps in Dia's frameworks (`Browser Helper (Alerts)` and `Browser Helper (Aperitif Alerts)`) keep The Browser Company's signature, because DiaTweaks only signs the main app.
+Dia posts website notifications from the main app through `UNUserNotificationCenter`, not through its alert helper apps. At startup, the browser engine's notification bridge is pointed at `ADKApplication` (`-display:` / `-close:`), which hands requests to `NotificationsController` and `UserNotificationsClient` under bundle identifier `company.thebrowser.dia`. The two alert helper apps inside Dia's frameworks (`Browser Helper (Alerts)` and `Browser Helper (Aperitif Alerts)`) keep The Browser Company's signature, and macOS never registers them in the notification store for Dia.
 
-### macOS takes the notification and shows nothing
+### What `usernoted` actually checks on macOS 27.0.1
 
-Seen on macOS 27.0.1 with Dia 1.58.0. macOS accepts a notification from a patched Dia: `usernotificationsd` only checks that the bundle identifier matches (`Entitlement check success: matching bundle identifiers`), and `usernoted` logs `Delivering … to [ .alert .lockScreen .notificationCenter ]`. Notification Center then adds it to storage and logs `Ignoring … not visible`, with `canDisplayWhileCenterIsClosed: false` and `visibility: []`. The settings it holds for Dia read `authorizationStatus: Denied`, while Alert, Banner, Sound and Badge read Enabled, and pushes sent to Dia are delivered `without presenting`. On the page, the notification fails with an error event and no banner shows.
+On macOS 27.0.1, `UserNotifications` talks to `usernotificationsd`, which checks that the caller's bundle identifier matches (`Entitlement check success: matching bundle identifiers`) and forwards the audit token to `usernoted`.
 
-To look on your Mac, run this right after a notification:
+When a client connects, `usernoted` validates it with `SecCodeCheckValidity(code, kSecCSDefaultFlags, NULL)`. Any failure other than `errSecCSUnsigned` (`-67062`) logs `Failed to validate application at <path> <status>` and adds the bundle identifier to an in-memory failed-validation set; every `UNUserNotificationCenter` call then fails with `UNErrorCodeNotificationsNotAllowed` before any authorization check or delivery log runs. If validation passes, `usernoted` matches or appends a per-signature source entry (multiple signing identities under one bundle identifier are supported) and checks no entitlements for local notifications (`aps-environment` is checked only on the separate remote push service).
+
+Both an untrusted self-signed certificate like `DiaPatches Local Signing` and an ad-hoc signature pass `SecCodeCheckValidity(code, 0, NULL)` on macOS 27.0.1, even with `Contents/Resources/Assets.car` symlinked outside the bundle.
+
+### Reading `group.com.apple.usernoted.plist`
+
+macOS 27 keeps per-app notification settings in `~/Library/Group Containers/group.com.apple.usernoted/Library/Preferences/group.com.apple.usernoted.plist` (not `com.apple.ncprefs.plist`).
+
+- `auth` is only the bitmask of requested `UNAuthorizationOptions` (`7` = badge | sound | alert). It does **not** mean Allow Notifications is on.
+- The Allow Notifications switch is bit 25 (`0x02000000`) of `flags`; bit 23 (`0x00800000`) records that permission was asked. When bit 25 is `0` and bit 23 is `1`, `usernoted` reports `authorizationStatus: Denied` (both for local requests and remote pushes) even while `auth` is `7` and banner/sound/badge bits stay enabled.
+- Nothing in `usernoted` clears bit 25 for a changed code signature; it is only cleared when the user declines the prompt or turns Allow Notifications off in System Settings.
+
+An earlier version of this page misread `auth = 7` with `flags = 0x1080200e` (bit 25 off) on macOS 27.0.1 as macOS denying an allowed patched Dia.
+
+### What remains open on macOS 27.2.1
+
+Website notification banners have been reported broken after patching on macOS 27.2.1 (with Allow Notifications on, the page firing `onerror`, and `diatweaks restore` restoring banners). Two differences between the original Dia and a patched Dia could fail if macOS 27.2.1 tightened `usernoted`'s validation flags:
+
+- `DPPrepareIcons` replaces `Contents/Resources/Assets.car` with a symlink pointing outside the bundle, so `codesign --verify --deep --strict` (`kSecCSRestrictSymlinks`) fails with `invalid destination for symbolic link in bundle` (and `file modified` after an icon switch).
+- `DiaPatches Local Signing` is imported into the login keychain without trust settings (`CSSMERR_TP_NOT_TRUSTED`), so it fails `kSecCSCheckTrustedAnchors`.
+
+Separately, in Dia 1.58's web engine, a `Notification` object only dispatches `onerror` when the page isn't a secure context or its site permission isn't granted; a failure inside `UNUserNotificationCenter` only logs `Unable to present notification` and does not fire `onerror` on the page.
+
+To capture what `usernoted` and `usernotificationsd` log right after a failed test notification:
 
 ```sh
-log show --last 2m --info --debug --predicate 'process == "usernoted" AND eventMessage CONTAINS "company.thebrowser.dia"'
+log show --last 5m --info --debug --predicate '(process == "usernoted" OR process == "usernotificationsd") AND (eventMessage CONTAINS[c] "dia" OR eventMessage CONTAINS "Failed to validate")'
 ```
-
-### What macOS keeps for Dia
-
-macOS 27.0.1 keeps per-app notification settings in `~/Library/Group Containers/group.com.apple.usernoted/Library/Preferences/group.com.apple.usernoted.plist`, not in `com.apple.ncprefs.plist`, which is gone. Dia's entry reads Allow Notifications **on**, the same value as other apps that are allowed to notify on that Mac, so this isn't the switch being off. The entry holds one source for each copy of Dia that has talked to macOS, and each source carries a code requirement:
-
-- the original Dia: a requirement that names The Browser Company's team identifier,
-- a patched Dia: a requirement that names only the certificate it was signed with, or the copy's own hash,
-- the push source, with no requirement at all.
-
-Apps with several sources are normal, so this alone doesn't show that re-signing is the cause. The log doesn't show it either: macOS reports `Denied` for the push source too, which has no requirement, and all 237 notifications it logged for Dia over three days (236 pushes, one local) were treated that way.
-
-### What we don't know
-
-- Why macOS reports `Denied`. The one test we have is the report that banners come back after `diatweaks restore`. We haven't compared the same Mac before and after, and we couldn't find Apple documentation that says what happens to a notification permission when an app's signature changes.
-- Whether switching Dia's Allow Notifications off and on under **System Settings → Notifications** changes anything. We haven't tried it.
-- Whether DiaTweaks could do anything about it. It signs the main app with your certificate and keeps only the camera, microphone and location entitlements, because macOS won't launch a re-signed Dia that claims the rest (application and team identifiers, `aps-environment` for push, shared keychain groups, passkeys). Whether those matter for notifications is open.
-
-`diatweaks restore` puts the original Dia back, and banners come back with it.
