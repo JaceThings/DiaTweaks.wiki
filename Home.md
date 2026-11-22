@@ -35,6 +35,7 @@ Something wrong? [Pause every tweak at once](Troubleshooting) to see whether it'
 <table>
 <tr><th width="440" align="left">Tweak</th><th width="360" align="left">What it does</th></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/profileEmoji.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Profile-Emoji">Profile Emoji</a></td><td>Shows an emoji in place of each profile's dot</td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/profileColorPicker.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Profile-Color-Picker">Profile Color Picker</a></td><td>Pick any custom tint color or hex code in Profile Settings</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/profileShortcuts.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Switch-Profiles-with-⌘1–9">Switch Profiles with ⌘1–9</a></td><td>⌘ and a number switches profile; the sidebar items move to ⌃</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/translucentSidebar.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Translucent-Sidebar">Translucent Sidebar</a></td><td>Lets the page show through the sidebar when it floats over it</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/sidebarGrain.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Sidebar-Grain">Sidebar Grain</a></td><td>Adds a fine texture behind the sidebar or the tab bar</td></tr>
@@ -57,7 +58,7 @@ Something wrong? [Pause every tweak at once](Troubleshooting) to see whether it'
 <table>
 <tr><th width="440" align="left">Tweak</th><th width="360" align="left">What it does</th></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/tidyTabs.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Tidy-Tabs">Tidy Tabs</a></td><td>Groups your tabs by what they're for, with Apple Intelligence</td></tr>
-<tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/unloadTab.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Unload-Tabs">Unload Tabs</a></td><td>Unload a tab from its right-click menu, keeping it in the sidebar</td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/unloadTab.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Unload-Tabs">Unload Tabs</a></td><td>Unload a tab or pinned tab from its right-click menu, keeping it in place</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/groupTabsByDomain.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Group-Tabs-by-Domain">Group Tabs by Domain</a></td><td>Groups a window's tabs by site, with commands to fold and ungroup them</td></tr>
 <tr><td>&emsp;&emsp;<img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/groupTabsMergeSubdomains.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Merge-Subdomains">Merge Subdomains</a></td><td>Puts a site's subdomains in one group</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/closeFromTabSwitcher.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Close-Tabs-from-Tab-Switcher">Close Tabs from Tab Switcher</a></td><td>W or ⌘W in the tab switcher closes the highlighted tab</td></tr>
@@ -107,6 +108,7 @@ Something wrong? [Pause every tweak at once](Troubleshooting) to see whether it'
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideUpgradeBanner.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Upgrade-Banner">Hide Upgrade Banner</a></td><td>Hides the chat upgrade banner under the command bar</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hidePersonalizeButton.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Personalize-Button">Hide Personalize Button</a></td><td>Hides the Personalization button on new tab pages</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideSkillsSuggestions.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Skills-Suggestions">Hide Skills Suggestions</a></td><td>Hides the Skills buttons under the search field</td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideConnectAppPrompts.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Connect-App-Prompt">Hide Connect App Prompt</a></td><td>Stops the “Connect to Dia?” and “Reconnect to Dia?” app prompts</td></tr>
 </table>
 
 ## Window
@@ -122,6 +124,7 @@ Something wrong? [Pause every tweak at once](Troubleshooting) to see whether it'
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/privateWindowTheme.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Private-Window-Theme">Private Window Theme</a></td><td>Gives private windows the theme of your other windows instead of Dia’s blue</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/appIcon.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="App-Icon">App Icon</a></td><td>Gives Dia a different icon, in any of macOS’s icon styles</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/skipAccount.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Skip-Account">Skip Account</a></td><td>Opens Dia without signing in, as long as it has never signed in</td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/launchFlags.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Launch-Flags">Launch Flags</a></td><td>Passes extra Chromium startup flags whenever Dia opens</td></tr>
 </table>
 
 ## Passwords
@@ -130,6 +133,7 @@ Something wrong? [Pause every tweak at once](Troubleshooting) to see whether it'
 <tr><th width="440" align="left">Tweak</th><th width="360" align="left">What it does</th></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/onePassword.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Allow-1Password">Allow 1Password</a></td><td>Lets the 1Password extension connect to the 1Password app</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/bitwarden.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Allow-Bitwarden">Allow Bitwarden</a></td><td>Lets the Bitwarden extension connect to the Bitwarden app</td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/protonPass.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Allow-Proton-Pass">Allow Proton Pass</a></td><td>Lets the Proton Pass extension connect to the Proton Pass app</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/passkeys.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Allow-iCloud-Passkeys">Allow iCloud Passkeys</a></td><td>Signs in with passkeys saved in Apple Passwords</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/icloudPasswords.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Allow-iCloud-Passwords">Allow iCloud Passwords</a></td><td>Lets the iCloud Passwords extension fill your Apple Passwords</td></tr>
 </table>

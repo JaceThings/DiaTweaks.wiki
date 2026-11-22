@@ -1,4 +1,4 @@
-Shift-click a link to preview it in a card over the page, like Arc. The card grows out of the link you clicked, and shrinks back into it when you close it.
+Shift-click a link to preview it in a card over the page. The card grows out of the link you clicked, and shrinks back into it when you close it.
 
 ![Shift-clicking links on an X profile to peek at them](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-peek.webp)
 
@@ -9,8 +9,11 @@ Hold **Shift** and click a link. Holding Shift over a link starts loading it, so
 - **Close it:** click outside the card, press **Escape** or **⌘W**, or click **×** beside it. It shrinks back into the link.
 - **Open it as a tab:** press **⌘O** or click the expand button. The card grows to fill the window and becomes a tab.
 - **Open it beside the page:** click the split button to put it in a split view.
+- **Chat with the Peek page:** press **⌘E** or click the **Chat** button in the toolbar to open AI Side Chat beside the card without closing it. Chat reads the Peek page while it's open, and returns to the page behind when you hide or close Peek.
 
-The tab you peeked from shows a small badge while the card is open.
+Each Peek stays pinned to the tab you opened it from. Switching to another tab hides the card while keeping its page open, and switching back restores it where you left off. Closing or unloading that tab closes its Peek automatically.
+
+The tab you peeked from shows a small badge while its card is open.
 
 ## Why use it
 
@@ -32,9 +35,10 @@ On the same page, under **Options**:
 
 | Option | What it does | To begin with |
 |---|---|---|
+| **Show Address Toolbar** | Show back, forward, reload and the address across the top of the card | On |
+| **Genie effect** | The card bends as it travels, like a window going into the Dock. Switch it off for a plain zoom | On |
 | **Darken the page behind** | How dark the page behind the card gets | 45% |
 | **Speed** | How fast the card opens and closes, from 25% to 300% | 90% |
-| **Genie effect** | The card bends as it travels, like a window going into the Dock. Switch it off for a plain zoom | On |
 
 Also under **Options**:
 
@@ -53,6 +57,13 @@ Peek starts once you open or switch to a tab. Do that once and it works from the
 <details>
 <summary><strong>Can I have more than one card open?</strong></summary>
 
-No, one per window. Close the card or open it as a tab before you peek at another link.
+Yes, one per tab. Switching to another tab hides the current card without closing it so you can open a separate Peek on the new tab and return to the first one later.
+
+</details>
+
+<details>
+<summary><strong>Can I use AI Side Chat on a Peek page?</strong></summary>
+
+Yes. Press **⌘E** or click the **Chat** button in the toolbar to open AI Side Chat alongside the Peek card; the card resizes cleanly in the left pane and Chat reads the Peek page (including selected text) until you switch away or close Peek.
 
 </details>

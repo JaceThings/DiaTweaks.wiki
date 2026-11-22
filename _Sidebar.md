@@ -19,6 +19,7 @@
   - [Extensions Shortcut](Extensions-Shortcut)
 - **Sidebar & Tab Bar**
   - [Profile Emoji](Profile-Emoji)
+  - [Profile Color Picker](Profile-Color-Picker)
   - [Switch Profiles with ⌘1–9](Switch-Profiles-with-⌘1–9)
   - [Translucent Sidebar](Translucent-Sidebar)
   - [Sidebar Grain](Sidebar-Grain)
@@ -71,6 +72,7 @@
   - [Hide Upgrade Banner](Hide-Upgrade-Banner)
   - [Hide Personalize Button](Hide-Personalize-Button)
   - [Hide Skills Suggestions](Hide-Skills-Suggestions)
+  - [Hide Connect App Prompt](Hide-Connect-App-Prompt)
 - **Window**
   - [Window Material](Window-Material)
   - [Keep Windows Active](Keep-Windows-Active)
@@ -81,9 +83,11 @@
   - [Private Window Theme](Private-Window-Theme)
   - [App Icon](App-Icon)
   - [Skip Account](Skip-Account)
+  - [Launch Flags](Launch-Flags)
 - **Passwords**
   - [Allow 1Password](Allow-1Password)
   - [Allow Bitwarden](Allow-Bitwarden)
+  - [Allow Proton Pass](Allow-Proton-Pass)
   - [Allow iCloud Passkeys](Allow-iCloud-Passkeys)
   - [Allow iCloud Passwords](Allow-iCloud-Passwords)
 - **Links**

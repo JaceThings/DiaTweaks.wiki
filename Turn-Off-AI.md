@@ -26,6 +26,7 @@ To send questions you type to your search engine as well, open **Dia → Setting
 - **File → Chat…**, **New Chat**, **Focus Chat**, **Send Chat Prompt Now**, **Open Daily Brief** and **Dia → Personalize Dia**, with their shortcuts, including ones you set in Dia's Shortcuts settings.
 - **Chat With This Tab**, when you right-click a tab and on the card when you point at one.
 - **Ask Dia about…** when you right-click selected text.
+- “Connect to Dia?” and “Reconnect to Dia?” app prompts.
 - In Settings: the **Apps** and **Skills** panes, **Morning Brief**, the **Chat events** and **Daily report** sounds, and the chat shortcuts.
 
 Chat beside the page closes if it's open, and closes again if anything opens it.
