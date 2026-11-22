@@ -7,7 +7,7 @@ Shift-click a link to preview it in a card over the page. The card grows out of 
 Hold **Shift** and click a link. Holding Shift over a link starts loading it, so the page is usually ready by the time you click.
 
 - **Close it:** click outside the card, press **Escape** or **⌘W**, or click **×** beside it. It shrinks back into the link.
-- **Open it as a tab:** press **⌘O** or click the expand button. The card grows to fill the window and becomes a tab.
+- **Open it as a tab:** press **⌘O** or click the expand button. The card grows straight into the tab without flashing the page behind, and works while the preview is still loading.
 - **Open it beside the page:** click the split button to put it in a split view.
 - **Chat with the Peek page:** press **⌘E** or click the **Chat** button in the toolbar to open AI Side Chat beside the card without closing it. Chat reads the Peek page while it's open, and returns to the page behind when you hide or close Peek.
 

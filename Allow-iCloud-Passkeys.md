@@ -79,7 +79,7 @@ The original Dia has to start up, which takes a few seconds. After that the prom
 <details>
 <summary><strong>Why doesn't a site suggest my passkey in its sign-in field?</strong></summary>
 
-Some sites offer your passkey as soon as you click their sign-in field. That's off here, or the original Dia would open every time you visited one of those pages. Use the site's "Sign in with a passkey" button instead.
+Some sites offer your passkey as soon as you click their sign-in field. That's off here, or the original Dia would open every time you visited one of those pages. Use the site's "Sign in with a passkey" button instead. A password manager extension that handles passkeys itself keeps its own suggestions.
 
 </details>
 
@@ -98,9 +98,9 @@ That's how the patched Dia hands passkey requests to the original one. It's ther
 </details>
 
 <details>
-<summary><strong>Do passkeys from 1Password or Bitwarden work?</strong></summary>
+<summary><strong>Do passkeys from 1Password, Proton Pass or Bitwarden work?</strong></summary>
 
-They come from their own browser extensions, not Apple Passwords, so this tweak doesn't change how they work.
+Yes. Those come from their own browser extensions, not Apple Passwords. When one of them is already handling passkeys on a page, this tweak leaves the page alone, so the manager's own prompt shows instead of Touch ID. If the manager loads after this tweak, it wraps it and hands Apple Passwords only what it doesn't take.
 
 </details>
 

@@ -2,6 +2,7 @@
 
 - **Page**
   - [Edge-to-Edge Web Pages](Edge-to-Edge-Web-Pages)
+    - [Only in Full Screen](Only-in-Full-Screen)
     - [Square Corners Next to Sidebar](Square-Corners-Next-to-Sidebar)
 - **Toolbar**
   - [Hide Toolbar](Hide-Toolbar)
@@ -38,6 +39,7 @@
 - **Tabs**
   - [Tidy Tabs](Tidy-Tabs)
   - [Unload Tabs](Unload-Tabs)
+  - [Unload Pinned Splits](Unload-Pinned-Splits)
   - [Group Tabs by Domain](Group-Tabs-by-Domain)
     - [Merge Subdomains](Merge-Subdomains)
   - [Close Tabs from Tab Switcher](Close-Tabs-from-Tab-Switcher)
@@ -65,8 +67,11 @@
 - **New Tab Page**
   - [Hide New Tab Logo](Hide-New-Tab-Logo)
 - **AI**
+  - [Chat Model](Chat-Model)
+    - [Fall Back to Dia Default](Fall-Back-to-Dia-Default)
   - [Turn Off AI](Turn-Off-AI)
   - [Morning Brief Language](Morning-Brief-Language)
+  - [Exclude Sites from AI History Search](Exclude-Sites-from-AI-History-Search)
   - [Hide Chat Button](Hide-Chat-Button)
   - [Hide Chats Button](Hide-Chats-Button)
   - [Hide Upgrade Banner](Hide-Upgrade-Banner)
@@ -77,6 +82,7 @@
   - [Window Material](Window-Material)
   - [Keep Windows Active](Keep-Windows-Active)
   - [Drag Window from Page](Drag-Window-from-Page)
+  - [Zoom on Double-Click](Zoom-on-Double-Click)
   - [Window Corners](Window-Corners)
   - [Dock Click Shows Existing Window](Dock-Click-Shows-Existing-Window)
   - [Hide Window Controls](Hide-Window-Controls)

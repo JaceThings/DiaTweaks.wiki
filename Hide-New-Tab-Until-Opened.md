@@ -22,9 +22,11 @@ diatweaks enable commandBarHideTab
 - The sidebar and the tab bar stay in use. Click another tab to close the bar and switch to it. Click the tab you were on to keep the bar open, and double-click it to close the bar.
 - Double-click the sidebar's empty space to open the bar, the same as **New Tab**.
 - Close a window's last tab and, with tabs in the sidebar, the window looks empty: no tab in the list, and no toolbar or bookmarks bar. Press the New Tab shortcut or start typing to open the bar over it.
+- Typing into another field first, such as a tab group's name, Find, Side Chat or a Peek page, goes to that field. It doesn't open the bar over the empty window.
 - Switching between tabs in the sidebar and tabs at the top while the bar is open closes the bar.
+- Switching to another space closes the bar, and the bar's unused new tab with it, so it isn't left behind in the space you left. A tab a result is already opening in stays, and so does a space's only tab.
 
-Only the tab the bar makes is ever left out, and only in the window you opened the bar in. Every other tab, in any window, shows as usual. Turn the switch off, or switch off Open New Tabs in Command Bar, and a tab that was left out shows at once.
+Only the tab the bar makes is ever left out, and only in the window you opened the bar in. Every other tab, in any window, shows as usual. Turn the switch off, or switch off Open New Tabs in Command Bar, and a tab that was left out shows at once. With more than one space, only the sidebar of the space the bar is open in shows **New Tab** as selected; the next space's sidebar keeps its own look while you swipe to it.
 
 ## What the selected New Tab looks like
 

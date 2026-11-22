@@ -24,6 +24,7 @@ diatweaks enable edgeToEdge
 
 On the same page, once it's on:
 
+- [Only in Full Screen](Only-in-Full-Screen) keeps Dia's padding in a normal window and goes edge-to-edge only in full screen. It's off by default.
 - [Square Corners Next to Sidebar](Square-Corners-Next-to-Sidebar) gives the page straight edges where it meets the sidebar. It's on by default.
 
 ## FAQ
@@ -38,6 +39,6 @@ With Chat open, Dia shows the page as a card next to it. Edge-to-edge steps asid
 <details>
 <summary><strong>What happens in full screen?</strong></summary>
 
-The page reaches the edges of the screen, and its corners there are square.
+The page reaches the edges of the screen, and its corners there are square. With [Only in Full Screen](Only-in-Full-Screen) on, the page only reaches the edges while the window is in full screen.
 
 </details>
