@@ -10,7 +10,7 @@ A shortcut is the quickest way to flip between a clean page and the full toolbar
 
 ## Turn it on
 
-Open **Dia → Settings → Patches → Hide Toolbar** and, under **Showing the Toolbar**, switch on **Toggle toolbar visibility**. Or run:
+Open **Dia → Settings → Patches → Hide Toolbar** and, under **Showing the Toolbar**, switch on **Toggle Toolbar Visibility**. Or run:
 
 ```sh
 diatweaks enable toggleToolbarVisibility

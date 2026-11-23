@@ -7,7 +7,7 @@ Leave it off if you use tabs at the top, use [Open New Tabs Next to Current](Ope
 
 ## Turn it on
 
-It's off by default. Open **Dia → Settings → Patches → Open New Tabs in Command Bar** and, under **Tabs**, switch on **Open the Bar Instantly**. Or run:
+It's off by default. Open **Dia → Settings → Patches → Open New Tabs in Command Bar** and, under **Behavior**, switch on **Open the Bar Instantly**. Or run:
 
 ```sh
 diatweaks enable commandBarSpare

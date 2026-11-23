@@ -7,7 +7,7 @@ Turn it off if you want a flat bar.
 
 ## Turn it off
 
-It's on by default. Open **Dia → Settings → Patches → Open New Tabs in Command Bar** and, under **Shadow**, switch off **Shadow Behind Bar**. Or run:
+It's on by default. Open **Dia → Settings → Patches → Open New Tabs in Command Bar** and, under **Appearance**, switch off **Shadow Behind Bar**. Or run:
 
 ```sh
 diatweaks disable commandBarShadow

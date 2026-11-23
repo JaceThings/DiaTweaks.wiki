@@ -28,7 +28,8 @@ On the same page, once it's on:
 - [Show Toolbar on Hover](Show-Toolbar-on-Hover) shows the toolbar while the pointer is at the top of the page.
 - [Show Toolbar on New Tabs](Show-Toolbar-on-New-Tabs) keeps it on new tab pages.
 - [Show Toolbar with Sidebar](Show-Toolbar-with-Sidebar) shows it while the sidebar is open.
-- [Toggle toolbar visibility](Toggle-toolbar-visibility) hides or shows it with a shortcut, ⌃D unless you set another.
+- [Keep Bookmarks Bar](Keep-Bookmarks-Bar) keeps Dia's bookmarks bar showing at the top of the page.
+- [Toggle Toolbar Visibility](Toggle-Toolbar-Visibility) hides or shows it with a shortcut, ⌃D unless you set another.
 
 **While It's Hidden**
 
@@ -45,7 +46,7 @@ On the same page, once it's on:
 <details>
 <summary><strong>Where did the bookmarks bar go?</strong></summary>
 
-Dia puts it right under the toolbar, so it hides too. With [Show Toolbar on Hover](Show-Toolbar-on-Hover), it comes back with the toolbar.
+Dia puts it right under the toolbar, so it hides too. With [Show Toolbar on Hover](Show-Toolbar-on-Hover), it comes back with the toolbar. Switch on [Keep Bookmarks Bar](Keep-Bookmarks-Bar) to keep it showing.
 
 </details>
 

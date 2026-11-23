@@ -19,7 +19,7 @@ To send questions you type to your search engine as well, open **Dia → Setting
 
 ## What it hides
 
-- The **Chat** button in the toolbar, and **Personalize**.
+- The **Chat** button in the toolbar, **Personalize** and the **Better Days Trial** button.
 - The **Chats** button in the sidebar or tab bar.
 - **Skills** under the search field on new tab pages.
 - In the command bar: the **Chat** suggestion, **⌃⌘↩**, **Add tabs or files**, and the "Looking for chat?" banner. "Ask anything…" becomes "Search or enter address".

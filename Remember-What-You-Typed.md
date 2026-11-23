@@ -11,7 +11,7 @@ Handy for long searches and questions. Leave it off if you'd rather start with a
 
 ## Turn it on
 
-It's off by default. Open **Dia → Settings → Patches → Open New Tabs in Command Bar** and, under **Typing**, switch on **Remember What You Typed**. Or run:
+It's off by default. Open **Dia → Settings → Patches → Open New Tabs in Command Bar** and, under **Behavior**, switch on **Remember What You Typed**. Or run:
 
 ```sh
 diatweaks enable commandBarKeepText

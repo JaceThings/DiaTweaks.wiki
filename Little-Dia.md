@@ -21,7 +21,7 @@ Click a link in another app, or right-click a link in a page in Dia and choose *
 
 ![The Open Link in Little Dia item in a link's right-click menu](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/littleDia-link-menu.webp)
 
-To start from an empty window, choose **File → New Little Dia Window** or press **⌥⌘N**. It opens a blank page in your current profile with the address ready to type. Both show only while Little Dia is on.
+To start from nothing, choose **File → New Little Dia Window** or press **⌥⌘N**. A small address bar shows in the corner: type an address or a search and press **Return**, and the page opens in the small window. With [Ask Where to Go First](Ask-Where-to-Go-First) off, it opens a blank page in your current profile with the address ready to type instead. Both show only while Little Dia is on.
 
 In the small window:
 
@@ -40,6 +40,7 @@ A link on the page that would open a new tab opens in the small window instead, 
 - **[Close with Escape](Close-with-Escape)**: on by default.
 - **[Follow Link Rules](Follow-Link-Rules)**: off by default. Hands links from other apps to Dia, so its Link Rules choose the profile.
 - **[Open Links from Tabs](Open-Links-from-Tabs)**: off by default. Opens a link you click in a pinned tab, or in any tab, over the page.
+- **[Ask Where to Go First](Ask-Where-to-Go-First)**: on by default. Shows a small address bar in the corner for ⌥⌘N before it opens a window.
 - **[Remember Size and Position](Remember-Size-and-Position)**: off by default. Opens it where and how big you last left it.
 - **Window Width** and **Window Height**: the size it opens at, centred on the screen with the pointer. A size larger than the screen opens as large as fits. Links from Open Links from Tabs use the page's size instead, and Remember Size and Position uses the last window's.
 

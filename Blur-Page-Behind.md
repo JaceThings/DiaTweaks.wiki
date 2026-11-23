@@ -9,7 +9,7 @@ Turn it off if you want to read the page while you type, or if you find the blur
 
 ## Turn it off
 
-It's on by default. Open **Dia → Settings → Patches → Open New Tabs in Command Bar** and, under **Blur**, switch off **Blur Page Behind**. Or run:
+It's on by default. Open **Dia → Settings → Patches → Open New Tabs in Command Bar** and, under **Appearance**, switch off **Blur Page Behind**. Or run:
 
 ```sh
 diatweaks disable commandBarBlur

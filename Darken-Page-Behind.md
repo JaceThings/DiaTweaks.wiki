@@ -9,7 +9,7 @@ Turn it off if you want the page to keep its colors, or set **Darkness** low for
 
 ## Turn it off
 
-It's on by default. Open **Dia → Settings → Patches → Open New Tabs in Command Bar** and, under **Darken**, switch off **Darken Page Behind**. Or run:
+It's on by default. Open **Dia → Settings → Patches → Open New Tabs in Command Bar** and, under **Appearance**, switch off **Darken Page Behind**. Or run:
 
 ```sh
 diatweaks disable commandBarDarken
