@@ -1,4 +1,4 @@
-The Bitwarden extension can reach the Bitwarden app in Dia, so you can unlock it with Touch ID. Without it, a Mac that has never had Chrome can get "Browser integration is not set up". It's experimental and hasn't been confirmed against every Bitwarden version, so if the extension doesn't connect, please say so on the [issue tracker](https://github.com/JaceThings/DiaTweaks/issues).
+The Bitwarden extension can reach the Bitwarden app in Dia, so you can unlock it with Touch ID. Without it, a Mac that has never had Chrome can get "Browser integration is not set up". It hasn't been confirmed against every Bitwarden version, so if the extension doesn't connect, please say so on the [issue tracker](https://github.com/JaceThings/DiaTweaks/issues).
 
 ## Why use it
 

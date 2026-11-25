@@ -1,4 +1,4 @@
-The Proton Pass extension can reach the Proton Pass app in Dia, so you can unlock it with Touch ID. Without it, the extension can't connect to the desktop app and asks for your password or PIN instead. It's experimental and hasn't been confirmed against every Proton Pass version, so if the extension doesn't connect, please say so on the [issue tracker](https://github.com/JaceThings/DiaTweaks/issues).
+The Proton Pass extension can reach the Proton Pass app in Dia, so you can unlock it with Touch ID. Without it, the extension can't connect to the desktop app and asks for your password or PIN instead. It hasn't been confirmed against every Proton Pass version, so if the extension doesn't connect, please say so on the [issue tracker](https://github.com/JaceThings/DiaTweaks/issues).
 
 ## Why use it
 

@@ -1,5 +1,5 @@
 
-Lets sites sign you in with passkeys saved in Apple Passwords (iCloud Keychain). It's experimental, and off by default since it opens the original Dia for a moment each time.
+Lets sites sign you in with passkeys saved in Apple Passwords (iCloud Keychain). It's off by default since it opens the original Dia for a moment each time.
 
 ![The Touch ID prompt for a passkey, over the small window the original Dia opens](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/images/allow-icloud-passkeys.png)
 
@@ -7,7 +7,7 @@ Lets sites sign you in with passkeys saved in Apple Passwords (iCloud Keychain).
 
 If your passkeys are in Apple Passwords, a patched Dia can't offer them, so sites that need a passkey leave you stuck.
 
-Turn it on if you sign in to sites with iCloud passkeys. The tradeoff is a brief second Dia window behind the Touch ID prompt each time, and it is experimental.
+Turn it on if you sign in to sites with iCloud passkeys. The tradeoff is a brief second Dia window behind the Touch ID prompt each time.
 
 ## Why this is needed
 
@@ -43,7 +43,7 @@ diatweaks enable passkeys
 
 That's what Dia shows when it can't reach the passkeys on your Mac, so it offers a QR code for your phone or a USB security key instead. To load tweaks, DiaTweaks has to sign Dia again, and macOS only lets an app use passkeys on the Mac itself (Touch ID, Apple Passwords) if the company that made it signed it. Turn this tweak on and relaunch Dia, and the Touch ID prompt comes back for passkeys saved in Apple Passwords.
 
-It's experimental and only works on websites. It can't help with a passkey a browser extension asks for itself, like a password manager unlocking itself. For those, use the extension's master password, or go back to the original Dia with `diatweaks restore`.
+It only works on websites. It can't help with a passkey a browser extension asks for itself, like a password manager unlocking itself. For those, use the extension's master password, or go back to the original Dia with `diatweaks restore`.
 
 </details>
 
