@@ -46,6 +46,7 @@
     - [Hide Pinned Tab Border](Hide-Pinned-Tab-Border)
 - **Profiles**
   - [Profile Emoji](Profile-Emoji)
+    - [Only on Current Profile](Only-on-Current-Profile)
   - [Profile Color Picker](Profile-Color-Picker)
   - [Switch Profiles with ⌘1–9](Switch-Profiles-with-⌘1–9)
   - [Delete Profile from Sidebar](Delete-Profile-from-Sidebar)

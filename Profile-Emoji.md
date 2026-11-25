@@ -21,6 +21,12 @@ diatweaks enable profileEmoji
 
 Then open **Dia → Settings → Profiles**, choose a profile, and click the **Emoji** field under Theme Color to pick one. Clear the field to get the dot back.
 
+## Options
+
+Under **Dia → Settings → Patches → Profile Emoji**, once it's on:
+
+- [Only on Current Profile](Only-on-Current-Profile) shows the emoji only on the profile you're in and keeps the others as dots.
+
 ## FAQ
 
 <details>
