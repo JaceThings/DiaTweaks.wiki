@@ -48,6 +48,7 @@
   - [Profile Emoji](Profile-Emoji)
   - [Profile Color Picker](Profile-Color-Picker)
   - [Switch Profiles with ⌘1–9](Switch-Profiles-with-⌘1–9)
+  - [Delete Profile from Sidebar](Delete-Profile-from-Sidebar)
   - [Private Window Theme](Private-Window-Theme)
 - **Tabs**
   - [Tidy Tabs](Tidy-Tabs)

@@ -68,6 +68,7 @@ Something wrong? [Pause every tweak at once](Troubleshooting) to see whether it'
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/profileEmoji.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Profile-Emoji">Profile Emoji</a></td><td>Shows an emoji in place of each profile's dot</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/profileColorPicker.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Profile-Color-Picker">Profile Color Picker</a></td><td>Pick any custom tint color or hex code in Profile Settings</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/profileShortcuts.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Switch-Profiles-with-⌘1–9">Switch Profiles with ⌘1–9</a></td><td>⌘ and a number switches profile; the sidebar items move to ⌃</td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/deleteProfileMenu.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Delete-Profile-from-Sidebar">Delete Profile from Sidebar</a></td><td>Deletes a profile from the sidebar's right-click menu</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/privateWindowTheme.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Private-Window-Theme">Private Window Theme</a></td><td>Gives private windows the theme of your other windows instead of Dia’s blue</td></tr>
 </table>
 
@@ -167,7 +168,7 @@ Something wrong? [Pause every tweak at once](Troubleshooting) to see whether it'
 
 <table>
 <tr><th width="440" align="left">Tweak</th><th width="360" align="left">What it does</th></tr>
-<tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/peek.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Peek-on-Shift-Click">Peek on Shift-Click</a></td><td>Shift-click a link to preview it in a card over the page, like Arc</td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/peek.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Peek-on-Shift-Click">Peek on Shift-Click</a></td><td>Deprecated: Dia now includes its own Peek. Install from Local Tweaks to preview links in DiaTweaks’ card</td></tr>
 <tr><td>&emsp;&emsp;<img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/peekPinnedLinks.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Peek-from-Pinned-Tabs">Peek from Pinned Tabs</a></td><td>Opens links that leave a pinned tab's site in Peek</td></tr>
 <tr><td>&emsp;&emsp;<img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/peekDragLinks.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Drag-Links-to-Peek">Drag Links to Peek</a></td><td>Drop a dragged link on the card above it to open it in Peek</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/littleDia.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Little-Dia">Little Dia</a></td><td>Opens links from other apps, or any link you right-click, in a small window, like Little Arc</td></tr>

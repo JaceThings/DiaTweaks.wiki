@@ -1,4 +1,4 @@
-Runs tweaks you keep in a folder of your own, next to the ones DiaTweaks ships. Drop in a `.m` file, a folder of sources, a GitHub pull request `.patch`, a `.zip` or a prebuilt `.dylib`, and it gets a switch in Settings like any other tweak.
+Runs tweaks you keep in a folder of your own, next to the ones DiaTweaks ships. Drop in a `.m` file, a folder of sources, a GitHub pull request `.patch` or link, a `.zip` or a prebuilt `.dylib`, and it gets a switch in Settings like any other tweak. Optional tweaks that DiaTweaks keeps outside the built-in set, like Peek, install in one click.
 
 ## Why use it
 
@@ -41,11 +41,23 @@ You can also click **Add Tweak…** on the Local Tweaks page, or run:
 diatweaks local add ~/Downloads/MyTweak.m
 ```
 
+`diatweaks local add` also takes a GitHub pull request address, such as `https://github.com/JaceThings/DiaTweaks/pull/557`, and downloads and builds it.
+
 New code only runs after Dia reopens. Relaunch Dia and the tweak's switch appears in a **Local** section of Settings, unless the file names a section of its own.
+
+## Optional tweaks
+
+Some tweaks aren't built in but are kept for anyone who wants them, like [Peek on Shift-Click](Peek-on-Shift-Click), which Dia 1.59's own Peek replaced. They're listed under **Available** on the Local Tweaks page. Click **Install** to download and build one, then relaunch Dia. Or run:
+
+```sh
+diatweaks local install Peek
+```
+
+Anyone who had a tweak on before it moved sees it first in **Available**, marked **Previously on**.
 
 ## In Settings
 
-The Local Tweaks page lists every file in the folder with its kind and whether it loaded, then these buttons:
+The Local Tweaks page lists every file in the folder with its kind and whether it loaded, then the **Available** optional tweaks, then these buttons:
 
 - **Add Tweak…** copies files or folders in, builds them and offers to relaunch Dia.
 - **New Starter Tweak…** writes a working example into the folder and shows it in Finder.
@@ -59,7 +71,8 @@ The Local Tweaks page lists every file in the folder with its kind and whether i
 | Command | What it does |
 |---|---|
 | `diatweaks local` or `diatweaks local list` | Lists the local tweaks and whether each built. |
-| `diatweaks local add <path>` | Copies a `.m`, folder, `.patch`, `.zip` or `.dylib` into the folder and builds it. |
+| `diatweaks local add <path>` | Copies a `.m`, folder, `.patch`, `.zip` or `.dylib`, or downloads a GitHub pull request address, into the folder and builds it. |
+| `diatweaks local install <name…>` | Downloads an optional tweak from **Available**, such as `Peek`, and builds it. |
 | `diatweaks local build [name…]` | Compiles the local tweaks now. |
 | `diatweaks local remove <name>` | Moves a local tweak to the Trash. |
 | `diatweaks local open` | Shows the folder in Finder. |
