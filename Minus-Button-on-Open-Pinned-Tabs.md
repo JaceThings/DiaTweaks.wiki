@@ -9,7 +9,7 @@ The ✕ on a pinned tab removes it. Often you only want to close the page and ke
 
 ## Turn it on
 
-Open **Dia → Settings → Patches → Close Button on Pinned Tabs** and switch on **Minus Button on Open Pinned Tabs**. Or run:
+Open **Dia → Settings → Patches → Pinned Tabs → Close Button on Pinned Tabs** and, under **Options**, switch on **Minus Button on Open Pinned Tabs**. Or run:
 
 ```sh
 diatweaks enable pinnedTabMinusButton

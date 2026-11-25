@@ -8,7 +8,7 @@ Turn it on if you want to read your brief in another language. Skip it if Englis
 
 ## Turn it on
 
-It's off by default. Open **Dia → Settings → Patches**, switch on **Morning Brief Language**, and pick a language from the menu under the switch. Or run:
+It's off by default and experimental, so Settings hides it until you switch on **Show Experimental Tweaks** in **Dia → Settings → Home**, or click **Show** at the bottom of **Patches**. Then open **Dia → Settings → Patches**, switch on **Morning Brief Language**, and pick a language from the menu under the switch. Or run:
 
 ```sh
 diatweaks enable briefLanguage

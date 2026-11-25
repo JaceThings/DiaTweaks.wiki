@@ -9,7 +9,7 @@ Dia hides the close button on pinned tabs that aren't in a folder. This shows it
 
 ## Turn it on
 
-Open **Dia → Settings → Patches** and switch on **Close Button on Pinned Tabs**. Or run:
+Open **Dia → Settings → Patches → Pinned Tabs** and switch on **Close Button on Pinned Tabs**. Or run:
 
 ```sh
 diatweaks enable pinnedTabCloseButton

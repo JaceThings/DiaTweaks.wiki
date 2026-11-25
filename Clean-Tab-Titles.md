@@ -6,7 +6,7 @@ Some sites, such as Feishu and Lark documents, start their page title with invis
 
 ## Turn it on
 
-It's off by default. Open **Dia → Settings → Patches** and switch on **Clean Tab Titles**. Or run:
+It's off by default and experimental, so Settings hides it until you switch on **Show Experimental Tweaks** in **Dia → Settings → Home**, or click **Show** at the bottom of **Patches**. Then open **Dia → Settings → Patches** and switch on **Clean Tab Titles**. Or run:
 
 ```sh
 diatweaks enable tabTitles

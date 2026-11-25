@@ -9,7 +9,7 @@ With a lot of pinned tabs and folders, the tabs you have open today end up far d
 
 ## Turn it on
 
-Open **Dia → Settings → Patches** and switch on **Collapse Pinned Tabs**. Or run:
+Open **Dia → Settings → Patches → Pinned Tabs** and switch on **Collapse Pinned Tabs**. Or run:
 
 ```sh
 diatweaks enable collapsePinned

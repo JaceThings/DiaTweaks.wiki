@@ -8,7 +8,7 @@ Turn it on if Bitwarden is your password manager and you want to unlock it with 
 
 ## Turn it on
 
-It's off by default. Open **Dia → Settings → Patches** and switch on **Allow Bitwarden**. Or run:
+It's off by default. Open **Dia → Settings → Patches → Password Managers** and switch on **Allow Bitwarden**. Or run:
 
 ```sh
 diatweaks enable bitwarden

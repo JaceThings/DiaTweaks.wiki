@@ -18,7 +18,7 @@ It only applies while the tweak is on. Turn it off and relaunch Dia, and the hel
 
 ## Turn it on
 
-Open **Dia → Settings → Patches** and switch on **Split TLS ClientHello**. Or run:
+It's off by default and experimental, so Settings hides it until you switch on **Show Experimental Tweaks** in **Dia → Settings → Home**, or click **Show** at the bottom of **Patches**. Then open **Dia → Settings → Patches** and switch on **Split TLS ClientHello**. Or run:
 
 ```sh
 diatweaks enable splitClientHello

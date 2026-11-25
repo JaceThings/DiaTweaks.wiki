@@ -11,7 +11,7 @@ When you sign in to sites like SharePoint, Slack, Notion, or Google apps, Dia po
 
 ## Turn it on
 
-Open **Dia → Settings → Patches** and switch on **Hide Connect App Prompt** under **AI**. Or run:
+Open **Dia → Settings → Patches → Hide AI Prompts & Buttons** and switch on **Hide Connect App Prompt**. Or run:
 
 ```sh
 diatweaks enable hideConnectAppPrompts

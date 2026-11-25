@@ -30,7 +30,7 @@ We've tried to make it feel as normal as we can. The window is tiny and sits beh
 
 ## Turn it on
 
-Open **Dia → Settings → Patches**, switch on **Allow iCloud Passkeys**, and relaunch Dia when it asks. Or run:
+Open **Dia → Settings → Patches → Password Managers**, switch on **Allow iCloud Passkeys**, and relaunch Dia when it asks. Or run:
 
 ```sh
 diatweaks enable passkeys

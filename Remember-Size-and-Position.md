@@ -6,7 +6,7 @@ If you move or resize the small window as soon as it opens, this does it once. S
 
 ## Turn it on
 
-Open **Dia → Settings → Patches → Little Dia** and, under **Options**, switch on **Remember Size and Position**. Or run:
+It's experimental, so Settings hides it until you switch on **Show Experimental Tweaks** in **Dia → Settings → Home**, or click **Show** at the bottom of **Patches**. Then open **Dia → Settings → Patches → Little Dia** and, under **Options**, switch on **Remember Size and Position**. Or run:
 
 ```sh
 diatweaks enable littleDiaRemember

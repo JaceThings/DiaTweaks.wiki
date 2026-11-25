@@ -13,7 +13,7 @@ The colored border on the selected pinned tab can look heavy next to the tint.
 
 ## Turn it on
 
-Open **Dia → Settings → Patches** and switch on **Hide Pinned Tab Border**. Or run:
+Open **Dia → Settings → Patches → Pinned Tabs** and switch on **Hide Pinned Tab Border**. Or run:
 
 ```sh
 diatweaks enable hidePinnedTabBorder

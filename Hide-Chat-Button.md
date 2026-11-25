@@ -14,7 +14,7 @@ If you don't use Chat, the button is a permanent bit of clutter at the toolbar's
 
 ## Turn it on
 
-Open **Dia → Settings → Patches** and switch on **Hide Chat Button**. Or run:
+Open **Dia → Settings → Patches → Hide AI Prompts & Buttons** and switch on **Hide Chat Button**. Or run:
 
 ```sh
 diatweaks enable hideChatButton

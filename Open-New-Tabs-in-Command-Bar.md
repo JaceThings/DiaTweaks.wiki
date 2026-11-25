@@ -32,34 +32,22 @@ On the same page, once it's on:
 - **Position**: **Like Spotlight** puts the bar centred across the screen, a little above the middle, kept inside the Dia window. **Center of Window** puts it in the middle of the window. **Center of Page** puts it in the middle of the page, so it moves over when the sidebar is open.
 - **Space Above Bar** sets how far down the bar sits.
 
-**Blur**
+**Behavior**
+
+- [Scroll Page Behind](Scroll-Page-Behind), on to begin with, lets you scroll the page under the bar while it's open, like Arc. Pointing at the page doesn't highlight anything, and clicking it only closes the bar.
+- [Remember What You Typed](Remember-What-You-Typed), off to begin with, so the bar comes back with what you typed before Escape.
+- [Hide New Tab Until Opened](Hide-New-Tab-Until-Opened), off to begin with and experimental, keeps the bar's new tab out of the sidebar and the tab bar until you choose a result.
+  - [Open the Bar Instantly](Open-the-Bar-Instantly), off to begin with and experimental, keeps one hidden new tab ready so the bar opens at once.
+
+**Appearance**
 
 - [Blur Page Behind](Blur-Page-Behind), on to begin with. It covers the page and moves with it when the sidebar slides, but leaves the sidebar alone.
-- **Blur Radius** sets how strong the blur is.
-- **Blur Sidebar Too** blurs the whole window behind the bar.
-
-**Darken**
-
+  - **Blur Radius** sets how strong the blur is.
+  - **Blur Sidebar Too** blurs the whole window behind the bar.
+- [Shadow Behind Bar](Shadow-Behind-Bar), on to begin with, puts a soft shadow around the bar so it stands out on a page of the same colour, even with Blur and Darken off.
+  - **Shadow Intensity** sets how dark the shadow is.
 - [Darken Page Behind](Darken-Page-Behind), on to begin with, like the blur.
-- **Darkness** sets how dark it gets.
-
-**Shadow**
-
-- **Shadow Behind Bar**, on to begin with, puts a soft shadow around the bar so it stands out on a page of the same colour, even with Blur and Darken off.
-- **Shadow Intensity** sets how dark the shadow is.
-
-**Interaction**
-
-- **Scroll Page Behind**, on to begin with, lets you scroll the page under the bar while it's open, like Arc. Pointing at the page doesn't highlight anything, and clicking it only closes the bar.
-
-**Typing**
-
-- [Remember What You Typed](Remember-What-You-Typed), off to begin with, so the bar comes back with what you typed before Escape.
-
-**Tabs**
-
-- [Hide New Tab Until Opened](Hide-New-Tab-Until-Opened), off to begin with and experimental, keeps the bar's new tab out of the sidebar and the tab bar until you choose a result.
-- [Open the Bar Instantly](Open-the-Bar-Instantly), off to begin with and experimental, keeps one hidden new tab ready so the bar opens at once.
+  - **Darkness** sets how dark it gets.
 
 For the sliders, type a number into the box beside one, or press **↑** and **↓** to step it by 1, or by 10 with **Shift**.
 

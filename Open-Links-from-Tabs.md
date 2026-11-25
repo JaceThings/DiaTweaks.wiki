@@ -8,7 +8,7 @@ Pick **All Tabs** if you want that for every tab. Skip it if you'd rather links 
 
 ## Turn it on
 
-Open **Dia → Settings → Patches → Little Dia** and, under **Options**, switch on **Open Links from Tabs**, then pick **Pinned Tabs** or **All Tabs** under **Open Links From**. Or run:
+It's experimental, so Settings hides it until you switch on **Show Experimental Tweaks** in **Dia → Settings → Home**, or click **Show** at the bottom of **Patches**. Then open **Dia → Settings → Patches → Little Dia** and, under **Options**, switch on **Open Links from Tabs**, then pick **Pinned Tabs** or **All Tabs** under **Open Links From**. Or run:
 
 ```sh
 diatweaks enable littleDiaTabLinks

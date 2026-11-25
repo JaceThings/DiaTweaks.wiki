@@ -11,7 +11,7 @@ The card pops up whenever you point at a pinned tab, even when you're just passi
 
 ## Turn it on
 
-Open **Dia → Settings → Patches** and switch on **Hide Pinned Tab Card**. Or run:
+Open **Dia → Settings → Patches → Pinned Tabs** and switch on **Hide Pinned Tab Card**. Or run:
 
 ```sh
 diatweaks enable hidePinnedTabCard

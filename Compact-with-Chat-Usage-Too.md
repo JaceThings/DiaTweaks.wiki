@@ -8,7 +8,7 @@ You can't use those buttons from the command bar while it's on, so skip it if yo
 
 ## Turn it on
 
-Open **Dia → Settings → Patches → Compact Command Bar** and switch on **Compact with Chat Usage Too**. Or run:
+Open **Dia → Settings → Patches → Compact Command Bar** and, under **Options**, switch on **Compact with Chat Usage Too**. Or run:
 
 ```sh
 diatweaks enable compactCommandBarWithChat

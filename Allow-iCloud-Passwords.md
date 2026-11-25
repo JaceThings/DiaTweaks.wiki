@@ -8,7 +8,7 @@ Turn it on if you use that extension. The tradeoff is the original Dia flashing 
 
 ## Turn it on
 
-It's off by default. Open **Dia → Settings → Patches** and switch on **Allow iCloud Passwords**. Or run:
+It's off by default. Open **Dia → Settings → Patches → Password Managers** and switch on **Allow iCloud Passwords**. Or run:
 
 ```sh
 diatweaks enable icloudPasswords

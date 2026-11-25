@@ -7,7 +7,7 @@ It has no effect while [Hide Toolbar](Hide-Toolbar) is on, because that already 
 
 ## Turn it on
 
-Open **Dia → Settings → Patches** and switch on **Hide Personalize Button**. Or run:
+Open **Dia → Settings → Patches → Hide AI Prompts & Buttons** and switch on **Hide Personalize Button**. Or run:
 
 ```sh
 diatweaks enable hidePersonalizeButton

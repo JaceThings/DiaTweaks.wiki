@@ -9,7 +9,7 @@ Leave it off if you like seeing the new tab appear in the list the moment you pr
 
 ## Turn it on
 
-It's off by default. Open **Dia → Settings → Patches → Open New Tabs in Command Bar** and, under **Behavior**, switch on **Hide New Tab Until Opened**. Or run:
+It's off by default and experimental, so Settings hides it until you switch on **Show Experimental Tweaks** in **Dia → Settings → Home**, or click **Show** at the bottom of **Patches**. Then open **Dia → Settings → Patches → Open New Tabs in Command Bar** and, under **Behavior**, switch on **Hide New Tab Until Opened**. Or run:
 
 ```sh
 diatweaks enable commandBarHideTab

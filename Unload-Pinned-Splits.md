@@ -8,7 +8,7 @@ This makes ⌘W do what right-clicking the item and choosing **Close** does: the
 
 ## Turn it on
 
-It's off by default. Open **Dia → Settings → Patches** and switch on **Unload Pinned Splits**. Or run:
+It's off by default. Open **Dia → Settings → Patches → Pinned Tabs** and switch on **Unload Pinned Splits**. Or run:
 
 ```sh
 diatweaks enable pinnedSplitClose

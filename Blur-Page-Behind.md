@@ -17,7 +17,7 @@ diatweaks disable commandBarBlur
 
 ## Options
 
-Under **Blur** on the [command bar](Open-New-Tabs-in-Command-Bar) page, **Blur Radius** sets how strong the blur is (4 pt to begin with), and **Blur Sidebar Too** blurs the whole window behind the bar instead of only the page.
+Under **Blur Page Behind**, in **Appearance** on the [command bar](Open-New-Tabs-in-Command-Bar) page, **Blur Radius** sets how strong the blur is (4 pt to begin with), and **Blur Sidebar Too** blurs the whole window behind the bar instead of only the page.
 
 ## Needs
 

@@ -7,7 +7,7 @@ Skills still work from elsewhere in Dia.
 
 ## Turn it on
 
-Open **Dia → Settings → Patches** and switch on **Hide Skills Suggestions**. Or run:
+Open **Dia → Settings → Patches → Hide AI Prompts & Buttons** and switch on **Hide Skills Suggestions**. Or run:
 
 ```sh
 diatweaks enable hideSkillsSuggestions

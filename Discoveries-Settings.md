@@ -32,6 +32,10 @@ Settings' shortcut field, like the one on Dia's Shortcuts page, records with a l
 
 Settings sorts its sections by the `order` of each section's first tweak, and lists Hide tweaks last in each, shortest title first. An option, a tweak with `requires`, shows on its parent's page instead, under a heading named by its own `section`, or **Options** if it has none. A parent's own rows go under the heading their view's `identifier` names. Options this Dia can't use go in **Not Available in This Version**, last.
 
+### Folders and experimental tweaks
+
+A tweak with `group` set shows inside a folder row, which sits where the group's first tweak would, in that tweak's section. The folders are the `DPFolders` table in `Folder.m`, each with its own icon and description: Pinned Tabs, Hide AI Prompts & Buttons and Password Managers. A tweak marked `experimental` stays out of Settings until **Show Experimental Tweaks** in **Home**, or **Show** at the bottom of **Patches**, is used, unless it's already on. Its options hide the same way.
+
 ### Making Patches open quickly
 
 With about 60 rows, building the pane and laying it out took about 370 ms. What cost most:

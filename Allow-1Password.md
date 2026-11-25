@@ -8,7 +8,7 @@ Turn it on if 1Password is your password manager. The tradeoff is the original D
 
 ## Turn it on
 
-It's off by default. Open **Dia → Settings → Patches** and switch on **Allow 1Password**. Or run:
+It's off by default. Open **Dia → Settings → Patches → Password Managers** and switch on **Allow 1Password**. Or run:
 
 ```sh
 diatweaks enable onePassword

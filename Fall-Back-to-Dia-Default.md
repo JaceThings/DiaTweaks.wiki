@@ -6,12 +6,12 @@ Dia removes models from time to time. Without this, DiaTweaks would keep asking 
 
 Turn it off if you want DiaTweaks to keep sending the saved model whatever Dia lists, for example while you wait for a model to come back.
 
-## Turn it on
+## Turn it off
 
-Open **Dia → Settings → Patches → Chat Model** and switch on **Fall Back to Dia Default**. Or run:
+It's on by default once Chat Model is on. Open **Dia → Settings → Patches → Chat Model** and, under **Options**, switch off **Fall Back to Dia Default**. Or run:
 
 ```sh
-diatweaks enable diaChatModelFallback
+diatweaks disable diaChatModelFallback
 ```
 
 ## Needs

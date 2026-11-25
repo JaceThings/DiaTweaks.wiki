@@ -9,7 +9,7 @@ If you're not interested in the trial, the button is a permanent bit of clutter 
 
 ## Turn it on
 
-Open **Dia → Settings → Patches**, then **Hide AI Prompts & Buttons** under **AI**, and switch on **Hide Trial Button**. Or run:
+Open **Dia → Settings → Patches → Hide AI Prompts & Buttons** and switch on **Hide Trial Button**. Or run:
 
 ```sh
 diatweaks enable hideTrialButton

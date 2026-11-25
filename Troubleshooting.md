@@ -28,3 +28,5 @@ If Dia crashes twice while opening, DiaTweaks turns the patches off by itself an
 ## A tweak does nothing
 
 Open its page in Dia → Settings → Patches. Some tweaks need another one on first, and some do nothing while another is on; the page says which. A few only take effect after Dia is quit and opened again, and the page says that too.
+
+If you can't find the tweak at all, it may be experimental. Switch on **Show Experimental Tweaks** in **Dia → Settings → Home**, or click **Show** at the bottom of **Patches**.

@@ -7,7 +7,7 @@ Leave it off if you use tabs at the top, use [Open New Tabs Next to Current](Ope
 
 ## Turn it on
 
-It's off by default. Open **Dia → Settings → Patches → Open New Tabs in Command Bar** and, under **Behavior**, switch on **Open the Bar Instantly**. Or run:
+It's off by default and experimental, so Settings hides it until you switch on **Show Experimental Tweaks** in **Dia → Settings → Home**, or click **Show** at the bottom of **Patches**. Then open **Dia → Settings → Patches → Open New Tabs in Command Bar** and, under **Behavior**, switch on **Open the Bar Instantly**. Or run:
 
 ```sh
 diatweaks enable commandBarSpare
@@ -25,7 +25,7 @@ diatweaks enable commandBarSpare
 
 ## Needs
 
-[Open New Tabs in Command Bar](Open-New-Tabs-in-Command-Bar) and [Hide New Tab Until Opened](Hide-New-Tab-Until-Opened), with tabs in the sidebar. Settings greys out this switch until **Open New Tabs in Command Bar** is on, and `diatweaks enable commandBarSpare` offers to turn it on too.
+[Open New Tabs in Command Bar](Open-New-Tabs-in-Command-Bar) and [Hide New Tab Until Opened](Hide-New-Tab-Until-Opened), with tabs in the sidebar. Settings greys out this switch until both are on, and `diatweaks enable commandBarSpare` offers to turn them on too.
 
 ## Works with
 

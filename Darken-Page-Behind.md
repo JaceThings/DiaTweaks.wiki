@@ -17,7 +17,7 @@ diatweaks disable commandBarDarken
 
 ## Options
 
-Under **Darken** on the [command bar](Open-New-Tabs-in-Command-Bar) page, **Darkness** sets how dark the page gets (24% to begin with).
+Under **Darken Page Behind**, in **Appearance** on the [command bar](Open-New-Tabs-in-Command-Bar) page, **Darkness** sets how dark the page gets (24% to begin with).
 
 ## Needs
 

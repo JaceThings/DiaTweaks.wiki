@@ -7,7 +7,7 @@ Dia's own Pin/Unpin Tab shortcut adds the tab to your favorites at the top. Putt
 
 ## Turn it on
 
-Open **Dia → Settings → Patches** and switch on **Pin Tab Shortcut**. Or run:
+Open **Dia → Settings → Patches → Pinned Tabs** and switch on **Pin Tab Shortcut**. Or run:
 
 ```sh
 diatweaks enable pinTabShortcut

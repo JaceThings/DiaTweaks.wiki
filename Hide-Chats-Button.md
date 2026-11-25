@@ -14,7 +14,7 @@ If you don't use Chat history, the Chats button is clutter in the sidebar or tab
 
 ## Turn it on
 
-Open **Dia → Settings → Patches** and switch on **Hide Chats Button**. Or run:
+Open **Dia → Settings → Patches → Hide AI Prompts & Buttons** and switch on **Hide Chats Button**. Or run:
 
 ```sh
 diatweaks enable hideChatsButton

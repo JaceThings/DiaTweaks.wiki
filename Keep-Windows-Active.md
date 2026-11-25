@@ -13,7 +13,7 @@ Use it when you capture Dia and want it to look the same whatever has focus. Ski
 
 ## Turn it on
 
-Open **Dia → Settings → Patches** and switch on **Keep Windows Active**. Or run:
+It's experimental, so Settings hides it until you switch on **Show Experimental Tweaks** in **Dia → Settings → Home**, or click **Show** at the bottom of **Patches**. Then open **Dia → Settings → Patches** and switch on **Keep Windows Active**. Or run:
 
 ```sh
 diatweaks enable keepWindowsActive

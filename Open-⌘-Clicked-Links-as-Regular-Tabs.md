@@ -9,7 +9,7 @@ Dia pins the new tab too, so every ⌘-click adds another tab to your pinned one
 
 ## Turn it on
 
-Open **Dia → Settings → Patches**, then **Pinned Tabs** under **Sidebar & Tab Bar**, and switch on **Open ⌘-Clicked Links as Regular Tabs**. Or run:
+Open **Dia → Settings → Patches → Pinned Tabs** and switch on **Open ⌘-Clicked Links as Regular Tabs**. Or run:
 
 ```sh
 diatweaks enable openPinnedCmdClicksUnpinned

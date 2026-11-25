@@ -13,7 +13,7 @@ The toolbar takes a strip of height from every page, and you may rarely use it i
 
 ## Turn it on
 
-Open **Dia → Settings → Patches** and switch on **Hide Toolbar**. Or run:
+It's experimental, so Settings hides it until you switch on **Show Experimental Tweaks** in **Dia → Settings → Home**, or click **Show** at the bottom of **Patches**. Then open **Dia → Settings → Patches** and switch on **Hide Toolbar**. Or run:
 
 ```sh
 diatweaks enable hideToolbar
@@ -25,11 +25,12 @@ On the same page, once it's on:
 
 **Showing the Toolbar**
 
+- [Keep Bookmarks Bar](Keep-Bookmarks-Bar) keeps Dia's bookmarks bar showing at the top of the page.
 - [Show Toolbar on Hover](Show-Toolbar-on-Hover) shows the toolbar while the pointer is at the top of the page.
 - [Show Toolbar on New Tabs](Show-Toolbar-on-New-Tabs) keeps it on new tab pages.
-- [Show Toolbar with Sidebar](Show-Toolbar-with-Sidebar) shows it while the sidebar is open.
-- [Keep Bookmarks Bar](Keep-Bookmarks-Bar) keeps Dia's bookmarks bar showing at the top of the page.
 - [Toggle Toolbar Visibility](Toggle-Toolbar-Visibility) hides or shows it with a shortcut, ⌃D unless you set another.
+- [Show Toolbar with Sidebar](Show-Toolbar-with-Sidebar) shows it while the sidebar is open.
+- [Show Toolbar with Tabs at the Top](Show-Toolbar-with-Tabs-at-the-Top) keeps it showing while your tabs are at the top.
 
 **While It's Hidden**
 

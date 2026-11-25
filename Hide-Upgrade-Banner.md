@@ -10,7 +10,7 @@ It does nothing if you have chat usage.
 
 ## Turn it on
 
-Open **Dia → Settings → Patches** and switch on **Hide Upgrade Banner**. Or run:
+Open **Dia → Settings → Patches → Hide AI Prompts & Buttons** and switch on **Hide Upgrade Banner**. Or run:
 
 ```sh
 diatweaks enable hideUpgradeBanner

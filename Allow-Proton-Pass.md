@@ -8,7 +8,7 @@ Turn it on if Proton Pass is your password manager and you want to unlock the ex
 
 ## Turn it on
 
-It's off by default. Open **Dia → Settings → Patches** and switch on **Allow Proton Pass**. Or run:
+It's off by default. Open **Dia → Settings → Patches → Password Managers** and switch on **Allow Proton Pass**. Or run:
 
 ```sh
 diatweaks enable protonPass

@@ -72,6 +72,7 @@ The Local Tweaks page lists every file in the folder with its kind and whether i
 |---|---|
 | `diatweaks local` or `diatweaks local list` | Lists the local tweaks and whether each built. |
 | `diatweaks local add <path>` | Copies a `.m`, folder, `.patch`, `.zip` or `.dylib`, or downloads a GitHub pull request address, into the folder and builds it. |
+| `diatweaks local available` | Lists the optional tweaks you can install, such as `Peek`. |
 | `diatweaks local install <name…>` | Downloads an optional tweak from **Available**, such as `Peek`, and builds it. |
 | `diatweaks local build [name…]` | Compiles the local tweaks now. |
 | `diatweaks local remove <name>` | Moves a local tweak to the Trash. |
