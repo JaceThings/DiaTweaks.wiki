@@ -26,7 +26,7 @@ They're started with `posix_spawn`. Interposing it lets a tweak start a differen
 
 ### A tab's page
 
-A sidebar tab is a `TabUI.TabView`. Its `contentViews` hold a `TabContentView` per page (more than one for a split), and each one's `viewModel.delegate` is a `TabContentController` with the tab's `contentID` and `webContentURL`. It doesn't lead to the page itself, an `ArcWebContents`, and none of the page's own IDs match the tab's `contentID`. Collect pages from `-[ArcWebContents setVisibility:]`, which every page gets, and match them by URL, only when one page has it.
+A sidebar tab is a `TabUI.TabView`. Its `contentViews` hold a `TabContentView` per page (more than one for a split), and each one's `viewModel.delegate` is a `TabContentController` with the tab's `contentID` and `webContentURL`. It doesn't lead to the page itself, an `ArcWebContents`, and none of the page's own IDs match the tab's `contentID`. What does match is the pane the page is shown in: the page's `nativeView` sits inside a `ContentPane.ContentPaneView`, and that view's `contentPaneID` is the key of `contentViews`. Collect pages from `-[ArcWebContents setVisibility:]`, which every page gets, note each one's pane then, and look a tab's page up by that ID. Match by URL only as a last resort, and only when one tab has that address.
 
 ### Unloading a page
 
@@ -35,6 +35,14 @@ A sidebar tab is a `TabUI.TabView`. Its `contentViews` hold a `TabContentView` p
 ### Closing a page
 
 A page made with `createWebContents:` is closed with `-close`. With some extensions installed (Quillbot is one), closing a page that still shows a site crashes Dia inside ArcCore, on a null pointer. Dia closes its own tabs with `-closeWithForegroundCommitTiming:1`, but that crashes too, and so do closing later or closing right after starting a load of `about:blank`. What works is loading `about:blank`, waiting until the page's `url` is `about:blank` (about 50 ms), and only then closing it.
+
+### Unloading a pinned tab
+
+A pinned tab is either a row, a `TabView` whose content view has `isInFavoritesOrPinnedContainer` set in its attributes, or a tile, a `TabUI.TabDockItemView` whose controller lists its pages in `contentControllers` rather than `contentViews`. One that isn't open has no page, and its attributes have an empty `activeURL`. A tile's page is found by its pane, as for any tab. A row with no page recorded is unloaded in place by calling `-closeButtonClicked` on its content view with the controller's `requestedCloseButtonStyle` set to 1 (the style that keeps the tab) for that one click, and putting Dia's value back right after. Dia doesn't lay out a hovered tab again after the page closes, so ask for a layout a quarter of a second later.
+
+### ⌘W on a pinned split
+
+⌘W goes to `-[Window.PlatformWindowController closeFocusedContent:]`. A split in the pinned row or at the top is one `TabView` with a `TabContentView` per pane, and a favorite or pinned tile is a `TabDockItemView` with one entry per pane in `contentControllers`. When the tab in front belongs to one of those, running the item's own right-click **Close** unloads both panes where they are and keeps the split together. Sheets, the command bar and Peek cards take ⌘W before the window does, so leave those alone. Dia leaves a pinned split's icon slot empty, so a tweak that wants one puts a `rectangle.split.2x1` symbol in the content view's `standardIconView`, remembering what was there to put back.
 
 ### Selecting a tab doesn't lay it out
 
@@ -59,3 +67,53 @@ A popup window has no tabs, so a new-tab link in it opens a tab in a normal wind
 ### Coming forward for a link
 
 A link clicked in another app makes macOS bring Dia forward before the link arrives. With Dia hidden, it comes in this order, about 100 ms apart overall: will unhide, did unhide, will become active, did become active, and only then the `GURL` Apple event. Every window shows for that moment. To show only some, make the others see-through in `NSApplicationWillUnhideNotification` (`alphaValue` 0), and put them back after the event, or after a quarter of a second if none comes.
+
+### Dia 1.59's own Peek
+
+Dia 1.59 has a Peek of its own, in the `TabPresentation` module. Each tab's `TabPresentationController` keeps a `peekController`, a `TabPeekController` with a `viewModel`, a `phase`, the `sourceContentPaneID` of the page the link came from and a `dismissalGesture`. On screen it's a `WorkspacePeekViewController` whose `hostView` is a `WorkspacePeekHostView`, with a `backgroundView`, a `cardView` and a `contentContainerView`. The host view also holds `sourceRectInWindow`, `sourceCornerRadius` and `sourceSnapshot` for the opening, and `dismissalProgress` and `contentTugAmount` for the way out. A `PeekHost` holds the controller, the background view and the transitions, and a `PeekTransitionCoordinator` records the `source` and the click's `locationInWindow`.
+
+Older Peek code is still in the binary: a `Dialog.PeekWebViewController`, and a `legacyPeekHost` and `isPresentingLegacyPeek` on `PlatformWindowViewController`. Future Peek tweaks will build on the new classes instead of keeping a card of their own, so `Patches/Peek`, DiaTweaks' own card, is deprecated and turned off in 1.2.
+
+### Turning Dia's Peek on
+
+Two Tabs settings do it, both saved in Dia's global key-value store: `shiftClickOpensPeek`, "Open Peek when clicking links with Shift held", and `linksOpenInPeekByDefault`, "Open Peek for links to other sites". Dia's analytics have `PeekOpenedEvent`, `PeekExpandedEvent` and `PeekClosedEvent`, with a `PeekOpenSource` and a `PeekExpansionDestination`, and the names `peekShiftClick` and `peekAutomatic` sit among those of the other Tabs toggles, such as `colorMatching` and `autoCleanTabs`. The settings pane shows its Peek section only while `showPeekSettings` is set. TabPresentation has `PeekLinkRequest` and `PeekLinkDestination` types for the links, and `WindowBrowserContextController` keeps `pendingPeekRequests`.
+
+Once Peek is open, the pane's controls offer `expandPeekIntoNewTab` and `expandPeekIntoSplitView`, and `TabPaneController` watches the shortcut for the first. After one Escape, Peek's close button waits for a second Escape or a click.
+
+### Side chat beside a page
+
+Dia docks Side Chat in a `Window.AssistantSidebarViewController`, laid out by an `AssistantSidebarLayoutCoordinator`, with the chat itself in an `AssistantSidebarContentContainerView`. The coordinator's `-containerViewResized:` takes the resize notification of the chat's container, so it's the cue for anything that has to sit beside the chat. Edge-to-Edge finds the chat's card among the page container's subviews as a rounded, masked view taller than half the page and wider than a quarter of it. Dia lets the docked chat shrink to 320 pt even on wide windows, and from 1280 pt wide that's no longer more than a quarter, so the width test is capped at 240 pt. Hidden views are skipped.
+
+Chat's reads of the page go through ArcCore. The text comes from `-[ArcBrowserContextPageContentExtraction getExtractedContentForWebContents:completion:]`, and the rest from the `ArcWebContents`: `executeJavascript:completion:`, `selectedText`, `captureViewport:`, `captureFullPage:`, `captureRegion:completion:`, `contentsMimeType`, `pdfController` and the accessibility tree. `Patches/Peek` answered each of those with the card's page while a card was open, and sent KVO change notifications for the source page's `selectedText` and `inputEvent` when the card's selection, address or loading state changed, so Dia's cached scrape refreshed.
+
+### Little Dia is a popup window
+
+Only Dia's browser engine can make a small window, so Little Dia ships a tiny extension, "DiaTweaks Little Dia". It's written to a folder named after a hash of its worker script, because Chromium keeps an extension's worker from its first run, and loaded with `--load-extension`. An unpacked extension's ID is the first 16 bytes of the SHA-256 of its folder path, written with the letters a to p, so it can be worked out without asking Chromium.
+
+A link goes in as one line of JSON, sent with the browser's `-triggerExtensionOmniboxInput:inputText:disposition:`. The worker's omnibox listener turns it into a `chrome.windows.create` of type `popup`, at the frame in the request, and drops it once the request's `until` time has passed, so a late one can't open a second copy after the link fell back to a tab. Chromium crashes on input for an extension that isn't loaded and on, as after it's turned off in Extensions, so look at `isExtensionSystemReady` and the extension's `enabled` from `-getExtensionInfo:` first. The window that appears is a `Popup.PlatformPopupWindow`. It's matched to the request by address, falling back to the host in case the site redirects.
+
+### Links from other apps arrive two ways
+
+A link clicked in another app usually comes as the `GURL` Apple event, handled by `OpenURLClient.OpenURLEventManager`'s `-handleEvent:withReplyEvent:`. On a cold launch, or a direct Launch Services open, it can reach the app delegate's `-application:openURLs:` before the event manager has registered, so Little Dia hooks both. The event's direct object can be a list of links, and each one opens its own window. Only `http` and `https` links are taken. Links Dia sends itself are left alone, which is how one Little Dia hands back opens as a tab, and so are links opened with Option held.
+
+With Dia hidden, Little Dia orders the other windows out before it routes the link, so `NSApp.orderedWindows` has no browser window by then. To find a browser to send the request through, look at the windows it put away first, then at any other visible or minimised window that isn't a Little Dia one.
+
+### Windows behind Settings look inactive
+
+Settings is a window of Dia's own, so while it's key, macOS draws the browser windows behind it with the inactive look. AppKit asks `-[NSWindow _hasActiveAppearance]` and `-hasKeyAppearance` on every draw, and Keep Windows Active answers yes for every titled, non-panel window that isn't Settings. The same answers cover the time Settings is key even with the tweak off, so those windows keep their shadow, sidebar color and buttons. Settings is told by its content view controller or its toolbar's delegate. The answer comes from two flags, set from the key window notifications, and a refresh is queued once on the main queue, only touching a window whose answer changed.
+
+### Adding items to Dia's tab menus
+
+Dia builds the tab menu's items in a menu of its own, lets go of it and moves the items into Tabs. Hooking `-addItem:` and `-insertItem:atIndex:` to place an item of your own autoreleases that menu, so it's still alive when Dia moves the items, and `-[NSMenu insertItem:atIndex:]` throws "Item to be inserted into menu already is in another menu". It quit Dia with Group Tabs by Domain on. Placing the item inside its own `@autoreleasepool` lets the menu go as soon as Dia lets go of it.
+
+The hook ignores its own inserts with a flag, and an exception from AppKit in the middle left that flag set, so every later menu was skipped. Clear it in `@finally`.
+
+### Launch flags
+
+Dia passes its arguments to Chromium through `ArcBrowserApplicationConfiguration`'s `-init:argv:profilePath:applicationID:…`, so changing `argv` there changes the flags Chromium starts with. Apps opened from the Dock or a link start with none of their own, so this is the place to add them. Chromium keeps only the last of a flag, so `--enable-features=`, `--disable-features=`, `--load-extension=` and `--host-resolver-rules=` given more than once are merged into one, with repeated values dropped. Item 0 of `argv` is the program, so every loop stops before it.
+
+A relaunch Dia starts itself repeats the flags it ran with. The flags added last time are saved in the settings, so they're taken out of `argv` first, which makes removing a flag really remove it. A paused Dia drops them too.
+
+### The Morning Brief's language
+
+The Morning Brief's instructions are a prompt file in the app, `Contents/Resources/agent-server-resources/dist/prompts/skills/morning-brief/SKILL.md`, and in Dia 1.58 and 1.59 it names no language to write in. `diapatch` takes any `## Output language: ` section off the end of it when it builds the patched Dia, and adds a new one with the chosen language and fixed wording that overrides the language of the examples and sources. It's the prompt's text that changes, not the Mach-O. The dylib reads that heading back from the same file to see which language the installed Dia writes in, so the two copies of the heading have to match.

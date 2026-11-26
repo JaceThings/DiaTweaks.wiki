@@ -35,11 +35,27 @@ Some crashes only happen with a certain extension installed. Install it in a sep
 
 Every tweak reads its saved switches through `DPSettingsDefaults()`, which follows `DIATWEAKS_DOMAIN` as it changes, so a test can send them all to a domain of its own instead of `com.diapatches`. The tests name it after themselves and their process ID, such as `com.diapatches.view-reuse-layout.<pid>`. The `Makefile` wraps them in `CLEAN_PLIST`, which runs the test, then on exit, even after a failure, runs `defaults delete` on the domain and removes `~/Library/Preferences/<domain>.plist`. A test that writes files also gets its own `DIAPATCH_HOME`, as `check-settings-sidebar-fallback` does with a folder from `mktemp -d` that it removes on exit. Compare `defaults export com.diapatches -` before and after to check a test left yours alone. `CONTRIBUTING.md` lists the variables that keep the scripts away from your own Dia.
 
+### Posting the change notification between scenarios
+
+Settings posts `DPPatchesDidChangeNotification` after every switch it flips, and tweaks that follow another tweak's switch, such as the ones Turn Off AI covers, only re-apply on it. The live test scenarios post it after each flip too, or those tweaks are checked against the last scenario's state.
+
 ### Waiting in tests
 
 A fixed sleep fails on a slow runner, which can stall past it. `tests/runloop.h` has two helpers. `DPPumpUntil(done)` runs the main run loop in 10 ms steps until the block says yes, for up to 30 seconds. It returns `NO` if time runs out, so a test can fail once instead of failing everything after it.
 
-`DPDrainMainQueue(seconds)` queues a block on the main queue. The queue is first in, first out, so once that block runs, everything queued before it has run too. With `seconds` above zero it then queues a second block behind a `dispatch_after` of that length, and waits for it. Its clock starts after the first drain, so a stall can't use it up. That outlasts any `dispatch_after` or `NSTimer` of up to `seconds` that was set before the call, which a plain `dispatch_async` drain doesn't.
+`DPDrainMainQueue(seconds)` queues a block on the main queue. The queue is first in, first out, so once that block runs, everything queued before it has run too. Running the run loop until a date `seconds` away wasn't enough for a timer. That clock keeps going while a slow runner stalls, so the loop could end before GCD had fired a `dispatch_after` that was due inside it. With `seconds` above zero, the drain now also sets a `dispatch_after` of that length on the main queue, whose block `dispatch_async`es a flag back onto it, and waits for the flag and for the date. A timer of up to `seconds` set before the call is due no later than that one, so it has run by the time the flag does. The clock starts after the first drain, so a stall can't use it up.
+
+When there's something to look at, such as a fade-out ending, wait for that with `DPPumpUntil` instead. The drag zone's check does now.
+
+### A test that hangs
+
+A test that blocks, in a button's tracking loop or a modal wait, would hold CI up for hours. `tests/watchdog.h` arms an alarm with `DPArmTestWatchdog(seconds)`, and `DPRunTest` and `DPStage` record the name of each stage. When the alarm fires, the test prints `FAIL: timed out during` and the stage, runs the cleanups registered with `DPOnTestCleanup`, and exits. `_exit` skips `atexit`, so scratch state is cleaned there. A second alarm ends it 5 seconds later if a cleanup waits on a lock the interrupted code holds.
+
+A real `NSButton` tracks a click until a mouse-up that a synthetic event never delivers, and whether it returns first depends on the macOS build. Tests use a button that only counts `-mouseDown:`, and overlays that return nil from `-hitTest:` so a click reaches the buttons under them.
+
+### Keeping the real pointer out of hover tests
+
+Hover checks read the host's own mouse: `+[NSEvent mouseLocation]`, `+[NSEvent pressedMouseButtons]` and `+[NSEvent modifierFlags]`. They're class methods, so a test hooks the metaclass, `object_getClass(NSEvent.class)`, to answer a pointer well past any screen layout, (-100000, -100000), no buttons and no modifiers. A held button or Option on the machine running the tests changes what the code does, as the spare tab maker and Little Dia's link routing both look at them. Panels get the same care: swap `isVisible`, `makeKeyAndOrderFront:` and `orderOut:` for a flag, so no window is put on the desktop of whoever runs the test.
 
 ### Shared objects
 
@@ -51,7 +67,9 @@ Screenshots in a loop are too slow. Record the window alone with ScreenCaptureKi
 
 ### Installing a build
 
-Copy the dylib to a new file, then `mv` it over the installed one. Copying over it in place makes Dia die with "Code Signature Invalid".
+Copy the dylib to a new file, then `mv` it over the installed one. `test.sh` copies it to a hidden `.DiaPatches.dylib.<pid>` beside the installed one and moves that into place. A rename leaves the old file's pages as they were for a Dia that still has it mapped. Copying over it in place changes them under that Dia, and macOS checks a mapped page against the signature when it's used, so on Apple Silicon it kills the process with SIGKILL, shown as "Code Signature Invalid".
+
+The script stops Dia with SIGTERM first, which skips its quit notification, so it also sets safe mode's `launching` flag back to NO, or the next launch would count as a crash.
 
 ### The number of scenarios moves
 

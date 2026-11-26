@@ -38,6 +38,26 @@ A local `NSEvent` monitor sees a menu's shortcut before the menu does, and retur
 
 The bar's text is an `NSTextView`. `-insertText:replacementRange:` over its whole `string` changes it as typing would, so the suggestions follow, and `-selectAll:` then leaves it selected to type over.
 
+### A closed bar tab isn't a closed last tab
+
+DiaTweaks keeps each window's last two active tabs, and a new tab whose previous one has vanished from `appleScriptTabs` reads as the replacement for a closed last tab, like the Close Tab shortcut does. Cancelling the bar closes the bar's own temporary tab, whether by Escape, a click outside, a switch of space or tab, or a dropped spare. If its ID stays in that pair, the next ⌘T finds a previous tab that's gone, takes it for ⌘W on the last tab and leaves the new tab blank instead of opening the bar. `DPCloseBarTab` takes the bar's tab ID out of the recent tabs first, then closes it.
+
+### Typing while a blank tab is open
+
+With Hide New Tab Until Opened on, a blank tab the bar leaves behind, as when it's dismissed on a window's only tab, has no bar until the first printable key opens one. That key can be meant for another field, such as Find or the address bar, and the bar would take it. It now opens only when the first responder isn't a text field outside the blank tab's own page, isn't in the Side Chat panel and isn't inside a Peek card. Keys with ⌘ or ⌃ never open it.
+
+### Keeping a spare tab ready
+
+Open the Bar Instantly makes a new tab ahead of time. Once Dia has been idle for two seconds over a page, in the sidebar layout, with no sheet or popover up, it sends the New Tab menu item's own action and parks the bar that opens, hidden, with the keyboard handed back to the page. ⌘T then only has to show it. It's never made in full screen, because switching to the new tab leaves full screen.
+
+A spare left behind by a quit or a crash is a real empty tab. Its ID is saved in the settings (`commandBarSpares`, and `commandBarOpenTabs` for a bar that's open), and after the next launch the tweak closes any still empty, again at 3 and 12 seconds because Dia restores tabs over its first few seconds. It leaves one that's a space's only tab, and the one in front if the bar has text or there was input in the last 5 seconds.
+
+### Switching spaces with the bar open
+
+Each space is a profile with its own list of tabs: `appleScriptTabs` on the window has the front space's, and `appleScriptProfiles` has each one's. Once another space comes forward, the bar's tab isn't in the window's list any more, so `DPScriptProfileHolding` finds the space that still lists it. With Hide New Tab Until Opened on, the bar closes that tab unless a result is opening in it, the bar was opened over a blank tab, or it's its space's only tab. Midway through a swipe between spaces Dia lists no tabs at all, so the check waits up to 3 seconds for them to come back.
+
+Each space also has its own sidebar page, and a swipe shows two at once. The stand-in Hide New Tab Until Opened draws, the New Tab button as selected, belongs only to the page that lists the hidden tab, so it's drawn only where a row of that list has the tab's ID. The answer is cached per list, as it's asked for every row on every frame of a swipe.
+
 ## ⌘L's bar
 
 ### It's the same panel
@@ -69,3 +89,17 @@ The list is an `NSTableView` in `BoostCommandBar.SuggestionsView`, fed by a diff
 ### Chat's menu items
 
 Dia hides and shows some chat menu items itself, so a tweak hiding them should hook `-[NSMenuItem setHidden:]`, keep what Dia asked for, and add its own. Dia runs those items' shortcuts, custom ones included, before the menus, so a hidden item's shortcut still works until a local key monitor takes it.
+
+## Chat
+
+### Choosing a chat model
+
+Dia's chat runs in a helper, the bundled `agent-server`, which Dia starts with `NSTask` and reaches over a Unix socket whose path it puts in `AGENT_SERVER_SOCKET_PATH`, as `/tmp/dia-agent.server.<profile>.sock`. The model is picked in the request, so the tweak sits in between. It hooks `-[NSTask launchAndReturnError:]`, and when the program is the bundled `agent-server` it listens on Dia's socket path itself, starts the helper on a private socket in a `mkdtemp` folder under `/tmp`, and copies newline-delimited JSON frames between the two. Each connection is checked for its peer's user and process. A `RUN` request for the `default` agent with a `prompt` and a `spec_override.settings.model` gets the chosen model, with `env.DIA_EXPLICIT_MODEL_SELECTION` set to `true`. Every other frame passes through as it came.
+
+The hook goes in only once a filter exists, so a tweak that was never on leaves `NSTask` alone. A helper that started before the hook was in place keeps running without it, which is why switching Chat Model on can offer to relaunch Dia. A frame over 64 MB goes through unfiltered, and a filter that throws leaves the frame as Dia sent it.
+
+### Leaving sites out of AI history search
+
+Whether a site is in AI history search comes from `HistorySearchPrivacyController`, which reads each site's preference from `memory_key_value_store`. A site with no entry resolves to `.automatic`, which reads as included, so every new site starts in. The "no entry" arm copies `isContentSafe` into the preference. It's one instruction in the synchronous check the address-bar site menu reads, `eligibilitySync(for:)`, and one in each of the two copies of it inlined into the async `sitePreference(for:)`. Rewriting those three from an `and` with 1 to the constant for `.exclude` makes unset sites start out excluded. Sites already included or excluded keep their setting.
+
+The three places are found by the instructions around them in `__TEXT,__text`, with branch targets masked, and are rewritten only when exactly one synchronous and two async matches turn up. Dia 1.59.0 has exactly that. The page is made writable with `mach_vm_protect` and `VM_PROT_COPY`, each word is checked before it's replaced, and the original goes back if the page can't be made executable again. A Dia update that moves the pattern leaves the tweak off. Turn Off AI reaches the same instructions, so unset sites are excluded while it's on too.
