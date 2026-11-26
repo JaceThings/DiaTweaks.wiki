@@ -1,4 +1,4 @@
-Dia 1.59 includes its own Shift-Click Peek, so DiaTweaks' Peek is deprecated. It and this option live in **Dia → Settings → Patches → App → Local Tweaks → Available** now: click **Install** or run `diatweaks local install Peek`, relaunch Dia, then switch it on.
+Dia 1.59 includes its own Shift-Click Peek, so DiaTweaks' Peek, and this option with it, is deprecated and turned off in 1.2 so Dia's native Peek takes over. Future Peek tweaks will build on Dia's Peek instead. If you still want DiaTweaks' card in the meantime, switch **Peek on Shift-Click** back on in **Dia → Settings → Patches → Links**.
 
 With [Peek on Shift-Click](Peek-on-Shift-Click) on, start dragging a link and a small card appears just above it. Drop the link on the card to open it in Peek, no Shift needed, so you can peek with one hand. The card looks and moves like the ones Dia shows when you drag a tab into the page to split it: it grows and turns blue as the link comes near, and leans toward the pointer.
 
@@ -12,7 +12,7 @@ Use it if you already drag links around, for example to the sidebar. It only rea
 
 ## Turn it on
 
-Install [Peek on Shift-Click](Peek-on-Shift-Click) from **Local Tweaks → Available** first (or run `diatweaks local install Peek`) and relaunch Dia. Then open **Dia → Settings → Patches → Peek on Shift-Click** and, under **Options**, switch on **Drag Links to Peek**. Or run:
+Turn on [Peek on Shift-Click](Peek-on-Shift-Click) in **Dia → Settings → Patches → Links**, click **Peek on Shift-Click** to open its page, and under **Options** turn on **Drag Links to Peek**. Or run:
 
 ```sh
 diatweaks enable peekDragLinks

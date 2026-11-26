@@ -1,4 +1,4 @@
-Runs tweaks you keep in a folder of your own, next to the ones DiaTweaks ships. Drop in a `.m` file, a folder of sources, a GitHub pull request `.patch` or link, a `.zip` or a prebuilt `.dylib`, and it gets a switch in Settings like any other tweak. Optional tweaks that DiaTweaks keeps outside the built-in set, like Peek, install in one click.
+Runs tweaks you keep in a folder of your own, next to the ones DiaTweaks ships. Drop in a `.m` file, a folder of sources, a GitHub pull request `.patch` or link, a `.zip` or a prebuilt `.dylib`, and it gets a switch in Settings like any other tweak. Optional tweaks that DiaTweaks keeps outside the built-in set install in one click.
 
 ## Why use it
 
@@ -47,10 +47,10 @@ New code only runs after Dia reopens. Relaunch Dia and the tweak's switch appear
 
 ## Optional tweaks
 
-Some tweaks aren't built in but are kept for anyone who wants them, like [Peek on Shift-Click](Peek-on-Shift-Click), which Dia 1.59's own Peek replaced. They're listed under **Available** on the Local Tweaks page, which DiaTweaks fetches from GitHub (`tweaks/index.json`), so installing one needs an internet connection. Click **Install** to download and build one, then relaunch Dia. Or run:
+Some tweaks aren't built in but are kept for anyone who wants them. They're listed under **Available** on the Local Tweaks page, which DiaTweaks fetches from GitHub (`tweaks/index.json`), so installing one needs an internet connection. Click **Install** to download and build one, then relaunch Dia. Or run:
 
 ```sh
-diatweaks local install Peek
+diatweaks local install <name>
 ```
 
 Anyone who had a tweak on before it moved sees it first in **Available**, marked **Previously on**.
@@ -72,8 +72,8 @@ The Local Tweaks page lists every file in the folder with its kind and whether i
 |---|---|
 | `diatweaks local` or `diatweaks local list` | Lists the local tweaks and whether each built. |
 | `diatweaks local add <path>` | Copies a `.m`, folder, `.patch`, `.zip` or `.dylib`, or downloads a GitHub pull request address, into the folder and builds it. |
-| `diatweaks local available` | Lists the optional tweaks you can install, such as `Peek`. |
-| `diatweaks local install <name…>` | Downloads an optional tweak from **Available**, such as `Peek`, and builds it. |
+| `diatweaks local available` | Lists the optional tweaks you can install. |
+| `diatweaks local install <name…>` | Downloads an optional tweak from **Available** and builds it. |
 | `diatweaks local build [name…]` | Compiles the local tweaks now. |
 | `diatweaks local remove <name>` | Moves a local tweak to the Trash. |
 | `diatweaks local open` | Shows the folder in Finder. |

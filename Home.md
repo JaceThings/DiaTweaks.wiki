@@ -1,7 +1,7 @@
 
 Every tweak DiaTweaks adds to Dia. Turn them on and off in **Dia → Settings → Patches**, or with the [`diatweaks` command](https://github.com/JaceThings/DiaTweaks/blob/main/README.md#the-diatweaks-command).
 
-Tweaks marked <sub>Experimental</sub> are still being tested and may break when Dia updates, so Settings hides them until you switch on **Show Experimental Tweaks** in **Dia → Settings → Home**, or click **Show** at the bottom of **Patches**. Tweaks marked <sub>Optional</sub> aren't built in. Install them from [Local Tweaks](Local-Tweaks).
+Tweaks marked <sub>Experimental</sub> are still being tested and may break when Dia updates, so Settings hides them until you switch on **Show Experimental Tweaks** in **Dia → Settings → Home**, or click **Show** at the bottom of **Patches**. Tweaks marked <sub>Deprecated</sub> are turned off in 1.2 because Dia now includes the feature itself.
 
 To back up your settings or move them to another Mac, use **Export…** and **Import…** under **Settings File** in **Dia → Settings → Home**, or run `diatweaks export` and `diatweaks import`.
 
@@ -180,9 +180,9 @@ Something wrong? [Pause every tweak at once](Troubleshooting) to see whether it'
 <tr><td>&emsp;&emsp;<img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/littleDiaLauncher.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Ask-Where-to-Go-First">Ask Where to Go First</a></td><td>Shows a small address bar for ⌥⌘N before opening a Little Dia window</td></tr>
 <tr><td>&emsp;&emsp;<img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/littleDiaRemember.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Remember-Size-and-Position">Remember Size and Position</a>&nbsp;&nbsp;<sub>Experimental</sub></td><td>Opens Little Dia where and how big you last left it</td></tr>
 <tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/hideLinkAddress.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Hide-Link-Address">Hide Link Address</a></td><td>Hides the address that shows when you point at a link</td></tr>
-<tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/peek.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Peek-on-Shift-Click">Peek on Shift-Click</a>&nbsp;&nbsp;<sub>Optional</sub></td><td>Deprecated: Dia now includes its own Peek. Install from Local Tweaks to preview links in DiaTweaks' card</td></tr>
-<tr><td>&emsp;&emsp;<img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/peekDragLinks.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Drag-Links-to-Peek">Drag Links to Peek</a>&nbsp;&nbsp;<sub>Optional</sub></td><td>Drop a dragged link on the card above it to open it in Peek</td></tr>
-<tr><td>&emsp;&emsp;<img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/peekPinnedLinks.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Peek-from-Pinned-Tabs">Peek from Pinned Tabs</a>&nbsp;&nbsp;<sub>Optional</sub></td><td>Opens links that leave a pinned tab's site in Peek</td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/peek.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Peek-on-Shift-Click">Peek on Shift-Click</a>&nbsp;&nbsp;<sub>Deprecated</sub></td><td>Deprecated: turned off in 1.2 so Dia's own Peek takes over; previews links in DiaTweaks' card over the page</td></tr>
+<tr><td>&emsp;&emsp;<img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/peekDragLinks.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Drag-Links-to-Peek">Drag Links to Peek</a>&nbsp;&nbsp;<sub>Deprecated</sub></td><td>Drop a dragged link on the card above it to open it in Peek</td></tr>
+<tr><td>&emsp;&emsp;<img src="https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/icons/peekPinnedLinks.png" width="20" height="20" align="absmiddle" alt="">&nbsp;&nbsp;<a href="Peek-from-Pinned-Tabs">Peek from Pinned Tabs</a>&nbsp;&nbsp;<sub>Deprecated</sub></td><td>Opens links that leave a pinned tab's site in Peek</td></tr>
 </table>
 
 ## Network

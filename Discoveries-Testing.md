@@ -43,7 +43,7 @@ A fixed sleep fails on a slow runner, which can stall past it. `tests/runloop.h`
 
 ### Shared objects
 
-The `Makefile` compiles each source file once per flavour, not once per test binary: `build/obj` for the plain build and `build/objsan` for AddressSanitizer and UBSan (`-fsanitize=address,undefined -fno-sanitize-recover=all`, so the first problem stops the test). The optional tweaks under `tweaks/`, such as Peek, get `build/obj-tweaks` and `build/objsan-tweaks`. A test links the objects it needs through `$(call OBJ, …)` or `$(call OBJSAN, …)`, and the `.d` files rebuild only what a changed header touches.
+The `Makefile` compiles each source file once per flavour, not once per test binary: `build/obj` for the plain build and `build/objsan` for AddressSanitizer and UBSan (`-fsanitize=address,undefined -fno-sanitize-recover=all`, so the first problem stops the test). The optional tweaks under `tweaks/` get `build/obj-tweaks` and `build/objsan-tweaks`. A test links the objects it needs through `$(call OBJ, …)` or `$(call OBJSAN, …)`, and the `.d` files rebuild only what a changed header touches.
 
 ### Catching a one-frame glitch
 

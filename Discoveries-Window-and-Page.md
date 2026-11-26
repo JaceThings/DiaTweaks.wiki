@@ -32,7 +32,7 @@ The selected tab draws its own small `WindowBackgroundOverlayTintView`. When loo
 
 ### Dia's own toasts
 
-Dia 1.56 shows its own toasts, such as "Copied Current URL" after ⇧⌘C, in a `_TtC11DiaToastsV210ToastPanel`. Older versions don't have the class. DiaTweaks adds no toast for the toolbar now, but the optional Peek tweak still shows its own Copied message when you copy a Peek card's URL, with `DPShowCopyToast`.
+Dia 1.56 shows its own toasts, such as "Copied Current URL" after ⇧⌘C, in a `_TtC11DiaToastsV210ToastPanel`. Older versions don't have the class. DiaTweaks adds no toast for the toolbar now, but `Patches/Peek`, deprecated and turned off by default in 1.2 for Dia's native Peek, still shows its own Copied message when you copy a Peek card's URL, with `DPShowCopyToast`.
 
 ### Prompts are popovers
 

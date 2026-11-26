@@ -1,4 +1,4 @@
-Dia 1.59 includes its own Shift-Click Peek, so DiaTweaks' Peek is deprecated and no longer built in. It's an optional tweak now, for anyone who still wants its card, the Genie effect or drag-to-Peek. Install it from **Dia → Settings → Patches → App → Local Tweaks → Available**.
+Dia 1.59 includes its own Shift-Click Peek, so DiaTweaks' Peek is deprecated and turned off for everyone in 1.2 so Dia's native Peek works out of the box. DiaTweaks won't keep maintaining a separate Peek from scratch: future tweaks like the Genie animation and AI Side Chat support will build on Dia's Peek instead. If you still want DiaTweaks' card in the meantime, switch **Peek on Shift-Click** back on in **Dia → Settings → Patches → Links**.
 
 Shift-click a link to preview it in a card over the page. The card grows out of the link you clicked, and shrinks back into it when you close it.
 
@@ -25,19 +25,11 @@ Use it to check an article, a profile or a search result and then dismiss it, or
 
 ## Turn it on
 
-Dia 1.59 has its own Peek, so this one isn't built in any more. To use it, open **Dia → Settings → Patches → App → Local Tweaks → Available** and click **Install** next to **Peek**, or run:
-
-```sh
-diatweaks local install Peek
-```
-
-Relaunch Dia, then open **Dia → Settings → Patches** and switch on **Peek on Shift-Click**. Or run:
+Open **Dia → Settings → Patches**, find **Links**, and turn on **Peek on Shift-Click**. Or run:
 
 ```sh
 diatweaks enable peek
 ```
-
-If you had it on before the move, it shows first in **Local Tweaks → Available**, marked **Previously on**.
 
 ## Options
 

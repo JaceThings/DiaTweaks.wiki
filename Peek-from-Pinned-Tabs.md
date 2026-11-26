@@ -1,4 +1,4 @@
-Dia 1.59 includes its own Shift-Click Peek, so DiaTweaks' Peek is deprecated. It and this option live in **Dia → Settings → Patches → App → Local Tweaks → Available** now: click **Install** or run `diatweaks local install Peek`, relaunch Dia, then switch it on.
+Dia 1.59 includes its own Shift-Click Peek, so DiaTweaks' Peek, and this option with it, is deprecated and turned off in 1.2 so Dia's native Peek takes over. Future Peek tweaks will build on Dia's Peek instead. If you still want DiaTweaks' card in the meantime, switch **Peek on Shift-Click** back on in **Dia → Settings → Patches → Links**.
 
 With [Peek on Shift-Click](Peek-on-Shift-Click) on, a link that leaves a pinned tab's site opens in Peek, like Arc, instead of in a new tab. Links on the same site still open in the pinned tab.
 
@@ -12,7 +12,7 @@ Use it for pinned mail, chat or feed tabs where you often follow links out. Turn
 
 ## Turn it on
 
-Install [Peek on Shift-Click](Peek-on-Shift-Click) from **Local Tweaks → Available** first (or run `diatweaks local install Peek`) and relaunch Dia. It's on by default once Peek is on. To change it, open **Dia → Settings → Patches → Peek on Shift-Click** and, under **Options**, use the **Peek from Pinned Tabs** switch. Or run:
+Turn on [Peek on Shift-Click](Peek-on-Shift-Click) in **Dia → Settings → Patches → Links**, click **Peek on Shift-Click** to open its page, and under **Options** use the **Peek from Pinned Tabs** switch. It's on by default once Peek is on. Or run:
 
 ```sh
 diatweaks enable peekPinnedLinks
