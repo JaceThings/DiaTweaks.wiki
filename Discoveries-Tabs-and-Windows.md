@@ -46,7 +46,7 @@ An `NSMenuItem`'s image is hidden unless its `preferredImageVisibility` is `.vis
 
 ### Where a link goes
 
-Every link and `window.open` is asked about in `-[ADK.WebContentChromium webContents:decidePolicyForNavigationAction:]`, which returns a disposition: 0 ignore, 1 this tab, 2 a new tab in front, 3 a new tab behind (⌘-click), 5 a new window (Shift-click) and 6 a popup (`window.open` with a size). The action's `navigationDisposition` is what the page asked for. To make a new-tab link stay in its page, pass Dia an `NSProxy` around the action whose `navigationDisposition` is 1: no other page is made, and tweaks that look at links, like Peek, see an ordinary link. A popup with a size skips this and opens its own window, which sign-in pages need.
+Every link and `window.open` is asked about in `-[ADK.WebContentChromium webContents:decidePolicyForNavigationAction:]`, which returns a disposition: 0 ignore, 1 this tab, 2 a new tab in front, 3 a new tab behind (⌘-click), 5 a new window (Shift-click) and 6 a popup (`window.open` with a size). The action's `navigationDisposition` is what the page asked for. To make a new-tab link stay in its page, pass Dia an `NSProxy` around the action whose `navigationDisposition` is 1: no other page is made, and tweaks that look at links, like the optional Peek tweak, see an ordinary link. A popup with a size skips this and opens its own window, which sign-in pages need.
 
 ### A new tab from a popup window
 

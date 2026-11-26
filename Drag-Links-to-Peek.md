@@ -1,4 +1,4 @@
-Dia 1.59 includes its own Shift-Click Peek, so DiaTweaks' Peek is deprecated. It and this option live in **Dia → Settings → Patches → Local Tweaks → Available** now: click **Install** or run `diatweaks local install Peek`, relaunch Dia, then switch it on.
+Dia 1.59 includes its own Shift-Click Peek, so DiaTweaks' Peek is deprecated. It and this option live in **Dia → Settings → Patches → App → Local Tweaks → Available** now: click **Install** or run `diatweaks local install Peek`, relaunch Dia, then switch it on.
 
 With [Peek on Shift-Click](Peek-on-Shift-Click) on, start dragging a link and a small card appears just above it. Drop the link on the card to open it in Peek, no Shift needed, so you can peek with one hand. The card looks and moves like the ones Dia shows when you drag a tab into the page to split it: it grows and turns blue as the link comes near, and leans toward the pointer.
 

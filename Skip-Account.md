@@ -21,6 +21,8 @@ diatweaks enable skipAccount
 
 Open Dia again. If Dia is already running when you turn it on, it asks to relaunch. Choose **Relaunch**, or quit and reopen Dia yourself. Turning it off asks again, and Dia goes back to asking you to sign in.
 
+While it's off, Settings hides it because it's experimental, until you switch on **Show Experimental Tweaks** in **Dia → Settings → Home**, or click **Show** at the bottom of **Patches**.
+
 To search from the address bar without chat, open **Dia → Settings → Advanced** and set **Address Bar** to **Prefer Search Engine**.
 
 ## Good to know

@@ -10,7 +10,7 @@ It's saved per window in the `persistedWindowData` default, as `"tabLayoutStyle"
 
 **View → Show Tabs in Sidebar** switches the front window while Dia runs, and its checkmark (`AXMenuItemMarkChar`) says which layout that window has. Clicked while a new window's command bar is still open, it does nothing. New windows, and windows restored after a relaunch, take the layout last chosen, so switch a throwaway window back to the sidebar when you're done.
 
-Clicked through System Events while Dia is in the background, it does nothing, even after `AXRaise` on the window: activate Dia first. `make test` reports tabs in the sidebar if any visible window has them, so switch each one.
+Clicked through System Events while Dia is in the background, it does nothing, even after `AXRaise` on the window: activate Dia first. `make test` (it runs `test.sh`) reports tabs in the sidebar if any visible window has them, so switch each one.
 
 ### Driving Dia from a script
 
@@ -30,6 +30,20 @@ Some crashes only happen with a certain extension installed. Install it in a sep
 ### Putting settings back
 
 `defaults import` merges into the domain rather than replacing it, so keys a test added stay behind. Note each key's old value before a test and write it back after.
+
+### A scratch settings domain for each test
+
+Every tweak reads its saved switches through `DPSettingsDefaults()`, which follows `DIATWEAKS_DOMAIN` as it changes, so a test can send them all to a domain of its own instead of `com.diapatches`. The tests name it after themselves and their process ID, such as `com.diapatches.view-reuse-layout.<pid>`. The `Makefile` wraps them in `CLEAN_PLIST`, which runs the test, then on exit, even after a failure, runs `defaults delete` on the domain and removes `~/Library/Preferences/<domain>.plist`. A test that writes files also gets its own `DIAPATCH_HOME`, as `check-settings-sidebar-fallback` does with a folder from `mktemp -d` that it removes on exit. Compare `defaults export com.diapatches -` before and after to check a test left yours alone. `CONTRIBUTING.md` lists the variables that keep the scripts away from your own Dia.
+
+### Waiting in tests
+
+A fixed sleep fails on a slow runner, which can stall past it. `tests/runloop.h` has two helpers. `DPPumpUntil(done)` runs the main run loop in 10 ms steps until the block says yes, for up to 30 seconds. It returns `NO` if time runs out, so a test can fail once instead of failing everything after it.
+
+`DPDrainMainQueue(seconds)` queues a block on the main queue. The queue is first in, first out, so once that block runs, everything queued before it has run too. With `seconds` above zero it then queues a second block behind a `dispatch_after` of that length, and waits for it. Its clock starts after the first drain, so a stall can't use it up. That outlasts any `dispatch_after` or `NSTimer` of up to `seconds` that was set before the call, which a plain `dispatch_async` drain doesn't.
+
+### Shared objects
+
+The `Makefile` compiles each source file once per flavour, not once per test binary: `build/obj` for the plain build and `build/objsan` for AddressSanitizer and UBSan (`-fsanitize=address,undefined -fno-sanitize-recover=all`, so the first problem stops the test). The optional tweaks under `tweaks/`, such as Peek, get `build/obj-tweaks` and `build/objsan-tweaks`. A test links the objects it needs through `$(call OBJ, …)` or `$(call OBJSAN, …)`, and the `.d` files rebuild only what a changed header touches.
 
 ### Catching a one-frame glitch
 

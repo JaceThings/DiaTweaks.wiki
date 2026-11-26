@@ -4,7 +4,7 @@ Part of [Discoveries](Discoveries).
 
 ### Corners
 
-Dia's windows have no toolbar, so macOS gives them 16 point corners rather than the 26 points of macOS 26 apps. The private `-_setCornerRadius:` followed by `-_updateWindowCornerMask` changes them.
+Dia's windows have no toolbar, so macOS gives them 16 point corners rather than the 26 points of macOS 26 apps. The private `-_setCornerRadius:` followed by `-_updateWindowCornerMask` changes them. macOS 26.7 has no `-_updateWindowCornerMask`, and its older `-_cornerMaskChanged` redraws the mask there.
 
 ### The background is tiled
 
@@ -32,7 +32,7 @@ The selected tab draws its own small `WindowBackgroundOverlayTintView`. When loo
 
 ### Dia's own toasts
 
-Dia 1.56 shows its own toasts, such as "Copied Current URL" after ⇧⌘C, in a `_TtC11DiaToastsV210ToastPanel`. Older versions don't have the class. DiaTweaks adds no toast for the toolbar now, but Peek still shows its own Copied message when you copy a Peek card's URL, with `DPShowCopyToast`.
+Dia 1.56 shows its own toasts, such as "Copied Current URL" after ⇧⌘C, in a `_TtC11DiaToastsV210ToastPanel`. Older versions don't have the class. DiaTweaks adds no toast for the toolbar now, but the optional Peek tweak still shows its own Copied message when you copy a Peek card's URL, with `DPShowCopyToast`.
 
 ### Prompts are popovers
 
@@ -85,7 +85,7 @@ The address that shows when you point at a link is `StatusText.StatusTextView`, 
 
 ### Taking turns with Dia on a frame
 
-A tweak that sets a view's frame during layout, after Dia has set it, can start a fight: Dia sets its own back, the tweak sets it again, and once the passes outnumber the views in the window, AppKit throws its layout loop exception and Dia quits. It happened entering and leaving full screen with Edge-to-Edge, and while the menu bar slides in with Compact Sidebar Header, 8 to 100 seconds after launch. `DPMayAdjust` lets a tweak change a view's frame 8 times in one run loop turn, then leaves Dia's frame and lays the window out again once the run loop has waited.
+A tweak that sets a view's frame during layout, after Dia has set it, can start a fight: Dia sets its own back, the tweak sets it again, and once the passes outnumber the views in the window, AppKit throws its layout loop exception and Dia quits. It happened entering and leaving full screen with Edge-to-Edge, and while the menu bar slides in with Compact Sidebar Header, 8 to 100 seconds after launch. `DPMayAdjust` lets a tweak change a view's frame 8 times in one run loop turn, then leaves Dia's frame and lays the window out again once the run loop has waited, or after 0.1 seconds if it never gets to wait.
 
 ### Colors with alpha keep one appearance
 

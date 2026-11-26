@@ -9,7 +9,7 @@ A tweak you wrote, or one from a pull request that isn't merged yet, normally me
 
 ## Turn it on
 
-It's on by default. To change it, open **Dia → Settings → Patches → App** and use the **Local Tweaks** switch, then relaunch Dia when it asks. Or run:
+It's on by default. To change it, open **Dia → Settings → Patches → App → Local Tweaks** and use the switch at the top, then relaunch Dia when it asks. Or run:
 
 ```sh
 diatweaks enable localTweaks
@@ -47,7 +47,7 @@ New code only runs after Dia reopens. Relaunch Dia and the tweak's switch appear
 
 ## Optional tweaks
 
-Some tweaks aren't built in but are kept for anyone who wants them, like [Peek on Shift-Click](Peek-on-Shift-Click), which Dia 1.59's own Peek replaced. They're listed under **Available** on the Local Tweaks page. Click **Install** to download and build one, then relaunch Dia. Or run:
+Some tweaks aren't built in but are kept for anyone who wants them, like [Peek on Shift-Click](Peek-on-Shift-Click), which Dia 1.59's own Peek replaced. They're listed under **Available** on the Local Tweaks page, which DiaTweaks fetches from GitHub (`tweaks/index.json`), so installing one needs an internet connection. Click **Install** to download and build one, then relaunch Dia. Or run:
 
 ```sh
 diatweaks local install Peek
