@@ -32,6 +32,10 @@ The animation asks for up to 120 Hz, so it stays smooth on a ProMotion display a
 
 With **Reduce Motion** on in **System Settings → Accessibility → Display**, Dia shows Peek without its usual springs, and this tweak follows: the card appears and closes without the warp, and the page behind is dimmed while it's open.
 
+## Works with
+
+[AI Side Chat in Peek](AI-Side-Chat-in-Peek), [Preload Peek on Hover](Preload-Peek-on-Hover) and [Show Peek Indicator on Tabs](Show-Peek-Indicator-on-Tabs) build on the same built-in Peek. The Genie plays as usual with any of them on, and Preload Peek on Hover usually has the page ready as the card lands.
+
 ## FAQ
 
 <details>
