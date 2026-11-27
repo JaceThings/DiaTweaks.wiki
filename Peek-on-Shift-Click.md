@@ -1,4 +1,4 @@
-Dia 1.59 includes its own Shift-Click Peek, so DiaTweaks' Peek is deprecated and turned off for everyone in 1.2 so Dia's native Peek works out of the box. DiaTweaks won't keep maintaining a separate Peek from scratch: future tweaks like the Genie animation and AI Side Chat support will build on Dia's Peek instead. If you still want DiaTweaks' card in the meantime, switch **Peek on Shift-Click** back on in **Dia → Settings → Patches → Links**.
+Dia 1.59 includes its own Shift-Click Peek, so DiaTweaks' Peek is deprecated and turned off for everyone in 1.2 so Dia's native Peek works out of the box. DiaTweaks won't keep maintaining a separate Peek from scratch: future tweaks such as [Genie Animation for Peek](Genie-Animation-for-Peek) and AI Side Chat support build on Dia's Peek instead. If you still want DiaTweaks' card in the meantime, switch **Peek on Shift-Click** back on in **Dia → Settings → Patches → Links**.
 
 Shift-click a link to preview it in a card over the page. The card grows out of the link you clicked, and shrinks back into it when you close it.
 

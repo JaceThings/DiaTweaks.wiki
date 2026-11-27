@@ -118,6 +118,7 @@
     - [Ask Where to Go First](Ask-Where-to-Go-First)
     - [Remember Size and Position](Remember-Size-and-Position)
   - [Hide Link Address](Hide-Link-Address)
+  - [Genie Animation for Peek](Genie-Animation-for-Peek)
   - [Peek on Shift-Click](Peek-on-Shift-Click)
     - [Drag Links to Peek](Drag-Links-to-Peek)
     - [Peek from Pinned Tabs](Peek-from-Pinned-Tabs)
