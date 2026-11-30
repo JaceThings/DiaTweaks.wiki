@@ -1,4 +1,4 @@
-Adds **Unload Tab** to a tab's right-click menu, including pinned tabs in both the sidebar and top tab bar. It frees the memory the page uses while keeping the tab where it is, and the page loads again when you open it.
+Adds **Unload Tab** to a tab's right-click menu, including pinned tabs in both the sidebar and top tab bar, and **Unload Tabs in Group** to a tab group's. It frees the memory the page uses while keeping the tab where it is, and the page loads again when you open it.
 
 ![Unload Tab in a tab's right-click menu](https://raw.githubusercontent.com/wiki/JaceThings/DiaTweaks/previews/vertical-unloadTab.png)
 
@@ -10,6 +10,8 @@ Handy when your Mac is slow or low on memory and you have heavy pages, like web 
 ## Use it
 
 Right-click any loaded tab or pinned tab (sidebar rows, sidebar icon tiles, or top-bar pinned tabs) and choose **Unload Tab**. If it's the tab you're on, you go back to the tab you were on before, then it unloads. The tab stays pinned where it is and reloads from scratch when you open it again, so anything you'd typed into it that the site didn't save is gone.
+
+To unload a whole group at once, right-click the group's name and choose **Unload Tabs in Group**. It works on collapsed groups too. If you're on a tab in the group, you go back to the tab you were on before, then they all unload. If that tab is in the group too, the one you're on stays loaded and the rest unload.
 
 ## Turn it on
 
